@@ -1,0 +1,1201 @@
+id_transaccion,fecha,dia_semana,dia_mes,es_fin_de_semana,tipo,descripcion,categoria,monto_pen,metodo_pago
+1,2026-10-21 10:00:00,Wednesday,21,0,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,6.4,Yape
+2,2026-10-15 20:00:00,Thursday,15,0,Gasto,pago de pasaje corredor rojo javier prado,Transporte,5.27,Plin
+3,2026-10-31 20:00:00,Saturday,31,1,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,9.59,Plin
+4,2026-08-28 17:00:00,Friday,28,0,Gasto,compra de gaseosa inka kola helada 500ml,Gastos Hormiga,3.35,Yape
+5,2026-11-02 21:00:00,Monday,2,0,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,2.79,Efectivo
+6,2026-10-13 13:00:00,Tuesday,13,0,Gasto,compra de menu economico cerca upeu entrada y segundo,Alimentación,11.93,Yape
+7,2026-09-18 15:00:00,Friday,18,0,Gasto,compra de cuota netflix compartido con amigos,Entretenimiento,12.84,Yape
+8,2026-10-17 12:00:00,Saturday,17,1,Gasto,gasto en cuota de agua y luz de la habitacion,Vivienda/Pensión,31.38,Plin
+9,2026-10-27 17:00:00,Tuesday,27,0,Gasto,menu economico cerca upeu entrada y segundo,Alimentación,11.12,Yape
+10,2026-08-28 17:00:00,Friday,28,0,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,13.86,Efectivo
+11,2026-11-04 20:00:00,Wednesday,4,0,Ingreso,venta de alfajores y queques en campus,Ingreso,58.1,Plin
+12,2026-10-05 22:00:00,Monday,5,0,Gasto,pago de desayuno cafeteria upeu pan con palta y avena,Alimentación,5.07,Tarjeta Débito
+13,2026-10-16 09:00:00,Friday,16,0,Gasto,compra de impresion 3d prototipo de ingenieria,Servicios/Tecnología,34.42,Yape
+14,2026-10-27 10:00:00,Tuesday,27,0,Gasto,consulta y medicina topico upeu,Salud,14.4,Yape
+15,2026-11-01 15:00:00,Sunday,1,1,Ingreso,beca estimulo academico upeu,Ingreso,235.73,Yape
+16,2026-11-20 16:00:00,Friday,20,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,42.88,Yape
+17,2026-10-16 17:00:00,Friday,16,0,Gasto,compra de pasaje bus metropolitano alimentador,Transporte,4.34,Yape
+18,2026-08-11 22:00:00,Tuesday,11,0,Gasto,gasto en libro fisica universitaria segunda mano,Educación/Materiales,43.67,Tarjeta Débito
+19,2026-08-28 13:00:00,Friday,28,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.16,Yape
+20,2026-09-01 14:00:00,Tuesday,1,0,Gasto,recibo desayuno emoliente con pan con tortilla,Alimentación,3.08,Yape
+21,2026-10-30 08:00:00,Friday,30,0,Gasto,almuerzo vegetariano cafeteria campus,Alimentación,12.08,Tarjeta Débito
+22,2026-08-28 11:00:00,Friday,28,0,Gasto,gasto en recarga entel llamadas e internet,Servicios/Tecnología,18.07,Yape
+23,2026-10-24 20:00:00,Saturday,24,1,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,2.01,Yape
+24,2026-08-08 19:00:00,Saturday,8,1,Gasto,pago de pasaje corredor rojo javier prado,Transporte,4.17,Tarjeta Débito
+25,2026-08-24 15:00:00,Monday,24,0,Gasto,recibo recarga tarjeta lima pass metropolitano,Transporte,10.98,Yape
+26,2026-08-12 14:00:00,Wednesday,12,0,Gasto,pago de cable cargador tipo c para celular,Servicios/Tecnología,23.24,Plin
+27,2026-09-18 07:00:00,Friday,18,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,288.98,Tarjeta Débito
+28,2026-09-06 20:00:00,Sunday,6,1,Gasto,pago de recarga entel llamadas e internet,Servicios/Tecnología,12.97,Yape
+29,2026-11-04 17:00:00,Wednesday,4,0,Gasto,recibo impresion 3d prototipo de ingenieria,Servicios/Tecnología,18.15,Yape
+30,2026-11-17 12:00:00,Tuesday,17,0,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,3.92,Plin
+31,2026-10-14 08:00:00,Wednesday,14,0,Gasto,recibo snack de platano chifle salado,Gastos Hormiga,2.35,Efectivo
+32,2026-08-27 17:00:00,Thursday,27,0,Gasto,compra de galletas casino y chicles,Gastos Hormiga,2.19,Yape
+33,2026-08-02 21:00:00,Sunday,2,1,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,3.64,Efectivo
+34,2026-11-21 09:00:00,Saturday,21,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,192.75,Tarjeta Débito
+35,2026-11-15 16:00:00,Sunday,15,1,Gasto,compra de compras supermercado leche avena galletas,Alimentación,62.27,Plin
+36,2026-09-03 10:00:00,Thursday,3,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,42.13,Efectivo
+37,2026-09-06 13:00:00,Sunday,6,1,Gasto,recibo cuota servicio internet wifi del cuarto,Vivienda/Pensión,29.77,Yape
+38,2026-08-12 20:00:00,Wednesday,12,0,Gasto,compra de almuerzo menu comedor upeu,Alimentación,12.63,Efectivo
+39,2026-08-21 21:00:00,Friday,21,0,Gasto,bolsa de piqueos papas lays,Gastos Hormiga,2.22,Plin
+40,2026-10-09 08:00:00,Friday,9,0,Gasto,pago de materiales para maqueta y exposicion,Educación/Materiales,16.05,Yape
+41,2026-11-24 18:00:00,Tuesday,24,0,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,395.03,Tarjeta Débito
+42,2026-10-19 11:00:00,Monday,19,0,Ingreso,propina fin de semana abuelos,Ingreso,90.52,Plin
+43,2026-11-21 20:00:00,Saturday,21,1,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,9.87,Yape
+44,2026-09-18 08:00:00,Friday,18,0,Ingreso,propina fin de semana abuelos,Ingreso,43.97,Tarjeta Débito
+45,2026-09-14 16:00:00,Monday,14,0,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,39.8,Efectivo
+46,2026-11-19 09:00:00,Thursday,19,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,202.67,Tarjeta Débito
+47,2026-10-26 17:00:00,Monday,26,0,Ingreso,remesa mensual enviada por los padres,Ingreso,788.52,Efectivo
+48,2026-08-23 15:00:00,Sunday,23,1,Gasto,compra de cafe pasado de maquina vaso,Gastos Hormiga,2.15,Yape
+49,2026-09-19 13:00:00,Saturday,19,1,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,3.43,Plin
+50,2026-09-16 20:00:00,Wednesday,16,0,Gasto,compra de salida a tomar cafe con companeros,Entretenimiento,17.96,Efectivo
+51,2026-10-04 16:00:00,Sunday,4,1,Gasto,compra de partido de futbol alquiler de cancha sintetica,Entretenimiento,11.88,Tarjeta Débito
+52,2026-10-26 12:00:00,Monday,26,0,Gasto,recibo vitaminas y jarabe para la tos,Salud,31.67,Plin
+53,2026-09-25 17:00:00,Friday,25,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,14.73,Plin
+54,2026-10-24 09:00:00,Saturday,24,1,Gasto,pago de suscripcion mensual spotify plan universitario,Entretenimiento,13.25,Plin
+55,2026-08-19 07:00:00,Wednesday,19,0,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,24.11,Plin
+56,2026-10-31 19:00:00,Saturday,31,1,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,46.78,Yape
+57,2026-11-08 20:00:00,Sunday,8,1,Gasto,recibo recarga claro movil paquete de datos,Servicios/Tecnología,12.49,Tarjeta Débito
+58,2026-08-18 21:00:00,Tuesday,18,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,13.71,Tarjeta Débito
+59,2026-11-15 21:00:00,Sunday,15,1,Ingreso,devolucion de prestamo amigo companero,Ingreso,54.46,Tarjeta Débito
+60,2026-09-03 14:00:00,Thursday,3,0,Gasto,gasto en pasta dental y cepillo de dientes,Salud,13.01,Yape
+61,2026-10-31 16:00:00,Saturday,31,1,Gasto,recibo salida al cine entrada y combo canchita,Entretenimiento,19.37,Tarjeta Débito
+62,2026-10-28 11:00:00,Wednesday,28,0,Gasto,gasto en taxi aplicacion emergencia de lluvia,Transporte,19.96,Yape
+63,2026-08-27 20:00:00,Thursday,27,0,Gasto,gasto en desayuno emoliente con pan con tortilla,Alimentación,3.69,Efectivo
+64,2026-11-05 19:00:00,Thursday,5,0,Ingreso,beca estimulo academico upeu,Ingreso,283.8,Plin
+65,2026-10-02 14:00:00,Friday,2,0,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,13.36,Tarjeta Débito
+66,2026-11-01 12:00:00,Sunday,1,1,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.55,Yape
+67,2026-10-22 20:00:00,Thursday,22,0,Gasto,recarga entel llamadas e internet,Servicios/Tecnología,12.6,Tarjeta Débito
+68,2026-09-11 17:00:00,Friday,11,0,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,1.88,Yape
+69,2026-11-04 08:00:00,Wednesday,4,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,183.63,Yape
+70,2026-11-08 08:00:00,Sunday,8,1,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,38.64,Tarjeta Débito
+71,2026-10-25 10:00:00,Sunday,25,1,Gasto,compra de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,30.34,Yape
+72,2026-11-08 12:00:00,Sunday,8,1,Ingreso,remesa mensual enviada por los padres,Ingreso,639.34,Efectivo
+73,2026-10-13 19:00:00,Tuesday,13,0,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,372.65,Yape
+74,2026-10-29 16:00:00,Thursday,29,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,220.83,Yape
+75,2026-09-14 20:00:00,Monday,14,0,Gasto,pasaje bus metropolitano alimentador,Transporte,6.47,Yape
+76,2026-09-25 18:00:00,Friday,25,0,Gasto,gasto en recarga entel llamadas e internet,Servicios/Tecnología,11.76,Efectivo
+77,2026-10-18 22:00:00,Sunday,18,1,Gasto,pago de consulta y medicina topico upeu,Salud,22.46,Tarjeta Débito
+78,2026-09-01 21:00:00,Tuesday,1,0,Gasto,cafe pasado de maquina vaso,Gastos Hormiga,2.24,Tarjeta Débito
+79,2026-08-28 18:00:00,Friday,28,0,Gasto,recibo salida al cine entrada y combo canchita,Entretenimiento,29.92,Yape
+80,2026-10-06 13:00:00,Tuesday,6,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,2.14,Tarjeta Débito
+81,2026-09-27 07:00:00,Sunday,27,1,Gasto,pago de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,21.12,Tarjeta Débito
+82,2026-10-10 18:00:00,Saturday,10,1,Gasto,gasto en salida al cine entrada y combo canchita,Entretenimiento,22.61,Yape
+83,2026-11-01 13:00:00,Sunday,1,1,Gasto,pago de anillado e impresion proyecto final mineria,Educación/Materiales,21.08,Efectivo
+84,2026-08-13 13:00:00,Thursday,13,0,Gasto,compra de cuota netflix compartido con amigos,Entretenimiento,10.11,Efectivo
+85,2026-08-06 08:00:00,Thursday,6,0,Gasto,pago de carnet universitario upeu,Educación/Materiales,33.73,Tarjeta Débito
+86,2026-10-01 21:00:00,Thursday,1,0,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,23.99,Tarjeta Débito
+87,2026-08-10 08:00:00,Monday,10,0,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,4.95,Plin
+88,2026-11-08 19:00:00,Sunday,8,1,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,29.88,Yape
+89,2026-10-18 10:00:00,Sunday,18,1,Ingreso,propina fin de semana abuelos,Ingreso,73.79,Efectivo
+90,2026-10-24 09:00:00,Saturday,24,1,Gasto,pago de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,8.03,Tarjeta Débito
+91,2026-09-07 08:00:00,Monday,7,0,Gasto,vitaminas y jarabe para la tos,Salud,28.75,Plin
+92,2026-09-24 10:00:00,Thursday,24,0,Gasto,pago de cuota mensualidad matricula universidad upeu,Educación/Materiales,378.56,Efectivo
+93,2026-10-16 16:00:00,Friday,16,0,Gasto,gasto en memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,29.31,Tarjeta Débito
+94,2026-09-26 09:00:00,Saturday,26,1,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.41,Plin
+95,2026-10-26 07:00:00,Monday,26,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,52.86,Yape
+96,2026-11-06 12:00:00,Friday,6,0,Gasto,pago de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,29.96,Tarjeta Débito
+97,2026-08-12 22:00:00,Wednesday,12,0,Gasto,salida al cine entrada y combo canchita,Entretenimiento,32.58,Tarjeta Débito
+98,2026-09-06 19:00:00,Sunday,6,1,Gasto,hamburguesa artesanal salida nocturna,Alimentación,15.15,Tarjeta Débito
+99,2026-11-19 07:00:00,Thursday,19,0,Gasto,cable cargador tipo c para celular,Servicios/Tecnología,14.44,Tarjeta Débito
+100,2026-10-20 21:00:00,Tuesday,20,0,Gasto,recibo cuota servicio internet wifi del cuarto,Vivienda/Pensión,22.62,Tarjeta Débito
+101,2026-08-16 07:00:00,Sunday,16,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,219.9,Plin
+102,2026-09-09 07:00:00,Wednesday,9,0,Gasto,pasaje corredor rojo javier prado,Transporte,5.12,Plin
+103,2026-10-03 16:00:00,Saturday,3,1,Gasto,gasto en vitaminas y jarabe para la tos,Salud,34.6,Plin
+104,2026-09-19 13:00:00,Saturday,19,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,211.94,Plin
+105,2026-11-19 09:00:00,Thursday,19,0,Gasto,recibo cafe pasado de maquina vaso,Gastos Hormiga,13.12,Tarjeta Débito
+106,2026-11-19 11:00:00,Thursday,19,0,Gasto,compra de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,24.62,Tarjeta Débito
+107,2026-09-11 13:00:00,Friday,11,0,Ingreso,propina fin de semana abuelos,Ingreso,70.03,Plin
+108,2026-11-18 20:00:00,Wednesday,18,0,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,24.85,Plin
+109,2026-10-03 08:00:00,Saturday,3,1,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,12.1,Yape
+110,2026-11-01 11:00:00,Sunday,1,1,Gasto,gasto en cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.82,Tarjeta Débito
+111,2026-10-23 09:00:00,Friday,23,0,Ingreso,beca estimulo academico upeu,Ingreso,334.87,Tarjeta Débito
+112,2026-09-10 22:00:00,Thursday,10,0,Ingreso,remesa mensual enviada por los padres,Ingreso,658.73,Plin
+113,2026-10-20 16:00:00,Tuesday,20,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,23.62,Yape
+114,2026-11-06 10:00:00,Friday,6,0,Gasto,paracetamol e ibuprofeno botica farmacia,Salud,6.59,Efectivo
+115,2026-09-17 20:00:00,Thursday,17,0,Gasto,pago de bolsa de piqueos papas lays,Gastos Hormiga,2.34,Tarjeta Débito
+116,2026-10-19 14:00:00,Monday,19,0,Gasto,gasto en anillado e impresion proyecto final mineria,Educación/Materiales,19.57,Yape
+117,2026-11-24 21:00:00,Tuesday,24,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,41.86,Yape
+118,2026-09-26 18:00:00,Saturday,26,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,245.84,Tarjeta Débito
+119,2026-10-28 15:00:00,Wednesday,28,0,Gasto,gasto en pastillas para el dolor de cabeza y antigripal,Salud,13.53,Tarjeta Débito
+120,2026-10-13 18:00:00,Tuesday,13,0,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,6.2,Yape
+121,2026-10-17 22:00:00,Saturday,17,1,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,13.02,Plin
+122,2026-10-19 15:00:00,Monday,19,0,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,11.09,Efectivo
+123,2026-11-02 11:00:00,Monday,2,0,Gasto,gasto en consulta y medicina topico upeu,Salud,12.63,Efectivo
+124,2026-10-07 15:00:00,Wednesday,7,0,Gasto,compra de vitaminas y jarabe para la tos,Salud,29.93,Yape
+125,2026-09-29 09:00:00,Tuesday,29,0,Gasto,recibo compra de utiles de aseo detergente y jabon,Vivienda/Pensión,22.32,Yape
+126,2026-09-03 10:00:00,Thursday,3,0,Gasto,gasto en pasta dental y cepillo de dientes,Salud,14.58,Yape
+127,2026-10-26 14:00:00,Monday,26,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,17.77,Tarjeta Débito
+128,2026-10-29 16:00:00,Thursday,29,0,Gasto,mototaxi upeu porton a cuarto,Transporte,3.89,Tarjeta Débito
+129,2026-08-15 10:00:00,Saturday,15,1,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,24.28,Tarjeta Débito
+130,2026-10-15 11:00:00,Thursday,15,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,23.96,Tarjeta Débito
+131,2026-10-18 20:00:00,Sunday,18,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,154.91,Efectivo
+132,2026-08-28 21:00:00,Friday,28,0,Gasto,cuota servicio internet wifi del cuarto,Vivienda/Pensión,39.62,Efectivo
+133,2026-08-08 19:00:00,Saturday,8,1,Gasto,recarga tarjeta lima pass metropolitano,Transporte,16.63,Yape
+134,2026-08-07 17:00:00,Friday,7,0,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,22.45,Plin
+135,2026-11-13 14:00:00,Friday,13,0,Gasto,compra de fotocopias e impresiones biblioteca separatas,Educación/Materiales,7.15,Plin
+136,2026-10-09 15:00:00,Friday,9,0,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,3.06,Plin
+137,2026-10-15 17:00:00,Thursday,15,0,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,9.93,Yape
+138,2026-09-30 21:00:00,Wednesday,30,0,Gasto,recibo recarga tarjeta lima pass metropolitano,Transporte,12.22,Efectivo
+139,2026-09-28 07:00:00,Monday,28,0,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,20.92,Tarjeta Débito
+140,2026-08-10 09:00:00,Monday,10,0,Gasto,pago de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,10.75,Efectivo
+141,2026-09-18 16:00:00,Friday,18,0,Gasto,gaseosa inka kola helada 500ml,Gastos Hormiga,3.35,Plin
+142,2026-09-25 21:00:00,Friday,25,0,Ingreso,venta de alfajores y queques en campus,Ingreso,56.95,Tarjeta Débito
+143,2026-09-21 20:00:00,Monday,21,0,Gasto,compra de partido de futbol alquiler de cancha sintetica,Entretenimiento,12.66,Plin
+144,2026-10-27 22:00:00,Tuesday,27,0,Gasto,gasto en pasaje linea 1 metro de lima tarjeta,Transporte,3.29,Plin
+145,2026-10-11 08:00:00,Sunday,11,1,Gasto,helado artesanal parque chosica,Entretenimiento,7.88,Tarjeta Débito
+146,2026-11-20 08:00:00,Friday,20,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,146.87,Yape
+147,2026-10-13 13:00:00,Tuesday,13,0,Gasto,recarga entel llamadas e internet,Servicios/Tecnología,13.5,Yape
+148,2026-11-06 15:00:00,Friday,6,0,Gasto,recibo botella de agua mineral helada,Gastos Hormiga,2.47,Yape
+149,2026-10-17 15:00:00,Saturday,17,1,Gasto,compra de consulta y medicina topico upeu,Salud,15.27,Plin
+150,2026-10-12 19:00:00,Monday,12,0,Gasto,recibo desayuno cafeteria upeu pan con palta y avena,Alimentación,4.04,Efectivo
+151,2026-08-21 18:00:00,Friday,21,0,Gasto,recibo salida a tomar cafe con companeros,Entretenimiento,11.02,Plin
+152,2026-11-05 08:00:00,Thursday,5,0,Gasto,gasto en vitaminas y jarabe para la tos,Salud,24.71,Efectivo
+153,2026-08-28 10:00:00,Friday,28,0,Gasto,recibo colectivo chosica a vitarte,Transporte,7.43,Yape
+154,2026-08-29 19:00:00,Saturday,29,1,Ingreso,remesa mensual enviada por los padres,Ingreso,353.84,Efectivo
+155,2026-08-28 11:00:00,Friday,28,0,Gasto,consulta y medicina topico upeu,Salud,10.12,Plin
+156,2026-08-17 19:00:00,Monday,17,0,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,17.0,Yape
+157,2026-09-20 08:00:00,Sunday,20,1,Gasto,compra de recarga claro movil paquete de datos,Servicios/Tecnología,15.76,Tarjeta Débito
+158,2026-09-07 10:00:00,Monday,7,0,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,13.68,Efectivo
+159,2026-08-12 20:00:00,Wednesday,12,0,Gasto,recibo compra de utiles de aseo detergente y jabon,Vivienda/Pensión,23.01,Efectivo
+160,2026-11-04 17:00:00,Wednesday,4,0,Gasto,recibo cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,14.33,Plin
+161,2026-11-24 18:00:00,Tuesday,24,0,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,12.2,Plin
+162,2026-11-06 09:00:00,Friday,6,0,Gasto,recibo cable cargador tipo c para celular,Servicios/Tecnología,21.88,Efectivo
+163,2026-11-19 17:00:00,Thursday,19,0,Gasto,gasto en recarga tarjeta lima pass metropolitano,Transporte,16.31,Yape
+164,2026-09-15 09:00:00,Tuesday,15,0,Gasto,recarga claro movil paquete de datos,Servicios/Tecnología,13.69,Yape
+165,2026-10-18 19:00:00,Sunday,18,1,Gasto,recibo hamburguesa artesanal salida nocturna,Alimentación,18.52,Tarjeta Débito
+166,2026-10-04 11:00:00,Sunday,4,1,Ingreso,venta de alfajores y queques en campus,Ingreso,45.18,Efectivo
+167,2026-10-31 09:00:00,Saturday,31,1,Gasto,pago de fotocopias e impresiones biblioteca separatas,Educación/Materiales,6.25,Plin
+168,2026-09-16 18:00:00,Wednesday,16,0,Ingreso,venta de alfajores y queques en campus,Ingreso,60.44,Efectivo
+169,2026-10-26 08:00:00,Monday,26,0,Gasto,compra de suscripcion mensual spotify plan universitario,Entretenimiento,12.09,Efectivo
+170,2026-09-02 11:00:00,Wednesday,2,0,Gasto,compra de tramite certificado de notas facultad,Educación/Materiales,29.52,Tarjeta Débito
+171,2026-08-17 09:00:00,Monday,17,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.72,Yape
+172,2026-10-22 20:00:00,Thursday,22,0,Gasto,compra de almuerzo vegetariano cafeteria campus,Alimentación,10.08,Tarjeta Débito
+173,2026-08-25 14:00:00,Tuesday,25,0,Ingreso,propina fin de semana abuelos,Ingreso,35.4,Yape
+174,2026-10-04 08:00:00,Sunday,4,1,Gasto,pago de materiales para maqueta y exposicion,Educación/Materiales,19.06,Plin
+175,2026-11-01 21:00:00,Sunday,1,1,Gasto,pago de helado artesanal parque chosica,Entretenimiento,11.79,Tarjeta Débito
+176,2026-08-30 14:00:00,Sunday,30,1,Gasto,compra de recarga entel llamadas e internet,Servicios/Tecnología,16.78,Tarjeta Débito
+177,2026-09-29 16:00:00,Tuesday,29,0,Gasto,pago de galletas casino y chicles,Gastos Hormiga,2.7,Efectivo
+178,2026-08-07 22:00:00,Friday,7,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,240.14,Yape
+179,2026-09-06 09:00:00,Sunday,6,1,Gasto,recibo vitaminas y jarabe para la tos,Salud,17.95,Plin
+180,2026-11-13 21:00:00,Friday,13,0,Ingreso,remesa mensual enviada por los padres,Ingreso,557.45,Tarjeta Débito
+181,2026-10-04 18:00:00,Sunday,4,1,Gasto,pago de pasaje bus metropolitano alimentador,Transporte,3.6,Efectivo
+182,2026-11-10 11:00:00,Tuesday,10,0,Gasto,pago de vitaminas y jarabe para la tos,Salud,30.18,Yape
+183,2026-11-24 09:00:00,Tuesday,24,0,Gasto,recibo cuota de agua y luz de la habitacion,Vivienda/Pensión,48.21,Tarjeta Débito
+184,2026-08-15 16:00:00,Saturday,15,1,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,4.68,Tarjeta Débito
+185,2026-08-09 10:00:00,Sunday,9,1,Gasto,recibo impresion 3d prototipo de ingenieria,Servicios/Tecnología,15.33,Plin
+186,2026-10-31 11:00:00,Saturday,31,1,Gasto,compra de desayuno emoliente con pan con tortilla,Alimentación,3.1,Yape
+187,2026-10-07 18:00:00,Wednesday,7,0,Gasto,gasto en empanada y jugo surtido descanso,Alimentación,5.15,Efectivo
+188,2026-09-02 07:00:00,Wednesday,2,0,Gasto,pago de pasaje bus metropolitano alimentador,Transporte,6.07,Efectivo
+189,2026-08-18 08:00:00,Tuesday,18,0,Gasto,pago de helado artesanal parque chosica,Entretenimiento,10.81,Tarjeta Débito
+190,2026-10-20 12:00:00,Tuesday,20,0,Gasto,recarga tarjeta lima pass metropolitano,Transporte,12.93,Plin
+191,2026-11-22 08:00:00,Sunday,22,1,Gasto,gasto en pasta dental y cepillo de dientes,Salud,15.91,Efectivo
+192,2026-08-05 13:00:00,Wednesday,5,0,Gasto,compra de almuerzo vegetariano cafeteria campus,Alimentación,9.75,Tarjeta Débito
+193,2026-11-04 21:00:00,Wednesday,4,0,Ingreso,venta de alfajores y queques en campus,Ingreso,56.95,Plin
+194,2026-10-03 22:00:00,Saturday,3,1,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,4.63,Plin
+195,2026-10-09 16:00:00,Friday,9,0,Gasto,compra de pasaje bus metropolitano alimentador,Transporte,4.57,Tarjeta Débito
+196,2026-08-22 21:00:00,Saturday,22,1,Gasto,recibo almuerzo vegetariano cafeteria campus,Alimentación,14.99,Yape
+197,2026-08-10 19:00:00,Monday,10,0,Gasto,pago de fotocopias e impresiones biblioteca separatas,Educación/Materiales,7.09,Tarjeta Débito
+198,2026-08-05 11:00:00,Wednesday,5,0,Gasto,gasto en salida al cine entrada y combo canchita,Entretenimiento,34.14,Plin
+199,2026-10-26 21:00:00,Monday,26,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,216.59,Yape
+200,2026-10-13 11:00:00,Tuesday,13,0,Gasto,compra de cafe pasado de maquina vaso,Gastos Hormiga,1.87,Plin
+201,2026-10-03 19:00:00,Saturday,3,1,Ingreso,remesa mensual enviada por los padres,Ingreso,480.89,Efectivo
+202,2026-10-30 21:00:00,Friday,30,0,Gasto,pago de vitaminas y jarabe para la tos,Salud,17.45,Tarjeta Débito
+203,2026-08-23 21:00:00,Sunday,23,1,Ingreso,beca estimulo academico upeu,Ingreso,336.39,Efectivo
+204,2026-10-25 18:00:00,Sunday,25,1,Gasto,pago de consulta y medicina topico upeu,Salud,20.68,Plin
+205,2026-11-10 18:00:00,Tuesday,10,0,Gasto,pago de pasaje corredor rojo javier prado,Transporte,4.33,Efectivo
+206,2026-10-10 18:00:00,Saturday,10,1,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,11.09,Tarjeta Débito
+207,2026-10-07 20:00:00,Wednesday,7,0,Gasto,compra de mototaxi upeu porton a cuarto,Transporte,3.28,Efectivo
+208,2026-08-17 12:00:00,Monday,17,0,Gasto,recibo materiales para maqueta y exposicion,Educación/Materiales,37.77,Yape
+209,2026-10-06 11:00:00,Tuesday,6,0,Gasto,pago de tramite certificado de notas facultad,Educación/Materiales,20.19,Efectivo
+210,2026-11-17 09:00:00,Tuesday,17,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,11.14,Plin
+211,2026-10-15 11:00:00,Thursday,15,0,Gasto,salida a tomar cafe con companeros,Entretenimiento,19.9,Yape
+212,2026-10-22 15:00:00,Thursday,22,0,Gasto,bolsa de piqueos papas lays,Gastos Hormiga,3.0,Efectivo
+213,2026-10-22 16:00:00,Thursday,22,0,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,1.61,Tarjeta Débito
+214,2026-09-23 22:00:00,Wednesday,23,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,13.75,Efectivo
+215,2026-09-21 11:00:00,Monday,21,0,Gasto,pago de pasaje bus metropolitano alimentador,Transporte,5.13,Plin
+216,2026-08-19 10:00:00,Wednesday,19,0,Gasto,recibo botella de agua mineral helada,Gastos Hormiga,1.92,Plin
+217,2026-11-13 17:00:00,Friday,13,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,32.51,Plin
+218,2026-10-03 21:00:00,Saturday,3,1,Gasto,vitaminas y jarabe para la tos,Salud,16.8,Tarjeta Débito
+219,2026-08-31 13:00:00,Monday,31,0,Gasto,compra de almuerzo menu comedor upeu,Alimentación,10.97,Tarjeta Débito
+220,2026-09-06 07:00:00,Sunday,6,1,Gasto,compra de galletas casino y chicles,Gastos Hormiga,2.59,Efectivo
+221,2026-08-06 19:00:00,Thursday,6,0,Gasto,recibo cuota servicio internet wifi del cuarto,Vivienda/Pensión,25.77,Tarjeta Débito
+222,2026-11-06 15:00:00,Friday,6,0,Gasto,mototaxi upeu porton a cuarto,Transporte,2.79,Efectivo
+223,2026-10-11 18:00:00,Sunday,11,1,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,14.41,Yape
+224,2026-08-18 17:00:00,Tuesday,18,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,18.93,Efectivo
+225,2026-08-21 19:00:00,Friday,21,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,53.7,Efectivo
+226,2026-10-04 22:00:00,Sunday,4,1,Gasto,vitaminas y jarabe para la tos,Salud,22.37,Tarjeta Débito
+227,2026-10-14 16:00:00,Wednesday,14,0,Gasto,gasto en desayuno emoliente con pan con tortilla,Alimentación,3.16,Plin
+228,2026-11-01 08:00:00,Sunday,1,1,Gasto,pago de materiales para maqueta y exposicion,Educación/Materiales,35.54,Yape
+229,2026-08-25 07:00:00,Tuesday,25,0,Gasto,gasto en galletas casino y chicles,Gastos Hormiga,2.54,Tarjeta Débito
+230,2026-11-20 08:00:00,Friday,20,0,Gasto,compra de garrafon de agua purificada 20 litros,Vivienda/Pensión,17.99,Tarjeta Débito
+231,2026-09-10 12:00:00,Thursday,10,0,Gasto,compra de salida a tomar cafe con companeros,Entretenimiento,18.11,Efectivo
+232,2026-10-18 22:00:00,Sunday,18,1,Gasto,recibo cuota servicio internet wifi del cuarto,Vivienda/Pensión,25.97,Efectivo
+233,2026-11-07 16:00:00,Saturday,7,1,Gasto,gasto en memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,22.19,Efectivo
+234,2026-09-06 10:00:00,Sunday,6,1,Gasto,compra de chupetin y caramelos quiosco campus,Gastos Hormiga,2.43,Efectivo
+235,2026-08-06 16:00:00,Thursday,6,0,Ingreso,remesa mensual enviada por los padres,Ingreso,523.18,Tarjeta Débito
+236,2026-10-23 15:00:00,Friday,23,0,Gasto,recibo cuota de agua y luz de la habitacion,Vivienda/Pensión,28.13,Efectivo
+237,2026-08-18 10:00:00,Tuesday,18,0,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,40.1,Plin
+238,2026-08-07 10:00:00,Friday,7,0,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,10.05,Plin
+239,2026-09-22 22:00:00,Tuesday,22,0,Gasto,compra de cuota servicio internet wifi del cuarto,Vivienda/Pensión,25.71,Yape
+240,2026-10-23 14:00:00,Friday,23,0,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,15.29,Yape
+241,2026-11-16 19:00:00,Monday,16,0,Gasto,cuota mensualidad matricula universidad upeu,Educación/Materiales,353.71,Yape
+242,2026-09-12 16:00:00,Saturday,12,1,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,14.68,Yape
+243,2026-09-12 12:00:00,Saturday,12,1,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,12.37,Plin
+244,2026-08-23 19:00:00,Sunday,23,1,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,13.24,Plin
+245,2026-10-01 17:00:00,Thursday,1,0,Ingreso,remesa mensual enviada por los padres,Ingreso,480.39,Plin
+246,2026-09-27 15:00:00,Sunday,27,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,237.37,Yape
+247,2026-09-03 18:00:00,Thursday,3,0,Gasto,gasto en desayuno cafeteria upeu pan con palta y avena,Alimentación,4.27,Efectivo
+248,2026-10-28 10:00:00,Wednesday,28,0,Gasto,recibo consulta y medicina topico upeu,Salud,13.31,Tarjeta Débito
+249,2026-08-20 21:00:00,Thursday,20,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,14.39,Plin
+250,2026-11-06 14:00:00,Friday,6,0,Gasto,recibo recarga tarjeta lima pass metropolitano,Transporte,17.04,Yape
+251,2026-08-08 13:00:00,Saturday,8,1,Gasto,compra de libro fisica universitaria segunda mano,Educación/Materiales,41.36,Plin
+252,2026-10-31 22:00:00,Saturday,31,1,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,11.32,Yape
+253,2026-10-11 21:00:00,Sunday,11,1,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,29.42,Yape
+254,2026-08-06 20:00:00,Thursday,6,0,Gasto,pasaje combi chosicano ida y vuelta,Transporte,6.94,Efectivo
+255,2026-09-22 12:00:00,Tuesday,22,0,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,2.17,Tarjeta Débito
+256,2026-09-18 09:00:00,Friday,18,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,17.68,Plin
+257,2026-11-02 14:00:00,Monday,2,0,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,43.57,Tarjeta Débito
+258,2026-11-14 14:00:00,Saturday,14,1,Gasto,compra de cuota netflix compartido con amigos,Entretenimiento,11.51,Yape
+259,2026-08-05 20:00:00,Wednesday,5,0,Gasto,pago de menu economico cerca upeu entrada y segundo,Alimentación,7.8,Tarjeta Débito
+260,2026-10-16 08:00:00,Friday,16,0,Gasto,gasto en empanada y jugo surtido descanso,Alimentación,5.82,Yape
+261,2026-08-18 16:00:00,Tuesday,18,0,Gasto,recibo salida a tomar cafe con companeros,Entretenimiento,19.27,Plin
+262,2026-09-08 11:00:00,Tuesday,8,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,133.16,Efectivo
+263,2026-09-05 08:00:00,Saturday,5,1,Gasto,recibo materiales para maqueta y exposicion,Educación/Materiales,27.39,Tarjeta Débito
+264,2026-11-09 17:00:00,Monday,9,0,Gasto,compra de galletas casino y chicles,Gastos Hormiga,2.06,Tarjeta Débito
+265,2026-08-31 14:00:00,Monday,31,0,Gasto,pago de carnet universitario upeu,Educación/Materiales,30.62,Plin
+266,2026-09-19 14:00:00,Saturday,19,1,Gasto,helado artesanal parque chosica,Entretenimiento,11.46,Yape
+267,2026-10-08 13:00:00,Thursday,8,0,Gasto,recibo snack de platano chifle salado,Gastos Hormiga,2.4,Plin
+268,2026-11-11 13:00:00,Wednesday,11,0,Gasto,salida al cine entrada y combo canchita,Entretenimiento,21.6,Yape
+269,2026-11-04 22:00:00,Wednesday,4,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,44.18,Plin
+270,2026-09-20 14:00:00,Sunday,20,1,Gasto,gasto en vitaminas y jarabe para la tos,Salud,25.67,Efectivo
+271,2026-09-16 22:00:00,Wednesday,16,0,Gasto,pago de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,22.45,Plin
+272,2026-11-03 11:00:00,Tuesday,3,0,Gasto,pago de cafe pasado de maquina vaso,Gastos Hormiga,1.79,Plin
+273,2026-10-03 17:00:00,Saturday,3,1,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,14.19,Plin
+274,2026-08-18 22:00:00,Tuesday,18,0,Gasto,compras supermercado leche avena galletas,Alimentación,58.56,Yape
+275,2026-11-06 07:00:00,Friday,6,0,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,202.29,Efectivo
+276,2026-08-08 22:00:00,Saturday,8,1,Gasto,recibo almuerzo menu comedor upeu,Alimentación,69.19,Efectivo
+277,2026-10-08 16:00:00,Thursday,8,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,1.61,Plin
+278,2026-08-31 13:00:00,Monday,31,0,Gasto,compra de consulta y medicina topico upeu,Salud,21.92,Tarjeta Débito
+279,2026-09-28 14:00:00,Monday,28,0,Ingreso,propina fin de semana abuelos,Ingreso,51.0,Yape
+280,2026-10-23 08:00:00,Friday,23,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,1.71,Plin
+281,2026-08-11 22:00:00,Tuesday,11,0,Gasto,salida a tomar cafe con companeros,Entretenimiento,20.74,Plin
+282,2026-08-28 22:00:00,Friday,28,0,Gasto,recibo colectivo chosica a vitarte,Transporte,7.82,Efectivo
+283,2026-08-03 13:00:00,Monday,3,0,Gasto,compra de gaseosa inka kola helada 500ml,Gastos Hormiga,2.66,Tarjeta Débito
+284,2026-10-26 17:00:00,Monday,26,0,Gasto,recibo cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.45,Yape
+285,2026-09-25 14:00:00,Friday,25,0,Gasto,recibo salida a tomar cafe con companeros,Entretenimiento,21.46,Efectivo
+286,2026-08-04 15:00:00,Tuesday,4,0,Gasto,pago de cable cargador tipo c para celular,Servicios/Tecnología,16.63,Tarjeta Débito
+287,2026-08-24 19:00:00,Monday,24,0,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,5.82,Plin
+288,2026-11-03 19:00:00,Tuesday,3,0,Gasto,pasaje linea 1 metro de lima tarjeta,Transporte,5.83,Efectivo
+289,2026-08-14 11:00:00,Friday,14,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,1.83,Yape
+290,2026-08-12 18:00:00,Wednesday,12,0,Gasto,partido de futbol alquiler de cancha sintetica,Entretenimiento,10.04,Yape
+291,2026-11-01 14:00:00,Sunday,1,1,Gasto,pago de materiales para maqueta y exposicion,Educación/Materiales,18.47,Tarjeta Débito
+292,2026-08-19 09:00:00,Wednesday,19,0,Gasto,compra de vitaminas y jarabe para la tos,Salud,24.68,Efectivo
+293,2026-09-01 22:00:00,Tuesday,1,0,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,17.71,Tarjeta Débito
+294,2026-09-12 19:00:00,Saturday,12,1,Gasto,compra de partido de futbol alquiler de cancha sintetica,Entretenimiento,11.01,Plin
+295,2026-09-08 17:00:00,Tuesday,8,0,Gasto,compra de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,18.55,Efectivo
+296,2026-09-07 22:00:00,Monday,7,0,Ingreso,beca estimulo academico upeu,Ingreso,248.48,Tarjeta Débito
+297,2026-09-05 19:00:00,Saturday,5,1,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,13.08,Yape
+298,2026-11-02 21:00:00,Monday,2,0,Ingreso,propina fin de semana abuelos,Ingreso,60.69,Efectivo
+299,2026-11-15 09:00:00,Sunday,15,1,Gasto,gasto en snack de platano chifle salado,Gastos Hormiga,1.71,Efectivo
+300,2026-10-24 11:00:00,Saturday,24,1,Gasto,gasto en gaseosa inka kola helada 500ml,Gastos Hormiga,3.49,Tarjeta Débito
+301,2026-10-08 20:00:00,Thursday,8,0,Gasto,recibo helado artesanal parque chosica,Entretenimiento,9.16,Yape
+302,2026-11-07 14:00:00,Saturday,7,1,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,10.35,Tarjeta Débito
+303,2026-11-05 17:00:00,Thursday,5,0,Ingreso,venta de alfajores y queques en campus,Ingreso,45.3,Yape
+304,2026-09-03 14:00:00,Thursday,3,0,Gasto,compra de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,22.82,Plin
+305,2026-09-14 07:00:00,Monday,14,0,Gasto,vitaminas y jarabe para la tos,Salud,17.32,Plin
+306,2026-09-14 16:00:00,Monday,14,0,Gasto,gasto en garrafon de agua purificada 20 litros,Vivienda/Pensión,14.09,Tarjeta Débito
+307,2026-09-10 09:00:00,Thursday,10,0,Gasto,compra de pasaje combi chosicano ida y vuelta,Transporte,5.59,Plin
+308,2026-11-03 14:00:00,Tuesday,3,0,Gasto,recibo tramite certificado de notas facultad,Educación/Materiales,21.4,Tarjeta Débito
+309,2026-10-20 12:00:00,Tuesday,20,0,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,2.11,Tarjeta Débito
+310,2026-10-15 20:00:00,Thursday,15,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,42.57,Yape
+311,2026-10-13 10:00:00,Tuesday,13,0,Gasto,compra de tramite certificado de notas facultad,Educación/Materiales,17.96,Tarjeta Débito
+312,2026-10-07 17:00:00,Wednesday,7,0,Gasto,bolsa de piqueos papas lays,Gastos Hormiga,2.7,Plin
+313,2026-11-13 16:00:00,Friday,13,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,112.71,Plin
+314,2026-09-10 10:00:00,Thursday,10,0,Gasto,compra de mototaxi upeu porton a cuarto,Transporte,3.39,Tarjeta Débito
+315,2026-10-16 11:00:00,Friday,16,0,Gasto,gasto en galletas casino y chicles,Gastos Hormiga,2.45,Plin
+316,2026-10-11 12:00:00,Sunday,11,1,Gasto,compra de libro fisica universitaria segunda mano,Educación/Materiales,41.05,Efectivo
+317,2026-08-02 22:00:00,Sunday,2,1,Gasto,recibo bolsa de piqueos papas lays,Gastos Hormiga,3.31,Tarjeta Débito
+318,2026-09-23 21:00:00,Wednesday,23,0,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,4.17,Efectivo
+319,2026-08-22 21:00:00,Saturday,22,1,Gasto,recibo impresion 3d prototipo de ingenieria,Servicios/Tecnología,17.26,Efectivo
+320,2026-10-09 08:00:00,Friday,9,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,34.8,Plin
+321,2026-09-08 08:00:00,Tuesday,8,0,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,13.63,Plin
+322,2026-08-27 18:00:00,Thursday,27,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,194.92,Plin
+323,2026-10-18 11:00:00,Sunday,18,1,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,287.7,Plin
+324,2026-09-11 16:00:00,Friday,11,0,Gasto,pasta dental y cepillo de dientes,Salud,9.08,Tarjeta Débito
+325,2026-08-08 15:00:00,Saturday,8,1,Ingreso,propina fin de semana abuelos,Ingreso,79.1,Plin
+326,2026-09-01 11:00:00,Tuesday,1,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,17.84,Tarjeta Débito
+327,2026-09-18 21:00:00,Friday,18,0,Gasto,recibo taxi aplicacion emergencia de lluvia,Transporte,26.25,Efectivo
+328,2026-09-28 22:00:00,Monday,28,0,Gasto,gasto en desayuno cafeteria upeu pan con palta y avena,Alimentación,5.09,Yape
+329,2026-11-10 19:00:00,Tuesday,10,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,1.99,Efectivo
+330,2026-09-13 11:00:00,Sunday,13,1,Gasto,memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,18.55,Tarjeta Débito
+331,2026-08-03 10:00:00,Monday,3,0,Ingreso,propina fin de semana abuelos,Ingreso,60.89,Yape
+332,2026-09-24 13:00:00,Thursday,24,0,Ingreso,propina fin de semana abuelos,Ingreso,91.75,Efectivo
+333,2026-08-21 15:00:00,Friday,21,0,Gasto,salida al cine entrada y combo canchita,Entretenimiento,24.32,Plin
+334,2026-08-07 19:00:00,Friday,7,0,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,29.07,Tarjeta Débito
+335,2026-08-10 11:00:00,Monday,10,0,Gasto,recarga claro movil paquete de datos,Servicios/Tecnología,16.96,Tarjeta Débito
+336,2026-10-28 11:00:00,Wednesday,28,0,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,29.62,Efectivo
+337,2026-09-17 16:00:00,Thursday,17,0,Gasto,libro fisica universitaria segunda mano,Educación/Materiales,219.52,Tarjeta Débito
+338,2026-09-14 13:00:00,Monday,14,0,Gasto,recibo materiales para maqueta y exposicion,Educación/Materiales,32.16,Yape
+339,2026-11-23 10:00:00,Monday,23,0,Gasto,compra de taxi aplicacion emergencia de lluvia,Transporte,29.45,Plin
+340,2026-09-01 15:00:00,Tuesday,1,0,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,15.6,Yape
+341,2026-11-17 16:00:00,Tuesday,17,0,Gasto,compra de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,27.92,Plin
+342,2026-10-03 19:00:00,Saturday,3,1,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,25.57,Efectivo
+343,2026-09-10 11:00:00,Thursday,10,0,Gasto,recibo cafe pasado de maquina vaso,Gastos Hormiga,2.52,Yape
+344,2026-08-03 09:00:00,Monday,3,0,Gasto,pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,437.17,Efectivo
+345,2026-10-20 20:00:00,Tuesday,20,0,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,3.04,Yape
+346,2026-09-09 09:00:00,Wednesday,9,0,Gasto,recibo cuota de agua y luz de la habitacion,Vivienda/Pensión,29.8,Yape
+347,2026-09-09 20:00:00,Wednesday,9,0,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,221.55,Tarjeta Débito
+348,2026-10-18 08:00:00,Sunday,18,1,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.08,Plin
+349,2026-10-03 18:00:00,Saturday,3,1,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,6.27,Efectivo
+350,2026-11-02 10:00:00,Monday,2,0,Gasto,gasto en almuerzo vegetariano cafeteria campus,Alimentación,10.63,Yape
+351,2026-10-03 21:00:00,Saturday,3,1,Gasto,recibo hamburguesa artesanal salida nocturna,Alimentación,13.67,Yape
+352,2026-11-23 10:00:00,Monday,23,0,Gasto,almuerzo menu comedor upeu,Alimentación,9.47,Tarjeta Débito
+353,2026-08-20 12:00:00,Thursday,20,0,Ingreso,beca estimulo academico upeu,Ingreso,207.07,Tarjeta Débito
+354,2026-08-29 17:00:00,Saturday,29,1,Gasto,salida al cine entrada y combo canchita,Entretenimiento,27.72,Yape
+355,2026-08-23 14:00:00,Sunday,23,1,Gasto,empanada y jugo surtido descanso,Alimentación,8.07,Efectivo
+356,2026-09-11 09:00:00,Friday,11,0,Gasto,pago de almuerzo vegetariano cafeteria campus,Alimentación,10.75,Plin
+357,2026-09-29 18:00:00,Tuesday,29,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,17.6,Yape
+358,2026-09-22 07:00:00,Tuesday,22,0,Gasto,helado artesanal parque chosica,Entretenimiento,77.3,Efectivo
+359,2026-08-14 13:00:00,Friday,14,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,34.22,Plin
+360,2026-10-31 15:00:00,Saturday,31,1,Gasto,gasto en garrafon de agua purificada 20 litros,Vivienda/Pensión,16.21,Yape
+361,2026-10-14 10:00:00,Wednesday,14,0,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,3.07,Plin
+362,2026-08-31 16:00:00,Monday,31,0,Gasto,compra de partido de futbol alquiler de cancha sintetica,Entretenimiento,10.23,Yape
+363,2026-08-26 11:00:00,Wednesday,26,0,Gasto,mototaxi upeu porton a cuarto,Transporte,2.33,Tarjeta Débito
+364,2026-08-16 18:00:00,Sunday,16,1,Ingreso,propina fin de semana abuelos,Ingreso,61.63,Tarjeta Débito
+365,2026-09-03 10:00:00,Thursday,3,0,Gasto,pasta dental y cepillo de dientes,Salud,9.72,Plin
+366,2026-08-12 14:00:00,Wednesday,12,0,Ingreso,venta de alfajores y queques en campus,Ingreso,65.67,Efectivo
+367,2026-09-03 12:00:00,Thursday,3,0,Gasto,gasto en botella de agua mineral helada,Gastos Hormiga,2.06,Yape
+368,2026-09-29 10:00:00,Tuesday,29,0,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,8.62,Plin
+369,2026-08-17 13:00:00,Monday,17,0,Gasto,helado artesanal parque chosica,Entretenimiento,9.08,Yape
+370,2026-08-03 09:00:00,Monday,3,0,Gasto,recarga entel llamadas e internet,Servicios/Tecnología,19.05,Efectivo
+371,2026-08-16 08:00:00,Sunday,16,1,Ingreso,remesa mensual enviada por los padres,Ingreso,433.99,Tarjeta Débito
+372,2026-11-14 19:00:00,Saturday,14,1,Gasto,gasto en snack de platano chifle salado,Gastos Hormiga,1.76,Plin
+373,2026-09-05 15:00:00,Saturday,5,1,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.72,Efectivo
+374,2026-10-03 20:00:00,Saturday,3,1,Ingreso,venta de alfajores y queques en campus,Ingreso,43.05,Efectivo
+375,2026-09-19 11:00:00,Saturday,19,1,Gasto,garrafon de agua purificada 20 litros,Vivienda/Pensión,17.94,Efectivo
+376,2026-10-01 22:00:00,Thursday,1,0,Gasto,compra de partido de futbol alquiler de cancha sintetica,Entretenimiento,9.26,Plin
+377,2026-08-04 15:00:00,Tuesday,4,0,Gasto,compra de impresion 3d prototipo de ingenieria,Servicios/Tecnología,30.34,Plin
+378,2026-08-13 14:00:00,Thursday,13,0,Gasto,pasta dental y cepillo de dientes,Salud,14.11,Tarjeta Débito
+379,2026-09-15 12:00:00,Tuesday,15,0,Gasto,compra de helado artesanal parque chosica,Entretenimiento,11.4,Efectivo
+380,2026-10-12 11:00:00,Monday,12,0,Gasto,recibo compra de utiles de aseo detergente y jabon,Vivienda/Pensión,21.18,Yape
+381,2026-08-08 14:00:00,Saturday,8,1,Gasto,gasto en compras supermercado leche avena galletas,Alimentación,25.03,Plin
+382,2026-11-12 11:00:00,Thursday,12,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,15.33,Plin
+383,2026-11-08 10:00:00,Sunday,8,1,Gasto,compra de suscripcion mensual spotify plan universitario,Entretenimiento,13.31,Yape
+384,2026-09-13 16:00:00,Sunday,13,1,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,31.23,Efectivo
+385,2026-08-29 12:00:00,Saturday,29,1,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,12.29,Tarjeta Débito
+386,2026-11-17 08:00:00,Tuesday,17,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,17.68,Tarjeta Débito
+387,2026-08-19 17:00:00,Wednesday,19,0,Gasto,compra de cuota servicio internet wifi del cuarto,Vivienda/Pensión,23.36,Yape
+388,2026-11-14 17:00:00,Saturday,14,1,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,11.93,Yape
+389,2026-11-01 07:00:00,Sunday,1,1,Gasto,pago de cable cargador tipo c para celular,Servicios/Tecnología,23.5,Tarjeta Débito
+390,2026-09-14 19:00:00,Monday,14,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,18.25,Yape
+391,2026-09-07 07:00:00,Monday,7,0,Gasto,compra de pasaje linea 1 metro de lima tarjeta,Transporte,3.51,Yape
+392,2026-10-10 09:00:00,Saturday,10,1,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,19.42,Tarjeta Débito
+393,2026-08-21 08:00:00,Friday,21,0,Gasto,gasto en cuota de agua y luz de la habitacion,Vivienda/Pensión,40.92,Efectivo
+394,2026-10-24 16:00:00,Saturday,24,1,Gasto,gasto en pasaje combi chosicano ida y vuelta,Transporte,5.29,Plin
+395,2026-08-07 18:00:00,Friday,7,0,Gasto,recibo colectivo chosica a vitarte,Transporte,7.4,Plin
+396,2026-08-22 16:00:00,Saturday,22,1,Ingreso,venta de alfajores y queques en campus,Ingreso,82.19,Efectivo
+397,2026-11-09 19:00:00,Monday,9,0,Gasto,recibo paracetamol e ibuprofeno botica farmacia,Salud,7.1,Tarjeta Débito
+398,2026-09-17 12:00:00,Thursday,17,0,Gasto,gasto en vitaminas y jarabe para la tos,Salud,20.27,Yape
+399,2026-08-20 10:00:00,Thursday,20,0,Gasto,gasto en salida a tomar cafe con companeros,Entretenimiento,21.65,Yape
+400,2026-11-16 19:00:00,Monday,16,0,Gasto,gasto en bolsa de piqueos papas lays,Gastos Hormiga,3.15,Efectivo
+401,2026-08-11 19:00:00,Tuesday,11,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,21.39,Plin
+402,2026-08-16 21:00:00,Sunday,16,1,Gasto,pago de anillado e impresion proyecto final mineria,Educación/Materiales,11.89,Tarjeta Débito
+403,2026-08-26 11:00:00,Wednesday,26,0,Gasto,consulta y medicina topico upeu,Salud,11.31,Efectivo
+404,2026-11-18 15:00:00,Wednesday,18,0,Gasto,recibo desayuno emoliente con pan con tortilla,Alimentación,3.81,Tarjeta Débito
+405,2026-08-20 11:00:00,Thursday,20,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,5.34,Efectivo
+406,2026-11-21 20:00:00,Saturday,21,1,Gasto,recibo impresion 3d prototipo de ingenieria,Servicios/Tecnología,24.46,Tarjeta Débito
+407,2026-08-19 19:00:00,Wednesday,19,0,Gasto,pago de helado artesanal parque chosica,Entretenimiento,5.35,Efectivo
+408,2026-11-23 18:00:00,Monday,23,0,Gasto,compra de consulta y medicina topico upeu,Salud,22.64,Yape
+409,2026-11-20 14:00:00,Friday,20,0,Gasto,compra de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,26.75,Yape
+410,2026-08-25 21:00:00,Tuesday,25,0,Gasto,gasto en snack de platano chifle salado,Gastos Hormiga,2.64,Yape
+411,2026-10-05 12:00:00,Monday,5,0,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.82,Plin
+412,2026-11-21 13:00:00,Saturday,21,1,Gasto,gasto en pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,212.64,Plin
+413,2026-09-05 18:00:00,Saturday,5,1,Gasto,snack de platano chifle salado,Gastos Hormiga,2.52,Tarjeta Débito
+414,2026-10-16 21:00:00,Friday,16,0,Gasto,recibo impresion 3d prototipo de ingenieria,Servicios/Tecnología,22.0,Efectivo
+415,2026-11-04 09:00:00,Wednesday,4,0,Gasto,pago de gaseosa inka kola helada 500ml,Gastos Hormiga,3.35,Plin
+416,2026-11-18 14:00:00,Wednesday,18,0,Gasto,gasto en cuota servicio internet wifi del cuarto,Vivienda/Pensión,30.27,Yape
+417,2026-09-30 11:00:00,Wednesday,30,0,Gasto,compra de menu economico cerca upeu entrada y segundo,Alimentación,10.24,Efectivo
+418,2026-09-24 19:00:00,Thursday,24,0,Ingreso,venta de alfajores y queques en campus,Ingreso,52.6,Tarjeta Débito
+419,2026-09-08 19:00:00,Tuesday,8,0,Gasto,compra de compras supermercado leche avena galletas,Alimentación,47.46,Efectivo
+420,2026-09-08 10:00:00,Tuesday,8,0,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,32.65,Efectivo
+421,2026-08-25 11:00:00,Tuesday,25,0,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,301.02,Plin
+422,2026-11-01 07:00:00,Sunday,1,1,Gasto,gasto en consulta y medicina topico upeu,Salud,16.07,Plin
+423,2026-09-13 14:00:00,Sunday,13,1,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,21.6,Plin
+424,2026-09-07 10:00:00,Monday,7,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,15.58,Yape
+425,2026-08-29 18:00:00,Saturday,29,1,Gasto,compra de vitaminas y jarabe para la tos,Salud,22.43,Tarjeta Débito
+426,2026-11-17 10:00:00,Tuesday,17,0,Gasto,pago de recarga tarjeta lima pass metropolitano,Transporte,15.0,Tarjeta Débito
+427,2026-10-07 16:00:00,Wednesday,7,0,Gasto,pago de libro fisica universitaria segunda mano,Educación/Materiales,28.57,Tarjeta Débito
+428,2026-08-19 17:00:00,Wednesday,19,0,Ingreso,propina fin de semana abuelos,Ingreso,84.53,Tarjeta Débito
+429,2026-09-12 12:00:00,Saturday,12,1,Gasto,gasto en almuerzo menu comedor upeu,Alimentación,9.64,Plin
+430,2026-10-13 12:00:00,Tuesday,13,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,2.87,Tarjeta Débito
+431,2026-10-01 19:00:00,Thursday,1,0,Gasto,cuota servicio internet wifi del cuarto,Vivienda/Pensión,37.84,Plin
+432,2026-08-03 07:00:00,Monday,3,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,29.36,Efectivo
+433,2026-08-22 09:00:00,Saturday,22,1,Gasto,gasto en consulta y medicina topico upeu,Salud,20.92,Efectivo
+434,2026-09-25 11:00:00,Friday,25,0,Gasto,pago de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,19.98,Tarjeta Débito
+435,2026-08-03 14:00:00,Monday,3,0,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,18.85,Efectivo
+436,2026-10-31 08:00:00,Saturday,31,1,Gasto,recibo pasta dental y cepillo de dientes,Salud,8.39,Yape
+437,2026-10-23 07:00:00,Friday,23,0,Gasto,gasto en taxi aplicacion emergencia de lluvia,Transporte,20.7,Tarjeta Débito
+438,2026-10-29 11:00:00,Thursday,29,0,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,43.16,Efectivo
+439,2026-10-19 11:00:00,Monday,19,0,Gasto,compra de pasaje linea 1 metro de lima tarjeta,Transporte,3.34,Plin
+440,2026-10-17 13:00:00,Saturday,17,1,Gasto,gasto en cuota servicio internet wifi del cuarto,Vivienda/Pensión,25.91,Tarjeta Débito
+441,2026-08-27 22:00:00,Thursday,27,0,Gasto,almuerzo menu comedor upeu,Alimentación,13.44,Tarjeta Débito
+442,2026-08-20 09:00:00,Thursday,20,0,Gasto,compra de pasaje linea 1 metro de lima tarjeta,Transporte,4.93,Efectivo
+443,2026-09-03 21:00:00,Thursday,3,0,Gasto,compra de fotocopias e impresiones biblioteca separatas,Educación/Materiales,4.16,Tarjeta Débito
+444,2026-11-03 10:00:00,Tuesday,3,0,Gasto,pago de almuerzo menu comedor upeu,Alimentación,11.98,Efectivo
+445,2026-11-23 21:00:00,Monday,23,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,281.77,Yape
+446,2026-09-17 17:00:00,Thursday,17,0,Gasto,gasto en chupetin y caramelos quiosco campus,Gastos Hormiga,1.41,Tarjeta Débito
+447,2026-11-11 20:00:00,Wednesday,11,0,Gasto,pago de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,14.96,Plin
+448,2026-08-14 20:00:00,Friday,14,0,Ingreso,venta de alfajores y queques en campus,Ingreso,80.11,Tarjeta Débito
+449,2026-08-24 19:00:00,Monday,24,0,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,15.52,Tarjeta Débito
+450,2026-09-26 08:00:00,Saturday,26,1,Gasto,recibo suscripcion mensual spotify plan universitario,Entretenimiento,13.44,Plin
+451,2026-10-25 17:00:00,Sunday,25,1,Gasto,pago de taxi aplicacion emergencia de lluvia,Transporte,22.23,Tarjeta Débito
+452,2026-08-20 08:00:00,Thursday,20,0,Gasto,gasto en pago de carnet universitario upeu,Educación/Materiales,33.69,Tarjeta Débito
+453,2026-09-11 14:00:00,Friday,11,0,Gasto,recibo paracetamol e ibuprofeno botica farmacia,Salud,5.78,Tarjeta Débito
+454,2026-11-13 14:00:00,Friday,13,0,Gasto,gasto en impresion 3d prototipo de ingenieria,Servicios/Tecnología,16.76,Efectivo
+455,2026-08-16 22:00:00,Sunday,16,1,Gasto,gasto en desayuno cafeteria upeu pan con palta y avena,Alimentación,4.53,Yape
+456,2026-11-14 09:00:00,Saturday,14,1,Gasto,recibo pasta dental y cepillo de dientes,Salud,9.65,Efectivo
+457,2026-09-16 08:00:00,Wednesday,16,0,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,27.21,Efectivo
+458,2026-10-31 21:00:00,Saturday,31,1,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,288.78,Efectivo
+459,2026-10-10 18:00:00,Saturday,10,1,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,10.84,Tarjeta Débito
+460,2026-08-14 15:00:00,Friday,14,0,Gasto,gasto en pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,253.9,Plin
+461,2026-10-31 17:00:00,Saturday,31,1,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,2.62,Tarjeta Débito
+462,2026-10-24 11:00:00,Saturday,24,1,Ingreso,remesa mensual enviada por los padres,Ingreso,615.18,Yape
+463,2026-10-10 20:00:00,Saturday,10,1,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,28.84,Plin
+464,2026-08-14 19:00:00,Friday,14,0,Gasto,gasto en salida a tomar cafe con companeros,Entretenimiento,15.02,Plin
+465,2026-09-05 19:00:00,Saturday,5,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,217.93,Plin
+466,2026-08-18 20:00:00,Tuesday,18,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,13.69,Plin
+467,2026-08-26 13:00:00,Wednesday,26,0,Gasto,pago de consulta y medicina topico upeu,Salud,24.72,Plin
+468,2026-10-04 17:00:00,Sunday,4,1,Gasto,gasto en salida a tomar cafe con companeros,Entretenimiento,16.99,Tarjeta Débito
+469,2026-10-26 16:00:00,Monday,26,0,Ingreso,venta de alfajores y queques en campus,Ingreso,80.42,Yape
+470,2026-08-04 19:00:00,Tuesday,4,0,Gasto,compra de menu economico cerca upeu entrada y segundo,Alimentación,10.88,Efectivo
+471,2026-10-27 15:00:00,Tuesday,27,0,Gasto,pago de compras de viveres mercado fruta y verduras,Alimentación,46.38,Tarjeta Débito
+472,2026-08-14 14:00:00,Friday,14,0,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.68,Efectivo
+473,2026-10-28 08:00:00,Wednesday,28,0,Ingreso,venta de alfajores y queques en campus,Ingreso,60.83,Efectivo
+474,2026-10-10 08:00:00,Saturday,10,1,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,13.69,Tarjeta Débito
+475,2026-11-15 14:00:00,Sunday,15,1,Ingreso,devolucion de prestamo amigo companero,Ingreso,48.38,Efectivo
+476,2026-11-05 13:00:00,Thursday,5,0,Gasto,gasto en cuota servicio internet wifi del cuarto,Vivienda/Pensión,23.55,Plin
+477,2026-08-23 10:00:00,Sunday,23,1,Gasto,recibo cafe pasado de maquina vaso,Gastos Hormiga,1.9,Efectivo
+478,2026-08-01 17:00:00,Saturday,1,1,Gasto,pago de fotocopias e impresiones biblioteca separatas,Educación/Materiales,7.57,Efectivo
+479,2026-10-02 18:00:00,Friday,2,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,21.48,Plin
+480,2026-09-23 19:00:00,Wednesday,23,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,29.93,Tarjeta Débito
+481,2026-10-11 07:00:00,Sunday,11,1,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,14.33,Plin
+482,2026-08-06 17:00:00,Thursday,6,0,Gasto,compra de taxi aplicacion emergencia de lluvia,Transporte,23.1,Efectivo
+483,2026-10-05 21:00:00,Monday,5,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,10.14,Plin
+484,2026-11-07 07:00:00,Saturday,7,1,Gasto,gasto en cuota de agua y luz de la habitacion,Vivienda/Pensión,45.07,Tarjeta Débito
+485,2026-10-22 09:00:00,Thursday,22,0,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,6.3,Yape
+486,2026-08-07 12:00:00,Friday,7,0,Gasto,compra de pasaje corredor rojo javier prado,Transporte,4.93,Tarjeta Débito
+487,2026-09-25 17:00:00,Friday,25,0,Gasto,recibo pasaje combi chosicano ida y vuelta,Transporte,3.25,Yape
+488,2026-10-29 09:00:00,Thursday,29,0,Gasto,compra de colectivo chosica a vitarte,Transporte,8.03,Tarjeta Débito
+489,2026-09-18 19:00:00,Friday,18,0,Gasto,pago de hamburguesa artesanal salida nocturna,Alimentación,17.33,Tarjeta Débito
+490,2026-11-10 16:00:00,Tuesday,10,0,Ingreso,propina fin de semana abuelos,Ingreso,50.86,Efectivo
+491,2026-08-02 11:00:00,Sunday,2,1,Gasto,recibo desayuno emoliente con pan con tortilla,Alimentación,3.49,Yape
+492,2026-09-09 13:00:00,Wednesday,9,0,Gasto,gasto en cuota netflix compartido con amigos,Entretenimiento,17.25,Plin
+493,2026-08-21 12:00:00,Friday,21,0,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,6.81,Yape
+494,2026-11-17 21:00:00,Tuesday,17,0,Gasto,colectivo chosica a vitarte,Transporte,6.25,Tarjeta Débito
+495,2026-09-12 18:00:00,Saturday,12,1,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,354.88,Efectivo
+496,2026-10-02 21:00:00,Friday,2,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,12.52,Efectivo
+497,2026-09-24 12:00:00,Thursday,24,0,Gasto,gasto en cuota de agua y luz de la habitacion,Vivienda/Pensión,28.3,Efectivo
+498,2026-11-21 22:00:00,Saturday,21,1,Gasto,gasto en salida al cine entrada y combo canchita,Entretenimiento,27.38,Yape
+499,2026-11-16 15:00:00,Monday,16,0,Ingreso,propina fin de semana abuelos,Ingreso,92.39,Plin
+500,2026-09-03 09:00:00,Thursday,3,0,Gasto,compras supermercado leche avena galletas,Alimentación,57.51,Plin
+501,2026-08-05 15:00:00,Wednesday,5,0,Gasto,compra de recarga entel llamadas e internet,Servicios/Tecnología,13.92,Efectivo
+502,2026-08-18 21:00:00,Tuesday,18,0,Gasto,compra de taxi aplicacion emergencia de lluvia,Transporte,22.53,Plin
+503,2026-11-05 11:00:00,Thursday,5,0,Gasto,gasto en libro fisica universitaria segunda mano,Educación/Materiales,43.48,Tarjeta Débito
+504,2026-08-30 09:00:00,Sunday,30,1,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,329.47,Tarjeta Débito
+505,2026-09-30 21:00:00,Wednesday,30,0,Ingreso,remesa mensual enviada por los padres,Ingreso,840.29,Efectivo
+506,2026-08-14 15:00:00,Friday,14,0,Gasto,recibo pasta dental y cepillo de dientes,Salud,12.56,Tarjeta Débito
+507,2026-09-16 09:00:00,Wednesday,16,0,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.11,Efectivo
+508,2026-10-02 22:00:00,Friday,2,0,Ingreso,remesa mensual enviada por los padres,Ingreso,600.92,Plin
+509,2026-09-26 12:00:00,Saturday,26,1,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,6.87,Yape
+510,2026-10-24 14:00:00,Saturday,24,1,Gasto,helado artesanal parque chosica,Entretenimiento,8.37,Plin
+511,2026-10-15 12:00:00,Thursday,15,0,Gasto,pago de gaseosa inka kola helada 500ml,Gastos Hormiga,2.54,Plin
+512,2026-08-18 08:00:00,Tuesday,18,0,Ingreso,propina fin de semana abuelos,Ingreso,33.91,Efectivo
+513,2026-08-24 19:00:00,Monday,24,0,Gasto,compras de viveres mercado fruta y verduras,Alimentación,27.58,Tarjeta Débito
+514,2026-11-20 22:00:00,Friday,20,0,Gasto,pago de bolsa de piqueos papas lays,Gastos Hormiga,3.59,Plin
+515,2026-10-19 15:00:00,Monday,19,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,12.13,Tarjeta Débito
+516,2026-08-17 10:00:00,Monday,17,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,2.11,Yape
+517,2026-11-21 10:00:00,Saturday,21,1,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.13,Yape
+518,2026-10-29 20:00:00,Thursday,29,0,Gasto,compra de cable cargador tipo c para celular,Servicios/Tecnología,19.66,Yape
+519,2026-09-24 11:00:00,Thursday,24,0,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,349.57,Efectivo
+520,2026-08-25 07:00:00,Tuesday,25,0,Gasto,recibo desayuno emoliente con pan con tortilla,Alimentación,18.46,Efectivo
+521,2026-09-22 18:00:00,Tuesday,22,0,Gasto,recibo snack de platano chifle salado,Gastos Hormiga,1.88,Tarjeta Débito
+522,2026-10-12 18:00:00,Monday,12,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,1.91,Tarjeta Débito
+523,2026-08-23 18:00:00,Sunday,23,1,Gasto,compra de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,24.93,Tarjeta Débito
+524,2026-11-03 11:00:00,Tuesday,3,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,24.76,Plin
+525,2026-09-27 12:00:00,Sunday,27,1,Gasto,compra de botella de agua mineral helada,Gastos Hormiga,2.3,Yape
+526,2026-08-21 19:00:00,Friday,21,0,Ingreso,remesa mensual enviada por los padres,Ingreso,752.18,Plin
+527,2026-09-30 20:00:00,Wednesday,30,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,5.8,Tarjeta Débito
+528,2026-09-21 16:00:00,Monday,21,0,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,12.63,Efectivo
+529,2026-08-25 08:00:00,Tuesday,25,0,Gasto,pago de garrafon de agua purificada 20 litros,Vivienda/Pensión,16.04,Yape
+530,2026-08-21 09:00:00,Friday,21,0,Ingreso,beca estimulo academico upeu,Ingreso,279.89,Tarjeta Débito
+531,2026-09-21 13:00:00,Monday,21,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,3.85,Efectivo
+532,2026-09-14 15:00:00,Monday,14,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,26.5,Tarjeta Débito
+533,2026-10-04 10:00:00,Sunday,4,1,Gasto,consulta y medicina topico upeu,Salud,22.04,Efectivo
+534,2026-10-28 21:00:00,Wednesday,28,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,172.54,Plin
+535,2026-11-05 17:00:00,Thursday,5,0,Ingreso,venta de alfajores y queques en campus,Ingreso,74.08,Yape
+536,2026-10-01 10:00:00,Thursday,1,0,Gasto,pago de snack de platano chifle salado,Gastos Hormiga,2.52,Efectivo
+537,2026-09-22 18:00:00,Tuesday,22,0,Gasto,pago de compras de viveres mercado fruta y verduras,Alimentación,30.06,Efectivo
+538,2026-08-10 12:00:00,Monday,10,0,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,12.15,Plin
+539,2026-10-03 13:00:00,Saturday,3,1,Gasto,pago de cuota servicio internet wifi del cuarto,Vivienda/Pensión,24.58,Efectivo
+540,2026-08-20 10:00:00,Thursday,20,0,Gasto,recibo recarga tarjeta lima pass metropolitano,Transporte,10.07,Yape
+541,2026-11-17 22:00:00,Tuesday,17,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,14.08,Efectivo
+542,2026-09-20 14:00:00,Sunday,20,1,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,6.8,Yape
+543,2026-10-04 18:00:00,Sunday,4,1,Gasto,pago de carnet universitario upeu,Educación/Materiales,31.98,Yape
+544,2026-08-02 13:00:00,Sunday,2,1,Gasto,compra de pasaje bus metropolitano alimentador,Transporte,5.64,Efectivo
+545,2026-08-31 15:00:00,Monday,31,0,Gasto,pago de salida al cine entrada y combo canchita,Entretenimiento,26.48,Efectivo
+546,2026-09-16 19:00:00,Wednesday,16,0,Gasto,recibo libro fisica universitaria segunda mano,Educación/Materiales,37.15,Efectivo
+547,2026-11-11 14:00:00,Wednesday,11,0,Gasto,pago de galletas casino y chicles,Gastos Hormiga,2.7,Tarjeta Débito
+548,2026-11-12 07:00:00,Thursday,12,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,15.34,Tarjeta Débito
+549,2026-09-08 15:00:00,Tuesday,8,0,Gasto,empanada y jugo surtido descanso,Alimentación,7.42,Efectivo
+550,2026-09-30 10:00:00,Wednesday,30,0,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,24.13,Efectivo
+551,2026-09-14 07:00:00,Monday,14,0,Gasto,recibo helado artesanal parque chosica,Entretenimiento,6.39,Plin
+552,2026-11-08 16:00:00,Sunday,8,1,Gasto,cable cargador tipo c para celular,Servicios/Tecnología,16.95,Plin
+553,2026-11-20 12:00:00,Friday,20,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,12.0,Yape
+554,2026-08-11 12:00:00,Tuesday,11,0,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,30.08,Tarjeta Débito
+555,2026-09-04 21:00:00,Friday,4,0,Gasto,recibo helado artesanal parque chosica,Entretenimiento,8.65,Plin
+556,2026-08-24 07:00:00,Monday,24,0,Gasto,cuota servicio internet wifi del cuarto,Vivienda/Pensión,24.21,Yape
+557,2026-08-09 22:00:00,Sunday,9,1,Gasto,recibo empanada y jugo surtido descanso,Alimentación,7.68,Efectivo
+558,2026-10-19 11:00:00,Monday,19,0,Gasto,pago de cafe pasado de maquina vaso,Gastos Hormiga,1.87,Plin
+559,2026-08-17 12:00:00,Monday,17,0,Gasto,gasto en salida al cine entrada y combo canchita,Entretenimiento,25.94,Efectivo
+560,2026-10-10 21:00:00,Saturday,10,1,Gasto,recibo pago de carnet universitario upeu,Educación/Materiales,29.35,Efectivo
+561,2026-09-14 22:00:00,Monday,14,0,Gasto,compra de recarga tarjeta lima pass metropolitano,Transporte,13.66,Efectivo
+562,2026-08-02 07:00:00,Sunday,2,1,Gasto,compra de tramite certificado de notas facultad,Educación/Materiales,169.45,Tarjeta Débito
+563,2026-09-08 07:00:00,Tuesday,8,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,14.37,Plin
+564,2026-09-22 20:00:00,Tuesday,22,0,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,20.51,Plin
+565,2026-10-06 15:00:00,Tuesday,6,0,Gasto,pago de vitaminas y jarabe para la tos,Salud,32.07,Efectivo
+566,2026-08-15 21:00:00,Saturday,15,1,Gasto,gasto en pasta dental y cepillo de dientes,Salud,39.89,Yape
+567,2026-08-24 10:00:00,Monday,24,0,Gasto,pago de carnet universitario upeu,Educación/Materiales,27.33,Tarjeta Débito
+568,2026-08-28 17:00:00,Friday,28,0,Gasto,gasto en memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,26.36,Yape
+569,2026-11-16 11:00:00,Monday,16,0,Gasto,recibo gaseosa inka kola helada 500ml,Gastos Hormiga,2.97,Efectivo
+570,2026-11-13 19:00:00,Friday,13,0,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,6.2,Yape
+571,2026-08-26 21:00:00,Wednesday,26,0,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,4.86,Efectivo
+572,2026-08-21 08:00:00,Friday,21,0,Gasto,gasto en colectivo chosica a vitarte,Transporte,8.19,Yape
+573,2026-11-19 13:00:00,Thursday,19,0,Ingreso,propina fin de semana abuelos,Ingreso,74.3,Efectivo
+574,2026-08-02 12:00:00,Sunday,2,1,Gasto,pago de taxi aplicacion emergencia de lluvia,Transporte,15.13,Tarjeta Débito
+575,2026-10-28 11:00:00,Wednesday,28,0,Gasto,pago de pasaje corredor rojo javier prado,Transporte,5.25,Efectivo
+576,2026-11-06 08:00:00,Friday,6,0,Gasto,pago de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,12.88,Efectivo
+577,2026-11-12 21:00:00,Thursday,12,0,Gasto,compra de empanada y jugo surtido descanso,Alimentación,7.54,Yape
+578,2026-10-02 21:00:00,Friday,2,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,11.87,Tarjeta Débito
+579,2026-09-05 12:00:00,Saturday,5,1,Gasto,compra de pago de carnet universitario upeu,Educación/Materiales,33.19,Tarjeta Débito
+580,2026-08-01 19:00:00,Saturday,1,1,Gasto,compra de desayuno emoliente con pan con tortilla,Alimentación,4.44,Yape
+581,2026-10-24 19:00:00,Saturday,24,1,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,27.26,Efectivo
+582,2026-08-15 10:00:00,Saturday,15,1,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,3.71,Yape
+583,2026-10-02 13:00:00,Friday,2,0,Gasto,gasto en snack de platano chifle salado,Gastos Hormiga,2.29,Efectivo
+584,2026-08-07 18:00:00,Friday,7,0,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,5.62,Yape
+585,2026-09-29 08:00:00,Tuesday,29,0,Gasto,compra de botella de agua mineral helada,Gastos Hormiga,2.29,Efectivo
+586,2026-10-07 08:00:00,Wednesday,7,0,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,11.68,Plin
+587,2026-10-08 19:00:00,Thursday,8,0,Gasto,pago de garrafon de agua purificada 20 litros,Vivienda/Pensión,15.35,Yape
+588,2026-11-07 18:00:00,Saturday,7,1,Gasto,pago de gaseosa inka kola helada 500ml,Gastos Hormiga,3.29,Efectivo
+589,2026-10-24 12:00:00,Saturday,24,1,Gasto,compra de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,24.6,Efectivo
+590,2026-09-22 20:00:00,Tuesday,22,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,16.76,Efectivo
+591,2026-09-16 21:00:00,Wednesday,16,0,Gasto,gaseosa inka kola helada 500ml,Gastos Hormiga,3.48,Plin
+592,2026-11-22 16:00:00,Sunday,22,1,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,20.65,Efectivo
+593,2026-10-10 11:00:00,Saturday,10,1,Gasto,pago de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,19.66,Plin
+594,2026-08-30 15:00:00,Sunday,30,1,Gasto,recibo taxi aplicacion emergencia de lluvia,Transporte,28.77,Efectivo
+595,2026-11-10 22:00:00,Tuesday,10,0,Gasto,colectivo chosica a vitarte,Transporte,8.65,Yape
+596,2026-11-08 08:00:00,Sunday,8,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,202.19,Tarjeta Débito
+597,2026-09-23 10:00:00,Wednesday,23,0,Ingreso,propina fin de semana abuelos,Ingreso,82.34,Yape
+598,2026-10-21 19:00:00,Wednesday,21,0,Gasto,recibo almuerzo vegetariano cafeteria campus,Alimentación,12.39,Plin
+599,2026-08-20 08:00:00,Thursday,20,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,1.86,Tarjeta Débito
+600,2026-09-07 19:00:00,Monday,7,0,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,13.04,Tarjeta Débito
+601,2026-09-03 09:00:00,Thursday,3,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,2.26,Plin
+602,2026-10-02 19:00:00,Friday,2,0,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,17.98,Plin
+603,2026-08-10 15:00:00,Monday,10,0,Gasto,recibo helado artesanal parque chosica,Entretenimiento,5.63,Tarjeta Débito
+604,2026-09-16 18:00:00,Wednesday,16,0,Gasto,salida a tomar cafe con companeros,Entretenimiento,19.24,Efectivo
+605,2026-10-18 21:00:00,Sunday,18,1,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,12.0,Yape
+606,2026-08-15 08:00:00,Saturday,15,1,Gasto,cuota mensualidad matricula universidad upeu,Educación/Materiales,487.31,Efectivo
+607,2026-09-27 22:00:00,Sunday,27,1,Gasto,pago de garrafon de agua purificada 20 litros,Vivienda/Pensión,13.22,Efectivo
+608,2026-10-10 22:00:00,Saturday,10,1,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.5,Yape
+609,2026-09-02 12:00:00,Wednesday,2,0,Gasto,compra de garrafon de agua purificada 20 litros,Vivienda/Pensión,12.32,Yape
+610,2026-08-09 19:00:00,Sunday,9,1,Gasto,suscripcion mensual spotify plan universitario,Entretenimiento,12.48,Tarjeta Débito
+611,2026-08-30 19:00:00,Sunday,30,1,Gasto,gasto en pasaje bus metropolitano alimentador,Transporte,6.53,Plin
+612,2026-08-26 21:00:00,Wednesday,26,0,Gasto,pago de almuerzo menu comedor upeu,Alimentación,13.53,Tarjeta Débito
+613,2026-09-20 12:00:00,Sunday,20,1,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,22.02,Efectivo
+614,2026-11-12 08:00:00,Thursday,12,0,Gasto,botella de agua mineral helada,Gastos Hormiga,2.44,Plin
+615,2026-08-20 17:00:00,Thursday,20,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,25.49,Tarjeta Débito
+616,2026-10-06 14:00:00,Tuesday,6,0,Gasto,compra de materiales para maqueta y exposicion,Educación/Materiales,37.74,Plin
+617,2026-08-27 11:00:00,Thursday,27,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,40.66,Plin
+618,2026-09-25 11:00:00,Friday,25,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,23.36,Yape
+619,2026-08-24 17:00:00,Monday,24,0,Gasto,compra de fotocopias e impresiones biblioteca separatas,Educación/Materiales,7.28,Tarjeta Débito
+620,2026-09-08 21:00:00,Tuesday,8,0,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,6.07,Efectivo
+621,2026-10-17 14:00:00,Saturday,17,1,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,219.87,Plin
+622,2026-10-04 22:00:00,Sunday,4,1,Gasto,gasto en cuota netflix compartido con amigos,Entretenimiento,13.93,Plin
+623,2026-08-29 08:00:00,Saturday,29,1,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,27.79,Plin
+624,2026-11-05 13:00:00,Thursday,5,0,Gasto,gasto en impresion 3d prototipo de ingenieria,Servicios/Tecnología,28.76,Plin
+625,2026-09-24 19:00:00,Thursday,24,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.09,Yape
+626,2026-10-06 10:00:00,Tuesday,6,0,Gasto,recibo menu economico cerca upeu entrada y segundo,Alimentación,9.92,Yape
+627,2026-10-11 19:00:00,Sunday,11,1,Gasto,compra de menu economico cerca upeu entrada y segundo,Alimentación,9.48,Efectivo
+628,2026-09-29 12:00:00,Tuesday,29,0,Gasto,pago de compras supermercado leche avena galletas,Alimentación,43.54,Yape
+629,2026-11-01 10:00:00,Sunday,1,1,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,23.09,Tarjeta Débito
+630,2026-10-15 13:00:00,Thursday,15,0,Ingreso,remesa mensual enviada por los padres,Ingreso,475.04,Plin
+631,2026-10-31 10:00:00,Saturday,31,1,Gasto,memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,24.29,Plin
+632,2026-09-18 19:00:00,Friday,18,0,Gasto,recibo tramite certificado de notas facultad,Educación/Materiales,28.07,Plin
+633,2026-11-20 11:00:00,Friday,20,0,Gasto,compra de empanada y jugo surtido descanso,Alimentación,6.08,Tarjeta Débito
+634,2026-09-06 12:00:00,Sunday,6,1,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,19.34,Tarjeta Débito
+635,2026-10-03 22:00:00,Saturday,3,1,Gasto,gasto en desayuno emoliente con pan con tortilla,Alimentación,3.09,Tarjeta Débito
+636,2026-09-28 20:00:00,Monday,28,0,Gasto,recibo menu economico cerca upeu entrada y segundo,Alimentación,8.75,Plin
+637,2026-08-07 12:00:00,Friday,7,0,Gasto,pago de suscripcion mensual spotify plan universitario,Entretenimiento,13.61,Efectivo
+638,2026-09-12 09:00:00,Saturday,12,1,Gasto,pago de galletas casino y chicles,Gastos Hormiga,2.51,Plin
+639,2026-09-28 18:00:00,Monday,28,0,Ingreso,remesa mensual enviada por los padres,Ingreso,734.26,Efectivo
+640,2026-09-17 19:00:00,Thursday,17,0,Gasto,recibo botella de agua mineral helada,Gastos Hormiga,1.56,Yape
+641,2026-10-28 15:00:00,Wednesday,28,0,Gasto,pago de bolsa de piqueos papas lays,Gastos Hormiga,3.39,Yape
+642,2026-10-13 09:00:00,Tuesday,13,0,Gasto,recibo vitaminas y jarabe para la tos,Salud,31.96,Efectivo
+643,2026-08-17 22:00:00,Monday,17,0,Gasto,pago de cable cargador tipo c para celular,Servicios/Tecnología,23.49,Efectivo
+644,2026-08-25 07:00:00,Tuesday,25,0,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,18.0,Tarjeta Débito
+645,2026-08-06 17:00:00,Thursday,6,0,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,372.5,Yape
+646,2026-09-09 16:00:00,Wednesday,9,0,Gasto,suscripcion mensual spotify plan universitario,Entretenimiento,13.27,Yape
+647,2026-11-15 12:00:00,Sunday,15,1,Gasto,gasto en helado artesanal parque chosica,Entretenimiento,11.41,Plin
+648,2026-10-01 11:00:00,Thursday,1,0,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,14.49,Efectivo
+649,2026-10-12 17:00:00,Monday,12,0,Gasto,recibo menu economico cerca upeu entrada y segundo,Alimentación,10.58,Efectivo
+650,2026-08-09 11:00:00,Sunday,9,1,Gasto,gasto en almuerzo vegetariano cafeteria campus,Alimentación,12.76,Tarjeta Débito
+651,2026-08-24 10:00:00,Monday,24,0,Ingreso,beca estimulo academico upeu,Ingreso,261.66,Efectivo
+652,2026-10-30 08:00:00,Friday,30,0,Gasto,pago de recarga tarjeta lima pass metropolitano,Transporte,13.72,Efectivo
+653,2026-08-28 16:00:00,Friday,28,0,Gasto,pago de suscripcion mensual spotify plan universitario,Entretenimiento,13.73,Yape
+654,2026-11-11 22:00:00,Wednesday,11,0,Ingreso,propina fin de semana abuelos,Ingreso,43.31,Tarjeta Débito
+655,2026-11-02 16:00:00,Monday,2,0,Gasto,recibo cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,14.77,Yape
+656,2026-09-28 19:00:00,Monday,28,0,Gasto,compra de pasaje combi chosicano ida y vuelta,Transporte,6.73,Yape
+657,2026-09-12 21:00:00,Saturday,12,1,Ingreso,remesa mensual enviada por los padres,Ingreso,610.29,Efectivo
+658,2026-08-03 16:00:00,Monday,3,0,Gasto,pago de cuota servicio internet wifi del cuarto,Vivienda/Pensión,23.85,Efectivo
+659,2026-11-07 21:00:00,Saturday,7,1,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,50.25,Yape
+660,2026-08-27 18:00:00,Thursday,27,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,10.74,Efectivo
+661,2026-10-18 17:00:00,Sunday,18,1,Gasto,cena chifa chaufa con wantan,Alimentación,12.82,Yape
+662,2026-09-19 08:00:00,Saturday,19,1,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.84,Tarjeta Débito
+663,2026-10-18 18:00:00,Sunday,18,1,Gasto,garrafon de agua purificada 20 litros,Vivienda/Pensión,17.84,Tarjeta Débito
+664,2026-10-12 11:00:00,Monday,12,0,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,13.1,Tarjeta Débito
+665,2026-09-30 14:00:00,Wednesday,30,0,Ingreso,propina fin de semana abuelos,Ingreso,90.28,Efectivo
+666,2026-09-16 19:00:00,Wednesday,16,0,Gasto,gasto en salida al cine entrada y combo canchita,Entretenimiento,26.29,Yape
+667,2026-09-14 22:00:00,Monday,14,0,Gasto,compra de cuota mensualidad matricula universidad upeu,Educación/Materiales,591.78,Yape
+668,2026-09-21 10:00:00,Monday,21,0,Gasto,recibo colectivo chosica a vitarte,Transporte,7.3,Plin
+669,2026-10-19 14:00:00,Monday,19,0,Gasto,cable cargador tipo c para celular,Servicios/Tecnología,16.43,Tarjeta Débito
+670,2026-11-09 20:00:00,Monday,9,0,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,12.08,Tarjeta Débito
+671,2026-08-15 21:00:00,Saturday,15,1,Gasto,pago de recarga tarjeta lima pass metropolitano,Transporte,13.08,Yape
+672,2026-10-27 19:00:00,Tuesday,27,0,Gasto,pago de desayuno cafeteria upeu pan con palta y avena,Alimentación,5.54,Yape
+673,2026-11-05 11:00:00,Thursday,5,0,Gasto,compra de impresion 3d prototipo de ingenieria,Servicios/Tecnología,22.8,Plin
+674,2026-08-27 17:00:00,Thursday,27,0,Gasto,compra de vitaminas y jarabe para la tos,Salud,34.81,Tarjeta Débito
+675,2026-11-17 11:00:00,Tuesday,17,0,Ingreso,remesa mensual enviada por los padres,Ingreso,534.61,Yape
+676,2026-08-01 18:00:00,Saturday,1,1,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,7.45,Efectivo
+677,2026-10-31 19:00:00,Saturday,31,1,Gasto,pago de bolsa de piqueos papas lays,Gastos Hormiga,3.32,Plin
+678,2026-10-11 19:00:00,Sunday,11,1,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,10.02,Plin
+679,2026-08-18 07:00:00,Tuesday,18,0,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,13.95,Plin
+680,2026-08-11 11:00:00,Tuesday,11,0,Gasto,gasto en botella de agua mineral helada,Gastos Hormiga,2.39,Tarjeta Débito
+681,2026-10-19 12:00:00,Monday,19,0,Gasto,gasto en bolsa de piqueos papas lays,Gastos Hormiga,2.77,Tarjeta Débito
+682,2026-10-17 07:00:00,Saturday,17,1,Gasto,compra de garrafon de agua purificada 20 litros,Vivienda/Pensión,14.47,Efectivo
+683,2026-08-05 08:00:00,Wednesday,5,0,Gasto,recibo suscripcion mensual spotify plan universitario,Entretenimiento,12.86,Plin
+684,2026-11-02 15:00:00,Monday,2,0,Gasto,pago de pasaje linea 1 metro de lima tarjeta,Transporte,4.42,Yape
+685,2026-10-27 16:00:00,Tuesday,27,0,Gasto,salida a tomar cafe con companeros,Entretenimiento,15.63,Tarjeta Débito
+686,2026-10-13 17:00:00,Tuesday,13,0,Gasto,pago de consulta y medicina topico upeu,Salud,10.53,Efectivo
+687,2026-11-02 15:00:00,Monday,2,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,26.46,Efectivo
+688,2026-11-12 07:00:00,Thursday,12,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,2.15,Efectivo
+689,2026-08-17 15:00:00,Monday,17,0,Gasto,paracetamol e ibuprofeno botica farmacia,Salud,8.83,Plin
+690,2026-10-24 21:00:00,Saturday,24,1,Gasto,pago de cuota mensualidad matricula universidad upeu,Educación/Materiales,543.97,Yape
+691,2026-09-13 09:00:00,Sunday,13,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,240.09,Plin
+692,2026-11-16 22:00:00,Monday,16,0,Gasto,gasto en botella de agua mineral helada,Gastos Hormiga,1.74,Plin
+693,2026-08-27 18:00:00,Thursday,27,0,Gasto,paracetamol e ibuprofeno botica farmacia,Salud,5.34,Efectivo
+694,2026-09-30 14:00:00,Wednesday,30,0,Gasto,compra de chupetin y caramelos quiosco campus,Gastos Hormiga,1.22,Yape
+695,2026-09-06 21:00:00,Sunday,6,1,Gasto,salida a tomar cafe con companeros,Entretenimiento,11.17,Efectivo
+696,2026-11-17 20:00:00,Tuesday,17,0,Gasto,compra de consulta y medicina topico upeu,Salud,14.01,Tarjeta Débito
+697,2026-09-29 14:00:00,Tuesday,29,0,Gasto,compra de garrafon de agua purificada 20 litros,Vivienda/Pensión,16.07,Efectivo
+698,2026-10-10 07:00:00,Saturday,10,1,Gasto,gasto en pasaje combi chosicano ida y vuelta,Transporte,3.39,Tarjeta Débito
+699,2026-09-14 14:00:00,Monday,14,0,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,5.24,Plin
+700,2026-10-16 10:00:00,Friday,16,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,3.39,Plin
+701,2026-11-23 10:00:00,Monday,23,0,Gasto,gasto en consulta y medicina topico upeu,Salud,19.91,Tarjeta Débito
+702,2026-09-05 20:00:00,Saturday,5,1,Gasto,pago de salida al cine entrada y combo canchita,Entretenimiento,31.27,Yape
+703,2026-09-18 19:00:00,Friday,18,0,Gasto,compra de compras de viveres mercado fruta y verduras,Alimentación,26.23,Plin
+704,2026-10-18 19:00:00,Sunday,18,1,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,15.41,Yape
+705,2026-09-26 15:00:00,Saturday,26,1,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,5.18,Yape
+706,2026-11-23 22:00:00,Monday,23,0,Gasto,gasto en almuerzo menu comedor upeu,Alimentación,9.6,Tarjeta Débito
+707,2026-10-13 07:00:00,Tuesday,13,0,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,17.25,Yape
+708,2026-10-09 14:00:00,Friday,9,0,Gasto,recibo recarga claro movil paquete de datos,Servicios/Tecnología,15.35,Efectivo
+709,2026-10-27 16:00:00,Tuesday,27,0,Gasto,recibo pasaje bus metropolitano alimentador,Transporte,6.49,Tarjeta Débito
+710,2026-11-06 16:00:00,Friday,6,0,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.96,Tarjeta Débito
+711,2026-11-23 10:00:00,Monday,23,0,Gasto,partido de futbol alquiler de cancha sintetica,Entretenimiento,14.2,Plin
+712,2026-08-18 08:00:00,Tuesday,18,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,16.26,Efectivo
+713,2026-10-03 21:00:00,Saturday,3,1,Ingreso,remesa mensual enviada por los padres,Ingreso,368.52,Yape
+714,2026-09-13 08:00:00,Sunday,13,1,Gasto,gasto en garrafon de agua purificada 20 litros,Vivienda/Pensión,17.64,Plin
+715,2026-11-03 14:00:00,Tuesday,3,0,Ingreso,remesa mensual enviada por los padres,Ingreso,717.73,Tarjeta Débito
+716,2026-10-23 07:00:00,Friday,23,0,Gasto,pago de menu economico cerca upeu entrada y segundo,Alimentación,7.56,Efectivo
+717,2026-11-14 10:00:00,Saturday,14,1,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,9.14,Plin
+718,2026-08-09 13:00:00,Sunday,9,1,Gasto,cafe pasado de maquina vaso,Gastos Hormiga,2.96,Plin
+719,2026-09-11 13:00:00,Friday,11,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,16.81,Tarjeta Débito
+720,2026-08-22 18:00:00,Saturday,22,1,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,10.41,Tarjeta Débito
+721,2026-11-08 12:00:00,Sunday,8,1,Gasto,recarga claro movil paquete de datos,Servicios/Tecnología,10.07,Efectivo
+722,2026-09-23 22:00:00,Wednesday,23,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,35.69,Plin
+723,2026-10-18 08:00:00,Sunday,18,1,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,27.54,Efectivo
+724,2026-09-23 07:00:00,Wednesday,23,0,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,444.2,Plin
+725,2026-09-29 13:00:00,Tuesday,29,0,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,371.31,Tarjeta Débito
+726,2026-10-03 12:00:00,Saturday,3,1,Gasto,compra de almuerzo menu comedor upeu,Alimentación,9.71,Efectivo
+727,2026-10-18 21:00:00,Sunday,18,1,Gasto,pago de compras supermercado leche avena galletas,Alimentación,31.32,Yape
+728,2026-08-10 14:00:00,Monday,10,0,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,13.23,Plin
+729,2026-11-08 10:00:00,Sunday,8,1,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,6.54,Plin
+730,2026-08-10 22:00:00,Monday,10,0,Gasto,pago de empanada y jugo surtido descanso,Alimentación,5.76,Plin
+731,2026-09-19 18:00:00,Saturday,19,1,Gasto,compra de cuota servicio internet wifi del cuarto,Vivienda/Pensión,24.04,Yape
+732,2026-09-05 11:00:00,Saturday,5,1,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,14.23,Efectivo
+733,2026-10-17 12:00:00,Saturday,17,1,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,16.18,Plin
+734,2026-10-15 22:00:00,Thursday,15,0,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,9.89,Efectivo
+735,2026-09-25 14:00:00,Friday,25,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,241.94,Yape
+736,2026-09-23 08:00:00,Wednesday,23,0,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,23.51,Yape
+737,2026-09-27 22:00:00,Sunday,27,1,Gasto,pago de empanada y jugo surtido descanso,Alimentación,5.46,Yape
+738,2026-08-03 22:00:00,Monday,3,0,Gasto,recibo pago de carnet universitario upeu,Educación/Materiales,32.47,Tarjeta Débito
+739,2026-09-29 11:00:00,Tuesday,29,0,Ingreso,venta de alfajores y queques en campus,Ingreso,49.25,Efectivo
+740,2026-10-20 21:00:00,Tuesday,20,0,Gasto,gasto en desayuno cafeteria upeu pan con palta y avena,Alimentación,5.73,Yape
+741,2026-09-07 20:00:00,Monday,7,0,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,420.21,Yape
+742,2026-10-05 18:00:00,Monday,5,0,Ingreso,remesa mensual enviada por los padres,Ingreso,541.48,Tarjeta Débito
+743,2026-10-19 08:00:00,Monday,19,0,Gasto,recibo cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.09,Efectivo
+744,2026-08-31 10:00:00,Monday,31,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,30.58,Tarjeta Débito
+745,2026-09-05 08:00:00,Saturday,5,1,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,11.51,Tarjeta Débito
+746,2026-10-30 16:00:00,Friday,30,0,Gasto,helado artesanal parque chosica,Entretenimiento,6.32,Yape
+747,2026-08-11 19:00:00,Tuesday,11,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,293.74,Yape
+748,2026-08-14 12:00:00,Friday,14,0,Gasto,pago de pago de carnet universitario upeu,Educación/Materiales,33.75,Yape
+749,2026-09-07 20:00:00,Monday,7,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,239.76,Tarjeta Débito
+750,2026-09-14 20:00:00,Monday,14,0,Gasto,pago de compras de viveres mercado fruta y verduras,Alimentación,22.2,Plin
+751,2026-11-15 17:00:00,Sunday,15,1,Gasto,compra de helado artesanal parque chosica,Entretenimiento,8.4,Tarjeta Débito
+752,2026-09-28 16:00:00,Monday,28,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,7.27,Efectivo
+753,2026-11-07 08:00:00,Saturday,7,1,Gasto,pago de vitaminas y jarabe para la tos,Salud,27.37,Efectivo
+754,2026-08-24 12:00:00,Monday,24,0,Gasto,pago de libro fisica universitaria segunda mano,Educación/Materiales,22.92,Plin
+755,2026-09-26 15:00:00,Saturday,26,1,Gasto,garrafon de agua purificada 20 litros,Vivienda/Pensión,15.99,Plin
+756,2026-09-17 21:00:00,Thursday,17,0,Gasto,cuota mensualidad matricula universidad upeu,Educación/Materiales,718.17,Tarjeta Débito
+757,2026-11-07 11:00:00,Saturday,7,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,173.41,Efectivo
+758,2026-10-22 16:00:00,Thursday,22,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,14.4,Tarjeta Débito
+759,2026-09-13 10:00:00,Sunday,13,1,Gasto,recibo cena chifa chaufa con wantan,Alimentación,10.7,Plin
+760,2026-09-27 18:00:00,Sunday,27,1,Gasto,pago de desayuno emoliente con pan con tortilla,Alimentación,3.96,Efectivo
+761,2026-08-26 07:00:00,Wednesday,26,0,Gasto,recibo recarga claro movil paquete de datos,Servicios/Tecnología,13.94,Yape
+762,2026-10-25 18:00:00,Sunday,25,1,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,2.06,Efectivo
+763,2026-09-09 21:00:00,Wednesday,9,0,Ingreso,remesa mensual enviada por los padres,Ingreso,457.85,Tarjeta Débito
+764,2026-11-03 20:00:00,Tuesday,3,0,Gasto,gasto en pastillas para el dolor de cabeza y antigripal,Salud,12.29,Yape
+765,2026-08-19 13:00:00,Wednesday,19,0,Gasto,recibo suscripcion mensual spotify plan universitario,Entretenimiento,13.41,Tarjeta Débito
+766,2026-10-21 15:00:00,Wednesday,21,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,18.99,Efectivo
+767,2026-10-10 22:00:00,Saturday,10,1,Gasto,compra de pasta dental y cepillo de dientes,Salud,11.95,Plin
+768,2026-08-04 07:00:00,Tuesday,4,0,Gasto,vitaminas y jarabe para la tos,Salud,28.08,Tarjeta Débito
+769,2026-08-23 22:00:00,Sunday,23,1,Ingreso,devolucion de prestamo amigo companero,Ingreso,29.79,Yape
+770,2026-11-06 15:00:00,Friday,6,0,Gasto,recibo pasaje bus metropolitano alimentador,Transporte,5.18,Efectivo
+771,2026-10-20 22:00:00,Tuesday,20,0,Ingreso,beca estimulo academico upeu,Ingreso,223.92,Yape
+772,2026-11-17 15:00:00,Tuesday,17,0,Gasto,compra de cena chifa chaufa con wantan,Alimentación,12.77,Efectivo
+773,2026-08-21 08:00:00,Friday,21,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,1.57,Yape
+774,2026-10-05 13:00:00,Monday,5,0,Gasto,recibo cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.53,Efectivo
+775,2026-11-14 16:00:00,Saturday,14,1,Gasto,recibo suscripcion mensual spotify plan universitario,Entretenimiento,13.06,Yape
+776,2026-08-18 16:00:00,Tuesday,18,0,Gasto,compra de cable cargador tipo c para celular,Servicios/Tecnología,23.97,Plin
+777,2026-08-20 14:00:00,Thursday,20,0,Gasto,gasto en taxi aplicacion emergencia de lluvia,Transporte,28.74,Plin
+778,2026-08-03 22:00:00,Monday,3,0,Gasto,gasto en cuota netflix compartido con amigos,Entretenimiento,17.12,Efectivo
+779,2026-08-23 16:00:00,Sunday,23,1,Gasto,pago de pasaje corredor rojo javier prado,Transporte,6.5,Plin
+780,2026-09-09 11:00:00,Wednesday,9,0,Gasto,taxi aplicacion emergencia de lluvia,Transporte,16.17,Tarjeta Débito
+781,2026-08-06 13:00:00,Thursday,6,0,Gasto,hamburguesa artesanal salida nocturna,Alimentación,21.09,Efectivo
+782,2026-10-25 07:00:00,Sunday,25,1,Gasto,recibo pasaje corredor rojo javier prado,Transporte,6.65,Efectivo
+783,2026-08-04 09:00:00,Tuesday,4,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,10.82,Plin
+784,2026-10-04 09:00:00,Sunday,4,1,Gasto,pago de compras supermercado leche avena galletas,Alimentación,53.63,Plin
+785,2026-11-24 07:00:00,Tuesday,24,0,Ingreso,remesa mensual enviada por los padres,Ingreso,812.12,Tarjeta Débito
+786,2026-09-16 12:00:00,Wednesday,16,0,Gasto,compra de mototaxi upeu porton a cuarto,Transporte,3.96,Plin
+787,2026-09-22 10:00:00,Tuesday,22,0,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,12.12,Efectivo
+788,2026-10-30 16:00:00,Friday,30,0,Gasto,compra de desayuno cafeteria upeu pan con palta y avena,Alimentación,4.73,Tarjeta Débito
+789,2026-10-16 16:00:00,Friday,16,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,14.07,Tarjeta Débito
+790,2026-08-25 09:00:00,Tuesday,25,0,Ingreso,beca estimulo academico upeu,Ingreso,295.14,Efectivo
+791,2026-08-23 07:00:00,Sunday,23,1,Ingreso,venta de alfajores y queques en campus,Ingreso,73.6,Tarjeta Débito
+792,2026-09-26 09:00:00,Saturday,26,1,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,2.47,Plin
+793,2026-08-09 18:00:00,Sunday,9,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,180.04,Tarjeta Débito
+794,2026-08-16 14:00:00,Sunday,16,1,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,25.12,Tarjeta Débito
+795,2026-09-15 22:00:00,Tuesday,15,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,1.42,Yape
+796,2026-08-16 15:00:00,Sunday,16,1,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,22.99,Yape
+797,2026-10-03 07:00:00,Saturday,3,1,Ingreso,venta de alfajores y queques en campus,Ingreso,70.23,Efectivo
+798,2026-08-20 16:00:00,Thursday,20,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,5.3,Plin
+799,2026-09-07 22:00:00,Monday,7,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,14.48,Yape
+800,2026-11-06 08:00:00,Friday,6,0,Ingreso,remesa mensual enviada por los padres,Ingreso,541.81,Efectivo
+801,2026-11-18 19:00:00,Wednesday,18,0,Gasto,pago de almuerzo menu comedor upeu,Alimentación,11.34,Efectivo
+802,2026-11-22 12:00:00,Sunday,22,1,Gasto,gasto en cuota mensualidad matricula universidad upeu,Educación/Materiales,544.98,Tarjeta Débito
+803,2026-10-24 22:00:00,Saturday,24,1,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,3.58,Tarjeta Débito
+804,2026-10-18 18:00:00,Sunday,18,1,Gasto,consulta y medicina topico upeu,Salud,10.42,Efectivo
+805,2026-09-14 07:00:00,Monday,14,0,Gasto,partido de futbol alquiler de cancha sintetica,Entretenimiento,11.0,Tarjeta Débito
+806,2026-09-14 08:00:00,Monday,14,0,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,37.78,Yape
+807,2026-11-20 16:00:00,Friday,20,0,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,3.96,Tarjeta Débito
+808,2026-10-12 20:00:00,Monday,12,0,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,34.72,Tarjeta Débito
+809,2026-09-11 10:00:00,Friday,11,0,Gasto,compra de pasaje corredor rojo javier prado,Transporte,5.24,Efectivo
+810,2026-08-22 16:00:00,Saturday,22,1,Gasto,gasto en galletas casino y chicles,Gastos Hormiga,2.45,Yape
+811,2026-11-16 13:00:00,Monday,16,0,Gasto,recibo compras de viveres mercado fruta y verduras,Alimentación,34.07,Yape
+812,2026-10-31 10:00:00,Saturday,31,1,Gasto,recibo paracetamol e ibuprofeno botica farmacia,Salud,10.41,Plin
+813,2026-09-14 09:00:00,Monday,14,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,11.46,Plin
+814,2026-09-23 19:00:00,Wednesday,23,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,32.62,Plin
+815,2026-10-13 22:00:00,Tuesday,13,0,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,27.71,Tarjeta Débito
+816,2026-10-12 08:00:00,Monday,12,0,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,9.68,Efectivo
+817,2026-11-17 20:00:00,Tuesday,17,0,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,4.43,Plin
+818,2026-09-02 14:00:00,Wednesday,2,0,Gasto,pago de mototaxi upeu porton a cuarto,Transporte,2.06,Efectivo
+819,2026-09-29 22:00:00,Tuesday,29,0,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,1.3,Yape
+820,2026-09-03 15:00:00,Thursday,3,0,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,6.69,Yape
+821,2026-09-10 16:00:00,Thursday,10,0,Ingreso,venta de alfajores y queques en campus,Ingreso,84.84,Yape
+822,2026-09-20 11:00:00,Sunday,20,1,Gasto,gasto en colectivo chosica a vitarte,Transporte,9.42,Yape
+823,2026-11-07 17:00:00,Saturday,7,1,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,2.44,Yape
+824,2026-08-23 13:00:00,Sunday,23,1,Ingreso,venta de alfajores y queques en campus,Ingreso,60.42,Yape
+825,2026-10-02 18:00:00,Friday,2,0,Gasto,recibo pasaje bus metropolitano alimentador,Transporte,4.98,Efectivo
+826,2026-11-21 11:00:00,Saturday,21,1,Gasto,salida al cine entrada y combo canchita,Entretenimiento,28.97,Yape
+827,2026-11-16 08:00:00,Monday,16,0,Gasto,recibo cuota servicio internet wifi del cuarto,Vivienda/Pensión,27.69,Efectivo
+828,2026-11-24 10:00:00,Tuesday,24,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,15.16,Efectivo
+829,2026-09-08 09:00:00,Tuesday,8,0,Ingreso,beca estimulo academico upeu,Ingreso,247.09,Plin
+830,2026-11-19 12:00:00,Thursday,19,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,32.69,Tarjeta Débito
+831,2026-11-10 08:00:00,Tuesday,10,0,Gasto,gasto en recarga tarjeta lima pass metropolitano,Transporte,17.37,Efectivo
+832,2026-10-31 20:00:00,Saturday,31,1,Ingreso,beca estimulo academico upeu,Ingreso,220.08,Plin
+833,2026-10-29 15:00:00,Thursday,29,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,13.1,Efectivo
+834,2026-09-28 07:00:00,Monday,28,0,Gasto,pago de pago de carnet universitario upeu,Educación/Materiales,25.03,Efectivo
+835,2026-09-10 09:00:00,Thursday,10,0,Gasto,pago de garrafon de agua purificada 20 litros,Vivienda/Pensión,17.08,Efectivo
+836,2026-09-27 22:00:00,Sunday,27,1,Ingreso,propina fin de semana abuelos,Ingreso,48.25,Efectivo
+837,2026-11-11 16:00:00,Wednesday,11,0,Gasto,pago de cafe pasado de maquina vaso,Gastos Hormiga,2.09,Plin
+838,2026-08-03 07:00:00,Monday,3,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,44.48,Plin
+839,2026-08-12 21:00:00,Wednesday,12,0,Gasto,gasto en fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.71,Plin
+840,2026-08-12 18:00:00,Wednesday,12,0,Gasto,recibo pasaje combi chosicano ida y vuelta,Transporte,4.74,Tarjeta Débito
+841,2026-11-14 22:00:00,Saturday,14,1,Gasto,compra de cuota de agua y luz de la habitacion,Vivienda/Pensión,28.64,Plin
+842,2026-09-25 13:00:00,Friday,25,0,Gasto,gasto en pastillas para el dolor de cabeza y antigripal,Salud,6.8,Yape
+843,2026-09-07 15:00:00,Monday,7,0,Gasto,compra de recarga entel llamadas e internet,Servicios/Tecnología,15.83,Yape
+844,2026-08-02 22:00:00,Sunday,2,1,Gasto,gasto en helado artesanal parque chosica,Entretenimiento,9.81,Tarjeta Débito
+845,2026-11-03 15:00:00,Tuesday,3,0,Gasto,compra de almuerzo menu comedor upeu,Alimentación,13.59,Efectivo
+846,2026-10-17 08:00:00,Saturday,17,1,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,2.51,Yape
+847,2026-10-14 12:00:00,Wednesday,14,0,Gasto,gasto en memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,19.58,Tarjeta Débito
+848,2026-08-19 15:00:00,Wednesday,19,0,Gasto,gasto en cena chifa chaufa con wantan,Alimentación,15.23,Efectivo
+849,2026-09-25 16:00:00,Friday,25,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,241.94,Efectivo
+850,2026-10-06 17:00:00,Tuesday,6,0,Gasto,gasto en tramite certificado de notas facultad,Educación/Materiales,26.46,Tarjeta Débito
+851,2026-08-07 13:00:00,Friday,7,0,Gasto,cuota de agua y luz de la habitacion,Vivienda/Pensión,34.11,Tarjeta Débito
+852,2026-09-25 10:00:00,Friday,25,0,Ingreso,venta de alfajores y queques en campus,Ingreso,42.04,Efectivo
+853,2026-10-30 22:00:00,Friday,30,0,Gasto,mototaxi upeu porton a cuarto,Transporte,2.7,Efectivo
+854,2026-08-24 12:00:00,Monday,24,0,Gasto,recibo pasta dental y cepillo de dientes,Salud,9.7,Yape
+855,2026-10-07 12:00:00,Wednesday,7,0,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,5.87,Yape
+856,2026-09-06 10:00:00,Sunday,6,1,Gasto,pago de pasaje bus metropolitano alimentador,Transporte,3.6,Tarjeta Débito
+857,2026-09-28 15:00:00,Monday,28,0,Gasto,almuerzo vegetariano cafeteria campus,Alimentación,12.94,Efectivo
+858,2026-11-02 11:00:00,Monday,2,0,Gasto,compra de compras de viveres mercado fruta y verduras,Alimentación,47.94,Tarjeta Débito
+859,2026-08-12 19:00:00,Wednesday,12,0,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,15.41,Tarjeta Débito
+860,2026-11-08 19:00:00,Sunday,8,1,Gasto,compra de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,12.91,Efectivo
+861,2026-11-24 11:00:00,Tuesday,24,0,Gasto,recibo pasaje bus metropolitano alimentador,Transporte,4.2,Tarjeta Débito
+862,2026-09-30 15:00:00,Wednesday,30,0,Gasto,gasto en gaseosa inka kola helada 500ml,Gastos Hormiga,3.31,Tarjeta Débito
+863,2026-10-20 20:00:00,Tuesday,20,0,Gasto,pago de partido de futbol alquiler de cancha sintetica,Entretenimiento,12.53,Tarjeta Débito
+864,2026-10-07 09:00:00,Wednesday,7,0,Gasto,gasto en gaseosa inka kola helada 500ml,Gastos Hormiga,2.8,Efectivo
+865,2026-11-16 14:00:00,Monday,16,0,Gasto,pasta dental y cepillo de dientes,Salud,12.41,Yape
+866,2026-10-05 20:00:00,Monday,5,0,Gasto,compra de impresion 3d prototipo de ingenieria,Servicios/Tecnología,22.11,Yape
+867,2026-08-15 21:00:00,Saturday,15,1,Gasto,materiales para maqueta y exposicion,Educación/Materiales,17.08,Efectivo
+868,2026-09-10 21:00:00,Thursday,10,0,Gasto,compra de impresion 3d prototipo de ingenieria,Servicios/Tecnología,21.83,Plin
+869,2026-08-28 12:00:00,Friday,28,0,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,36.98,Plin
+870,2026-10-23 22:00:00,Friday,23,0,Gasto,recibo botella de agua mineral helada,Gastos Hormiga,2.23,Efectivo
+871,2026-10-28 19:00:00,Wednesday,28,0,Gasto,pago de mototaxi upeu porton a cuarto,Transporte,2.03,Yape
+872,2026-10-29 13:00:00,Thursday,29,0,Ingreso,propina fin de semana abuelos,Ingreso,63.68,Plin
+873,2026-10-23 14:00:00,Friday,23,0,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,392.43,Tarjeta Débito
+874,2026-08-03 10:00:00,Monday,3,0,Gasto,gasto en pago de carnet universitario upeu,Educación/Materiales,29.71,Plin
+875,2026-08-26 16:00:00,Wednesday,26,0,Gasto,compra de gaseosa inka kola helada 500ml,Gastos Hormiga,2.51,Tarjeta Débito
+876,2026-09-23 22:00:00,Wednesday,23,0,Gasto,gasto en paracetamol e ibuprofeno botica farmacia,Salud,7.2,Tarjeta Débito
+877,2026-08-30 08:00:00,Sunday,30,1,Gasto,compra de bolsa de piqueos papas lays,Gastos Hormiga,3.11,Tarjeta Débito
+878,2026-11-22 22:00:00,Sunday,22,1,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,8.15,Plin
+879,2026-09-30 18:00:00,Wednesday,30,0,Gasto,compra de garrafon de agua purificada 20 litros,Vivienda/Pensión,17.53,Tarjeta Débito
+880,2026-08-17 16:00:00,Monday,17,0,Gasto,compra de chupetin y caramelos quiosco campus,Gastos Hormiga,2.19,Plin
+881,2026-10-19 13:00:00,Monday,19,0,Gasto,pago de recarga tarjeta lima pass metropolitano,Transporte,11.73,Tarjeta Débito
+882,2026-08-13 20:00:00,Thursday,13,0,Ingreso,venta de alfajores y queques en campus,Ingreso,55.18,Plin
+883,2026-10-11 08:00:00,Sunday,11,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,282.14,Efectivo
+884,2026-10-26 12:00:00,Monday,26,0,Gasto,compra de desayuno cafeteria upeu pan con palta y avena,Alimentación,4.58,Yape
+885,2026-10-11 14:00:00,Sunday,11,1,Gasto,salida al cine entrada y combo canchita,Entretenimiento,31.09,Plin
+886,2026-11-18 10:00:00,Wednesday,18,0,Gasto,cable cargador tipo c para celular,Servicios/Tecnología,24.67,Yape
+887,2026-11-14 08:00:00,Saturday,14,1,Gasto,pago de cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,17.11,Efectivo
+888,2026-10-30 21:00:00,Friday,30,0,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,16.47,Plin
+889,2026-08-16 13:00:00,Sunday,16,1,Gasto,botella de agua mineral helada,Gastos Hormiga,1.75,Efectivo
+890,2026-09-06 12:00:00,Sunday,6,1,Gasto,gasto en helado artesanal parque chosica,Entretenimiento,7.52,Plin
+891,2026-11-05 20:00:00,Thursday,5,0,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,37.95,Efectivo
+892,2026-08-04 21:00:00,Tuesday,4,0,Gasto,compras supermercado leche avena galletas,Alimentación,28.39,Plin
+893,2026-09-25 08:00:00,Friday,25,0,Gasto,recibo cena chifa chaufa con wantan,Alimentación,10.35,Efectivo
+894,2026-09-23 19:00:00,Wednesday,23,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,42.14,Efectivo
+895,2026-11-01 17:00:00,Sunday,1,1,Ingreso,remesa mensual enviada por los padres,Ingreso,763.5,Plin
+896,2026-10-29 19:00:00,Thursday,29,0,Gasto,recibo garrafon de agua purificada 20 litros,Vivienda/Pensión,16.73,Efectivo
+897,2026-11-22 19:00:00,Sunday,22,1,Gasto,paracetamol e ibuprofeno botica farmacia,Salud,8.3,Plin
+898,2026-10-06 16:00:00,Tuesday,6,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,14.06,Yape
+899,2026-11-22 15:00:00,Sunday,22,1,Gasto,recibo vitaminas y jarabe para la tos,Salud,17.21,Efectivo
+900,2026-09-03 18:00:00,Thursday,3,0,Gasto,compra de recarga tarjeta lima pass metropolitano,Transporte,84.2,Plin
+901,2026-11-12 14:00:00,Thursday,12,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,13.71,Plin
+902,2026-08-14 17:00:00,Friday,14,0,Gasto,gasto en cuota servicio internet wifi del cuarto,Vivienda/Pensión,21.96,Tarjeta Débito
+903,2026-08-11 09:00:00,Tuesday,11,0,Gasto,pago de pago de carnet universitario upeu,Educación/Materiales,29.46,Tarjeta Débito
+904,2026-10-15 19:00:00,Thursday,15,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,174.82,Tarjeta Débito
+905,2026-09-26 22:00:00,Saturday,26,1,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,1.64,Tarjeta Débito
+906,2026-08-17 10:00:00,Monday,17,0,Gasto,cable cargador tipo c para celular,Servicios/Tecnología,21.7,Efectivo
+907,2026-08-16 20:00:00,Sunday,16,1,Gasto,compra de salida a tomar cafe con companeros,Entretenimiento,10.48,Efectivo
+908,2026-09-09 18:00:00,Wednesday,9,0,Gasto,pago de recarga claro movil paquete de datos,Servicios/Tecnología,11.42,Yape
+909,2026-11-23 16:00:00,Monday,23,0,Ingreso,propina fin de semana abuelos,Ingreso,42.82,Tarjeta Débito
+910,2026-08-01 10:00:00,Saturday,1,1,Gasto,gasto en pasaje combi chosicano ida y vuelta,Transporte,4.92,Tarjeta Débito
+911,2026-11-24 17:00:00,Tuesday,24,0,Gasto,pago de impresion 3d prototipo de ingenieria,Servicios/Tecnología,30.24,Tarjeta Débito
+912,2026-11-06 21:00:00,Friday,6,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,27.0,Tarjeta Débito
+913,2026-09-19 14:00:00,Saturday,19,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,231.15,Tarjeta Débito
+914,2026-11-03 15:00:00,Tuesday,3,0,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,5.78,Efectivo
+915,2026-10-11 10:00:00,Sunday,11,1,Gasto,recibo pasaje corredor rojo javier prado,Transporte,5.4,Plin
+916,2026-11-05 22:00:00,Thursday,5,0,Gasto,recibo desayuno cafeteria upeu pan con palta y avena,Alimentación,28.23,Plin
+917,2026-11-15 21:00:00,Sunday,15,1,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,8.31,Yape
+918,2026-09-13 20:00:00,Sunday,13,1,Gasto,compra de compras supermercado leche avena galletas,Alimentación,40.28,Yape
+919,2026-10-09 12:00:00,Friday,9,0,Gasto,cuota mensualidad matricula universidad upeu,Educación/Materiales,411.69,Plin
+920,2026-08-08 17:00:00,Saturday,8,1,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,23.46,Efectivo
+921,2026-09-03 19:00:00,Thursday,3,0,Ingreso,remesa mensual enviada por los padres,Ingreso,375.94,Plin
+922,2026-11-05 14:00:00,Thursday,5,0,Gasto,compra de gaseosa inka kola helada 500ml,Gastos Hormiga,2.56,Tarjeta Débito
+923,2026-08-09 22:00:00,Sunday,9,1,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,338.52,Yape
+924,2026-09-01 11:00:00,Tuesday,1,0,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,2.27,Plin
+925,2026-09-17 12:00:00,Thursday,17,0,Gasto,gasto en bolsa de piqueos papas lays,Gastos Hormiga,2.08,Efectivo
+926,2026-10-23 12:00:00,Friday,23,0,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,21.01,Efectivo
+927,2026-11-16 13:00:00,Monday,16,0,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,9.91,Efectivo
+928,2026-08-12 19:00:00,Wednesday,12,0,Gasto,gasto en cuota mensualidad matricula universidad upeu,Educación/Materiales,434.34,Efectivo
+929,2026-11-22 17:00:00,Sunday,22,1,Gasto,pago de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,25.95,Plin
+930,2026-09-28 17:00:00,Monday,28,0,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,4.86,Plin
+931,2026-09-22 22:00:00,Tuesday,22,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,3.09,Tarjeta Débito
+932,2026-10-26 10:00:00,Monday,26,0,Gasto,recibo botella de agua mineral helada,Gastos Hormiga,1.86,Yape
+933,2026-08-16 21:00:00,Sunday,16,1,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,19.43,Efectivo
+934,2026-10-27 18:00:00,Tuesday,27,0,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,14.8,Yape
+935,2026-09-05 22:00:00,Saturday,5,1,Ingreso,devolucion de prestamo amigo companero,Ingreso,44.24,Yape
+936,2026-08-26 19:00:00,Wednesday,26,0,Gasto,recibo pasta dental y cepillo de dientes,Salud,11.95,Plin
+937,2026-08-09 11:00:00,Sunday,9,1,Gasto,recibo cuota mensualidad matricula universidad upeu,Educación/Materiales,692.19,Efectivo
+938,2026-08-25 07:00:00,Tuesday,25,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,47.11,Efectivo
+939,2026-10-27 21:00:00,Tuesday,27,0,Gasto,snack de platano chifle salado,Gastos Hormiga,2.78,Tarjeta Débito
+940,2026-09-05 10:00:00,Saturday,5,1,Gasto,compra de cable cargador tipo c para celular,Servicios/Tecnología,18.72,Plin
+941,2026-08-07 15:00:00,Friday,7,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,167.33,Yape
+942,2026-09-20 13:00:00,Sunday,20,1,Gasto,gasto en menu economico cerca upeu entrada y segundo,Alimentación,11.81,Plin
+943,2026-08-22 17:00:00,Saturday,22,1,Gasto,gasto en pasaje combi chosicano ida y vuelta,Transporte,4.73,Efectivo
+944,2026-11-16 15:00:00,Monday,16,0,Gasto,compra de recarga entel llamadas e internet,Servicios/Tecnología,18.33,Plin
+945,2026-08-10 21:00:00,Monday,10,0,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,16.71,Yape
+946,2026-09-18 17:00:00,Friday,18,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,22.6,Plin
+947,2026-08-08 21:00:00,Saturday,8,1,Gasto,gaseosa inka kola helada 500ml,Gastos Hormiga,3.18,Efectivo
+948,2026-11-17 19:00:00,Tuesday,17,0,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.68,Tarjeta Débito
+949,2026-09-19 21:00:00,Saturday,19,1,Gasto,pasaje bus metropolitano alimentador,Transporte,5.09,Plin
+950,2026-08-14 10:00:00,Friday,14,0,Gasto,recibo pasaje corredor rojo javier prado,Transporte,3.94,Efectivo
+951,2026-09-23 22:00:00,Wednesday,23,0,Gasto,pago de recarga entel llamadas e internet,Servicios/Tecnología,11.38,Plin
+952,2026-09-09 20:00:00,Wednesday,9,0,Gasto,recibo salida al cine entrada y combo canchita,Entretenimiento,33.05,Plin
+953,2026-09-30 16:00:00,Wednesday,30,0,Gasto,consulta y medicina topico upeu,Salud,17.77,Plin
+954,2026-08-08 14:00:00,Saturday,8,1,Gasto,compra de empanada y jugo surtido descanso,Alimentación,5.68,Plin
+955,2026-11-09 09:00:00,Monday,9,0,Gasto,recibo cable cargador tipo c para celular,Servicios/Tecnología,21.0,Efectivo
+956,2026-10-18 16:00:00,Sunday,18,1,Gasto,gasto en cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,16.76,Tarjeta Débito
+957,2026-08-29 07:00:00,Saturday,29,1,Gasto,recibo compra de utiles de aseo detergente y jabon,Vivienda/Pensión,19.26,Efectivo
+958,2026-11-12 19:00:00,Thursday,12,0,Gasto,compra de fotocopias e impresiones biblioteca separatas,Educación/Materiales,2.06,Yape
+959,2026-08-19 16:00:00,Wednesday,19,0,Gasto,suscripcion mensual spotify plan universitario,Entretenimiento,12.3,Plin
+960,2026-11-22 15:00:00,Sunday,22,1,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,12.14,Efectivo
+961,2026-08-13 07:00:00,Thursday,13,0,Gasto,materiales para maqueta y exposicion,Educación/Materiales,23.46,Tarjeta Débito
+962,2026-08-31 18:00:00,Monday,31,0,Gasto,materiales para maqueta y exposicion,Educación/Materiales,17.96,Plin
+963,2026-11-10 13:00:00,Tuesday,10,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,1.98,Plin
+964,2026-08-06 13:00:00,Thursday,6,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,268.44,Efectivo
+965,2026-09-01 08:00:00,Tuesday,1,0,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,14.68,Plin
+966,2026-11-02 09:00:00,Monday,2,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,2.78,Efectivo
+967,2026-10-03 21:00:00,Saturday,3,1,Gasto,gasto en salida a tomar cafe con companeros,Entretenimiento,18.59,Efectivo
+968,2026-10-14 19:00:00,Wednesday,14,0,Gasto,pago de menu economico cerca upeu entrada y segundo,Alimentación,11.53,Plin
+969,2026-09-20 13:00:00,Sunday,20,1,Gasto,pago de bolsa de piqueos papas lays,Gastos Hormiga,3.87,Yape
+970,2026-08-18 09:00:00,Tuesday,18,0,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,10.33,Efectivo
+971,2026-09-24 21:00:00,Thursday,24,0,Gasto,gasto en cafe pasado de maquina vaso,Gastos Hormiga,1.98,Plin
+972,2026-09-26 14:00:00,Saturday,26,1,Gasto,pasaje bus metropolitano alimentador,Transporte,4.53,Yape
+973,2026-11-09 15:00:00,Monday,9,0,Ingreso,remesa mensual enviada por los padres,Ingreso,409.29,Efectivo
+974,2026-08-05 13:00:00,Wednesday,5,0,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,30.67,Efectivo
+975,2026-08-25 11:00:00,Tuesday,25,0,Ingreso,beca estimulo academico upeu,Ingreso,343.24,Efectivo
+976,2026-08-02 16:00:00,Sunday,2,1,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,13.75,Yape
+977,2026-09-30 11:00:00,Wednesday,30,0,Ingreso,propina fin de semana abuelos,Ingreso,45.88,Plin
+978,2026-09-30 14:00:00,Wednesday,30,0,Gasto,compra de cable cargador tipo c para celular,Servicios/Tecnología,22.29,Plin
+979,2026-09-24 20:00:00,Thursday,24,0,Gasto,impresion 3d prototipo de ingenieria,Servicios/Tecnología,22.49,Plin
+980,2026-09-09 07:00:00,Wednesday,9,0,Gasto,pago de salida al cine entrada y combo canchita,Entretenimiento,25.13,Tarjeta Débito
+981,2026-11-06 16:00:00,Friday,6,0,Gasto,desayuno emoliente con pan con tortilla,Alimentación,4.81,Efectivo
+982,2026-10-12 19:00:00,Monday,12,0,Ingreso,propina fin de semana abuelos,Ingreso,96.41,Yape
+983,2026-10-08 19:00:00,Thursday,8,0,Gasto,recibo pasaje bus metropolitano alimentador,Transporte,6.87,Efectivo
+984,2026-08-12 12:00:00,Wednesday,12,0,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,4.93,Yape
+985,2026-09-19 16:00:00,Saturday,19,1,Gasto,pasta dental y cepillo de dientes,Salud,11.64,Yape
+986,2026-08-22 17:00:00,Saturday,22,1,Ingreso,venta de alfajores y queques en campus,Ingreso,59.56,Yape
+987,2026-08-17 20:00:00,Monday,17,0,Gasto,pago de taxi aplicacion emergencia de lluvia,Transporte,16.95,Tarjeta Débito
+988,2026-11-13 22:00:00,Friday,13,0,Gasto,pago de pasta dental y cepillo de dientes,Salud,12.02,Efectivo
+989,2026-08-26 07:00:00,Wednesday,26,0,Ingreso,venta de alfajores y queques en campus,Ingreso,43.2,Tarjeta Débito
+990,2026-10-17 14:00:00,Saturday,17,1,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,19.49,Efectivo
+991,2026-10-22 21:00:00,Thursday,22,0,Gasto,recibo vitaminas y jarabe para la tos,Salud,31.47,Tarjeta Débito
+992,2026-09-01 12:00:00,Tuesday,1,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,37.28,Tarjeta Débito
+993,2026-10-24 12:00:00,Saturday,24,1,Gasto,taxi aplicacion emergencia de lluvia,Transporte,18.6,Efectivo
+994,2026-11-21 16:00:00,Saturday,21,1,Gasto,gasto en pasaje corredor rojo javier prado,Transporte,4.94,Yape
+995,2026-09-17 09:00:00,Thursday,17,0,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,9.15,Yape
+996,2026-09-29 07:00:00,Tuesday,29,0,Gasto,compra de cable cargador tipo c para celular,Servicios/Tecnología,21.7,Tarjeta Débito
+997,2026-08-05 07:00:00,Wednesday,5,0,Gasto,gasto en tramite certificado de notas facultad,Educación/Materiales,22.27,Plin
+998,2026-10-31 21:00:00,Saturday,31,1,Gasto,pago de pastillas para el dolor de cabeza y antigripal,Salud,13.38,Plin
+999,2026-09-07 10:00:00,Monday,7,0,Gasto,galletas casino y chicles,Gastos Hormiga,12.78,Tarjeta Débito
+1000,2026-09-15 12:00:00,Tuesday,15,0,Gasto,pago de compras supermercado leche avena galletas,Alimentación,42.68,Yape
+1001,2026-09-19 16:00:00,Saturday,19,1,Gasto,gasto en almuerzo menu comedor upeu,Alimentación,12.6,Efectivo
+1002,2026-08-31 13:00:00,Monday,31,0,Gasto,gaseosa inka kola helada 500ml,Gastos Hormiga,2.84,Yape
+1003,2026-08-29 10:00:00,Saturday,29,1,Gasto,libro fisica universitaria segunda mano,Educación/Materiales,30.39,Efectivo
+1004,2026-09-11 13:00:00,Friday,11,0,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,1.35,Efectivo
+1005,2026-08-23 07:00:00,Sunday,23,1,Gasto,gasto en suscripcion mensual spotify plan universitario,Entretenimiento,12.33,Efectivo
+1006,2026-10-23 18:00:00,Friday,23,0,Gasto,compra de compra de utiles de aseo detergente y jabon,Vivienda/Pensión,30.35,Yape
+1007,2026-10-31 12:00:00,Saturday,31,1,Gasto,gasto en pasaje bus metropolitano alimentador,Transporte,5.87,Plin
+1008,2026-09-12 12:00:00,Saturday,12,1,Gasto,gasto en helado artesanal parque chosica,Entretenimiento,41.84,Tarjeta Débito
+1009,2026-09-18 14:00:00,Friday,18,0,Gasto,menu economico cerca upeu entrada y segundo,Alimentación,10.27,Efectivo
+1010,2026-08-31 20:00:00,Monday,31,0,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,4.5,Plin
+1011,2026-09-18 13:00:00,Friday,18,0,Gasto,gasto en garrafon de agua purificada 20 litros,Vivienda/Pensión,16.44,Efectivo
+1012,2026-09-10 08:00:00,Thursday,10,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.63,Efectivo
+1013,2026-09-13 14:00:00,Sunday,13,1,Gasto,pago de menu economico cerca upeu entrada y segundo,Alimentación,10.24,Efectivo
+1014,2026-08-24 21:00:00,Monday,24,0,Gasto,recarga tarjeta lima pass metropolitano,Transporte,19.54,Plin
+1015,2026-08-27 11:00:00,Thursday,27,0,Gasto,recibo cuota de agua y luz de la habitacion,Vivienda/Pensión,22.34,Efectivo
+1016,2026-08-22 13:00:00,Saturday,22,1,Gasto,compra de anillado e impresion proyecto final mineria,Educación/Materiales,14.28,Plin
+1017,2026-09-04 22:00:00,Friday,4,0,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,9.17,Tarjeta Débito
+1018,2026-11-06 11:00:00,Friday,6,0,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,14.27,Efectivo
+1019,2026-10-16 11:00:00,Friday,16,0,Gasto,gasto en cuota mensualidad matricula universidad upeu,Educación/Materiales,535.46,Tarjeta Débito
+1020,2026-10-11 22:00:00,Sunday,11,1,Gasto,pago de pago de carnet universitario upeu,Educación/Materiales,26.55,Yape
+1021,2026-11-19 18:00:00,Thursday,19,0,Gasto,compra de chupetin y caramelos quiosco campus,Gastos Hormiga,1.58,Yape
+1022,2026-09-22 08:00:00,Tuesday,22,0,Ingreso,remesa mensual enviada por los padres,Ingreso,542.41,Plin
+1023,2026-08-25 20:00:00,Tuesday,25,0,Ingreso,beca estimulo academico upeu,Ingreso,382.62,Efectivo
+1024,2026-10-05 22:00:00,Monday,5,0,Gasto,helado artesanal parque chosica,Entretenimiento,9.56,Plin
+1025,2026-09-01 22:00:00,Tuesday,1,0,Gasto,helado artesanal parque chosica,Entretenimiento,9.88,Efectivo
+1026,2026-10-17 21:00:00,Saturday,17,1,Ingreso,propina fin de semana abuelos,Ingreso,47.8,Plin
+1027,2026-08-02 10:00:00,Sunday,2,1,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,2.46,Plin
+1028,2026-11-21 20:00:00,Saturday,21,1,Gasto,compra de cafe pasado de maquina vaso,Gastos Hormiga,2.25,Tarjeta Débito
+1029,2026-10-15 16:00:00,Thursday,15,0,Gasto,recibo pasaje linea 1 metro de lima tarjeta,Transporte,5.33,Plin
+1030,2026-09-04 13:00:00,Friday,4,0,Ingreso,venta de alfajores y queques en campus,Ingreso,74.95,Yape
+1031,2026-08-22 22:00:00,Saturday,22,1,Gasto,recibo taxi aplicacion emergencia de lluvia,Transporte,21.25,Tarjeta Débito
+1032,2026-08-22 12:00:00,Saturday,22,1,Gasto,gasto en anillado e impresion proyecto final mineria,Educación/Materiales,12.73,Tarjeta Débito
+1033,2026-10-12 13:00:00,Monday,12,0,Gasto,pago de cena chifa chaufa con wantan,Alimentación,11.56,Tarjeta Débito
+1034,2026-09-26 10:00:00,Saturday,26,1,Ingreso,propina fin de semana abuelos,Ingreso,35.59,Yape
+1035,2026-09-18 10:00:00,Friday,18,0,Gasto,recibo suscripcion mensual spotify plan universitario,Entretenimiento,12.37,Yape
+1036,2026-08-02 08:00:00,Sunday,2,1,Gasto,desayuno emoliente con pan con tortilla,Alimentación,2.74,Yape
+1037,2026-09-18 15:00:00,Friday,18,0,Ingreso,venta de alfajores y queques en campus,Ingreso,77.85,Tarjeta Débito
+1038,2026-09-13 18:00:00,Sunday,13,1,Gasto,pago de salida al cine entrada y combo canchita,Entretenimiento,34.0,Tarjeta Débito
+1039,2026-10-18 08:00:00,Sunday,18,1,Ingreso,beca estimulo academico upeu,Ingreso,266.05,Yape
+1040,2026-08-01 21:00:00,Saturday,1,1,Ingreso,venta de alfajores y queques en campus,Ingreso,76.26,Plin
+1041,2026-08-04 10:00:00,Tuesday,4,0,Ingreso,pago de ayudantia de catedra upeu,Ingreso,292.66,Plin
+1042,2026-09-17 21:00:00,Thursday,17,0,Gasto,gasto en impresion 3d prototipo de ingenieria,Servicios/Tecnología,184.77,Efectivo
+1043,2026-08-03 18:00:00,Monday,3,0,Ingreso,beca estimulo academico upeu,Ingreso,347.16,Tarjeta Débito
+1044,2026-08-30 22:00:00,Sunday,30,1,Gasto,gasto en pasaje bus metropolitano alimentador,Transporte,6.79,Tarjeta Débito
+1045,2026-10-24 10:00:00,Saturday,24,1,Gasto,pago de pasta dental y cepillo de dientes,Salud,13.7,Yape
+1046,2026-08-17 22:00:00,Monday,17,0,Gasto,gasto en pasta dental y cepillo de dientes,Salud,9.34,Yape
+1047,2026-10-01 14:00:00,Thursday,1,0,Gasto,cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,12.35,Plin
+1048,2026-09-11 19:00:00,Friday,11,0,Gasto,gasto en cuota servicio internet wifi del cuarto,Vivienda/Pensión,39.03,Plin
+1049,2026-10-08 22:00:00,Thursday,8,0,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,16.13,Efectivo
+1050,2026-09-18 19:00:00,Friday,18,0,Gasto,pago de botella de agua mineral helada,Gastos Hormiga,1.72,Yape
+1051,2026-08-15 09:00:00,Saturday,15,1,Gasto,recibo pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,291.93,Tarjeta Débito
+1052,2026-10-13 07:00:00,Tuesday,13,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,21.39,Plin
+1053,2026-10-06 14:00:00,Tuesday,6,0,Gasto,gasto en compras supermercado leche avena galletas,Alimentación,37.64,Efectivo
+1054,2026-11-16 14:00:00,Monday,16,0,Gasto,recibo recarga entel llamadas e internet,Servicios/Tecnología,12.83,Yape
+1055,2026-10-16 17:00:00,Friday,16,0,Gasto,recibo colectivo chosica a vitarte,Transporte,7.39,Tarjeta Débito
+1056,2026-09-07 19:00:00,Monday,7,0,Gasto,pago de cuota netflix compartido con amigos,Entretenimiento,16.78,Plin
+1057,2026-10-29 08:00:00,Thursday,29,0,Ingreso,beca estimulo academico upeu,Ingreso,235.8,Tarjeta Débito
+1058,2026-11-02 19:00:00,Monday,2,0,Gasto,recibo fotocopias e impresiones biblioteca separatas,Educación/Materiales,4.35,Tarjeta Débito
+1059,2026-09-14 19:00:00,Monday,14,0,Gasto,pago de consulta y medicina topico upeu,Salud,20.52,Yape
+1060,2026-08-17 17:00:00,Monday,17,0,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,42.91,Tarjeta Débito
+1061,2026-10-29 22:00:00,Thursday,29,0,Gasto,pago de anillado e impresion proyecto final mineria,Educación/Materiales,22.07,Yape
+1062,2026-09-16 10:00:00,Wednesday,16,0,Gasto,gasto en materiales para maqueta y exposicion,Educación/Materiales,31.99,Yape
+1063,2026-08-13 18:00:00,Thursday,13,0,Ingreso,propina fin de semana abuelos,Ingreso,96.15,Yape
+1064,2026-10-05 17:00:00,Monday,5,0,Gasto,pago de materiales para maqueta y exposicion,Educación/Materiales,15.85,Tarjeta Débito
+1065,2026-09-08 12:00:00,Tuesday,8,0,Gasto,botella de agua mineral helada,Gastos Hormiga,2.28,Tarjeta Débito
+1066,2026-09-05 21:00:00,Saturday,5,1,Gasto,pasaje linea 1 metro de lima tarjeta,Transporte,3.37,Plin
+1067,2026-08-03 22:00:00,Monday,3,0,Gasto,gasto en mototaxi upeu porton a cuarto,Transporte,2.97,Tarjeta Débito
+1068,2026-09-08 11:00:00,Tuesday,8,0,Gasto,gasto en mototaxi upeu porton a cuarto,Transporte,22.59,Tarjeta Débito
+1069,2026-08-09 10:00:00,Sunday,9,1,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,415.5,Yape
+1070,2026-10-11 21:00:00,Sunday,11,1,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,5.3,Yape
+1071,2026-10-11 15:00:00,Sunday,11,1,Ingreso,remesa mensual enviada por los padres,Ingreso,392.31,Yape
+1072,2026-10-04 16:00:00,Sunday,4,1,Gasto,materiales para maqueta y exposicion,Educación/Materiales,21.21,Efectivo
+1073,2026-10-24 21:00:00,Saturday,24,1,Gasto,recibo memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,28.93,Plin
+1074,2026-10-28 10:00:00,Wednesday,28,0,Gasto,menu economico cerca upeu entrada y segundo,Alimentación,8.35,Plin
+1075,2026-08-18 13:00:00,Tuesday,18,0,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,9.22,Efectivo
+1076,2026-09-18 12:00:00,Friday,18,0,Gasto,gasto en colectivo chosica a vitarte,Transporte,9.7,Plin
+1077,2026-08-10 15:00:00,Monday,10,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,45.82,Efectivo
+1078,2026-10-12 12:00:00,Monday,12,0,Gasto,gasto en tramite certificado de notas facultad,Educación/Materiales,20.68,Plin
+1079,2026-08-10 15:00:00,Monday,10,0,Gasto,taxi aplicacion emergencia de lluvia,Transporte,19.94,Efectivo
+1080,2026-11-08 15:00:00,Sunday,8,1,Gasto,cuota servicio internet wifi del cuarto,Vivienda/Pensión,21.96,Plin
+1081,2026-09-18 10:00:00,Friday,18,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,3.46,Tarjeta Débito
+1082,2026-08-13 18:00:00,Thursday,13,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,12.86,Plin
+1083,2026-09-10 19:00:00,Thursday,10,0,Gasto,recibo chupetin y caramelos quiosco campus,Gastos Hormiga,7.2,Plin
+1084,2026-10-24 11:00:00,Saturday,24,1,Gasto,compra de paracetamol e ibuprofeno botica farmacia,Salud,9.66,Tarjeta Débito
+1085,2026-10-30 21:00:00,Friday,30,0,Gasto,recibo partido de futbol alquiler de cancha sintetica,Entretenimiento,10.01,Plin
+1086,2026-09-09 09:00:00,Wednesday,9,0,Ingreso,venta de alfajores y queques en campus,Ingreso,78.53,Yape
+1087,2026-10-21 09:00:00,Wednesday,21,0,Gasto,pago de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,343.83,Efectivo
+1088,2026-10-10 22:00:00,Saturday,10,1,Gasto,recibo empanada y jugo surtido descanso,Alimentación,8.26,Tarjeta Débito
+1089,2026-10-05 10:00:00,Monday,5,0,Gasto,gasto en pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,375.65,Plin
+1090,2026-11-03 08:00:00,Tuesday,3,0,Gasto,pago de anillado e impresion proyecto final mineria,Educación/Materiales,11.13,Efectivo
+1091,2026-08-07 20:00:00,Friday,7,0,Gasto,tramite certificado de notas facultad,Educación/Materiales,20.07,Yape
+1092,2026-09-07 16:00:00,Monday,7,0,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,12.38,Plin
+1093,2026-09-09 08:00:00,Wednesday,9,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,227.25,Yape
+1094,2026-09-15 07:00:00,Tuesday,15,0,Gasto,compra de salida al cine entrada y combo canchita,Entretenimiento,19.82,Plin
+1095,2026-09-21 18:00:00,Monday,21,0,Gasto,pago de chupetin y caramelos quiosco campus,Gastos Hormiga,1.13,Plin
+1096,2026-09-22 10:00:00,Tuesday,22,0,Ingreso,remesa mensual enviada por los padres,Ingreso,427.82,Efectivo
+1097,2026-08-29 22:00:00,Saturday,29,1,Gasto,gasto en consulta y medicina topico upeu,Salud,23.38,Efectivo
+1098,2026-08-14 21:00:00,Friday,14,0,Gasto,pago de recarga entel llamadas e internet,Servicios/Tecnología,13.54,Efectivo
+1099,2026-11-22 13:00:00,Sunday,22,1,Gasto,pago de paracetamol e ibuprofeno botica farmacia,Salud,7.16,Yape
+1100,2026-08-21 13:00:00,Friday,21,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,59.32,Yape
+1101,2026-09-23 22:00:00,Wednesday,23,0,Gasto,gasto en tramite certificado de notas facultad,Educación/Materiales,22.53,Tarjeta Débito
+1102,2026-08-17 10:00:00,Monday,17,0,Ingreso,beca estimulo academico upeu,Ingreso,204.23,Plin
+1103,2026-09-14 07:00:00,Monday,14,0,Gasto,compra de pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,307.42,Yape
+1104,2026-09-25 22:00:00,Friday,25,0,Gasto,gasto en recarga claro movil paquete de datos,Servicios/Tecnología,12.48,Plin
+1105,2026-09-01 15:00:00,Tuesday,1,0,Gasto,gasto en pastillas para el dolor de cabeza y antigripal,Salud,6.98,Yape
+1106,2026-10-29 12:00:00,Thursday,29,0,Gasto,anillado e impresion proyecto final mineria,Educación/Materiales,11.98,Plin
+1107,2026-08-19 20:00:00,Wednesday,19,0,Gasto,pago mensual de cuarto alquiler cerca upeu,Vivienda/Pensión,295.09,Plin
+1108,2026-08-29 17:00:00,Saturday,29,1,Gasto,gasto en compras supermercado leche avena galletas,Alimentación,50.75,Efectivo
+1109,2026-09-16 15:00:00,Wednesday,16,0,Ingreso,devolucion de prestamo amigo companero,Ingreso,36.72,Efectivo
+1110,2026-11-23 08:00:00,Monday,23,0,Gasto,compra de almuerzo menu comedor upeu,Alimentación,9.27,Yape
+1111,2026-09-25 12:00:00,Friday,25,0,Gasto,compra de memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,21.65,Yape
+1112,2026-10-27 11:00:00,Tuesday,27,0,Gasto,recibo helado artesanal parque chosica,Entretenimiento,8.7,Efectivo
+1113,2026-08-27 19:00:00,Thursday,27,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,2.24,Plin
+1114,2026-08-25 21:00:00,Tuesday,25,0,Ingreso,remesa mensual enviada por los padres,Ingreso,820.91,Efectivo
+1115,2026-09-08 22:00:00,Tuesday,8,0,Ingreso,propina fin de semana abuelos,Ingreso,67.35,Plin
+1116,2026-08-06 11:00:00,Thursday,6,0,Gasto,compra de pasta dental y cepillo de dientes,Salud,15.16,Yape
+1117,2026-09-25 09:00:00,Friday,25,0,Gasto,recibo cena chifa chaufa con wantan,Alimentación,11.64,Efectivo
+1118,2026-08-06 08:00:00,Thursday,6,0,Gasto,gasto en compra de utiles de aseo detergente y jabon,Vivienda/Pensión,28.69,Yape
+1119,2026-08-22 21:00:00,Saturday,22,1,Gasto,gasto en bolsa de piqueos papas lays,Gastos Hormiga,2.8,Plin
+1120,2026-08-01 12:00:00,Saturday,1,1,Gasto,gasto en compras supermercado leche avena galletas,Alimentación,45.15,Efectivo
+1121,2026-09-08 14:00:00,Tuesday,8,0,Gasto,pasta dental y cepillo de dientes,Salud,9.37,Plin
+1122,2026-09-07 08:00:00,Monday,7,0,Gasto,compra de pastillas para el dolor de cabeza y antigripal,Salud,13.73,Plin
+1123,2026-11-14 13:00:00,Saturday,14,1,Gasto,recibo almuerzo vegetariano cafeteria campus,Alimentación,14.83,Efectivo
+1124,2026-11-01 11:00:00,Sunday,1,1,Gasto,consulta y medicina topico upeu,Salud,105.13,Efectivo
+1125,2026-08-23 15:00:00,Sunday,23,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,198.6,Yape
+1126,2026-11-01 19:00:00,Sunday,1,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,280.5,Plin
+1127,2026-11-13 21:00:00,Friday,13,0,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,11.3,Tarjeta Débito
+1128,2026-08-20 21:00:00,Thursday,20,0,Gasto,pago de cafe pasado de maquina vaso,Gastos Hormiga,2.85,Plin
+1129,2026-09-28 12:00:00,Monday,28,0,Gasto,recibo anillado e impresion proyecto final mineria,Educación/Materiales,17.36,Efectivo
+1130,2026-08-03 16:00:00,Monday,3,0,Gasto,recibo materiales para maqueta y exposicion,Educación/Materiales,19.7,Tarjeta Débito
+1131,2026-09-01 21:00:00,Tuesday,1,0,Ingreso,venta de alfajores y queques en campus,Ingreso,45.01,Plin
+1132,2026-11-02 07:00:00,Monday,2,0,Gasto,chupetin y caramelos quiosco campus,Gastos Hormiga,8.57,Yape
+1133,2026-08-17 14:00:00,Monday,17,0,Gasto,recibo pastillas para el dolor de cabeza y antigripal,Salud,5.13,Yape
+1134,2026-10-09 17:00:00,Friday,9,0,Ingreso,remesa mensual enviada por los padres,Ingreso,451.16,Tarjeta Débito
+1135,2026-11-06 21:00:00,Friday,6,0,Gasto,gasto en consulta y medicina topico upeu,Salud,12.32,Efectivo
+1136,2026-10-20 10:00:00,Tuesday,20,0,Gasto,recibo desayuno cafeteria upeu pan con palta y avena,Alimentación,4.24,Tarjeta Débito
+1137,2026-08-19 07:00:00,Wednesday,19,0,Ingreso,remesa mensual enviada por los padres,Ingreso,463.34,Tarjeta Débito
+1138,2026-08-19 18:00:00,Wednesday,19,0,Gasto,compra de utiles de aseo detergente y jabon,Vivienda/Pensión,24.84,Plin
+1139,2026-08-14 16:00:00,Friday,14,0,Gasto,compra de suscripcion mensual spotify plan universitario,Entretenimiento,13.75,Yape
+1140,2026-10-17 11:00:00,Saturday,17,1,Gasto,pago de salida a tomar cafe con companeros,Entretenimiento,18.15,Efectivo
+1141,2026-10-19 16:00:00,Monday,19,0,Gasto,gasto en colectivo chosica a vitarte,Transporte,8.31,Yape
+1142,2026-11-09 07:00:00,Monday,9,0,Ingreso,propina fin de semana abuelos,Ingreso,84.44,Plin
+1143,2026-09-10 11:00:00,Thursday,10,0,Gasto,recarga claro movil paquete de datos,Servicios/Tecnología,15.78,Efectivo
+1144,2026-08-19 09:00:00,Wednesday,19,0,Gasto,gasto en libro fisica universitaria segunda mano,Educación/Materiales,28.82,Tarjeta Débito
+1145,2026-10-28 20:00:00,Wednesday,28,0,Gasto,pago de cuota netflix compartido con amigos,Entretenimiento,13.07,Tarjeta Débito
+1146,2026-10-08 14:00:00,Thursday,8,0,Gasto,recibo bolsa de piqueos papas lays,Gastos Hormiga,3.55,Plin
+1147,2026-10-29 09:00:00,Thursday,29,0,Gasto,menu economico cerca upeu entrada y segundo,Alimentación,9.13,Plin
+1148,2026-08-15 08:00:00,Saturday,15,1,Ingreso,pago de ayudantia de catedra upeu,Ingreso,277.31,Plin
+1149,2026-09-07 21:00:00,Monday,7,0,Gasto,pago de galletas casino y chicles,Gastos Hormiga,2.74,Plin
+1150,2026-08-16 11:00:00,Sunday,16,1,Gasto,compra de empanada y jugo surtido descanso,Alimentación,5.19,Yape
+1151,2026-10-01 12:00:00,Thursday,1,0,Gasto,cuota netflix compartido con amigos,Entretenimiento,87.6,Tarjeta Débito
+1152,2026-08-20 12:00:00,Thursday,20,0,Gasto,gasto en cuota mensualidad matricula universidad upeu,Educación/Materiales,514.61,Yape
+1153,2026-09-06 10:00:00,Sunday,6,1,Gasto,pago de desayuno emoliente con pan con tortilla,Alimentación,27.56,Tarjeta Débito
+1154,2026-10-10 15:00:00,Saturday,10,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,145.91,Plin
+1155,2026-09-24 12:00:00,Thursday,24,0,Gasto,pago de taxi aplicacion emergencia de lluvia,Transporte,26.15,Yape
+1156,2026-08-29 19:00:00,Saturday,29,1,Gasto,gasto en recarga tarjeta lima pass metropolitano,Transporte,13.13,Tarjeta Débito
+1157,2026-08-22 08:00:00,Saturday,22,1,Gasto,compra de galletas casino y chicles,Gastos Hormiga,1.66,Efectivo
+1158,2026-08-04 14:00:00,Tuesday,4,0,Gasto,pago de pasaje linea 1 metro de lima tarjeta,Transporte,4.79,Efectivo
+1159,2026-08-25 13:00:00,Tuesday,25,0,Gasto,compra de menu economico cerca upeu entrada y segundo,Alimentación,7.88,Yape
+1160,2026-10-12 22:00:00,Monday,12,0,Gasto,compra de suscripcion mensual spotify plan universitario,Entretenimiento,11.92,Efectivo
+1161,2026-09-20 13:00:00,Sunday,20,1,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.96,Yape
+1162,2026-09-12 20:00:00,Saturday,12,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,115.15,Plin
+1163,2026-08-04 19:00:00,Tuesday,4,0,Gasto,pago de compras de viveres mercado fruta y verduras,Alimentación,25.3,Yape
+1164,2026-10-31 14:00:00,Saturday,31,1,Ingreso,beca estimulo academico upeu,Ingreso,336.29,Plin
+1165,2026-11-07 12:00:00,Saturday,7,1,Ingreso,trabajo part time atencion soporte sabado,Ingreso,177.45,Efectivo
+1166,2026-09-27 11:00:00,Sunday,27,1,Gasto,gasto en salida a tomar cafe con companeros,Entretenimiento,10.48,Tarjeta Débito
+1167,2026-08-31 13:00:00,Monday,31,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,111.25,Plin
+1168,2026-10-12 22:00:00,Monday,12,0,Gasto,compra de cena chifa chaufa con wantan,Alimentación,13.28,Yape
+1169,2026-10-03 10:00:00,Saturday,3,1,Gasto,pago de cuota mensualidad matricula universidad upeu,Educación/Materiales,377.26,Efectivo
+1170,2026-08-12 09:00:00,Wednesday,12,0,Gasto,gasto en memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,29.74,Tarjeta Débito
+1171,2026-10-23 11:00:00,Friday,23,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,173.24,Efectivo
+1172,2026-11-18 16:00:00,Wednesday,18,0,Gasto,compra de pago de carnet universitario upeu,Educación/Materiales,30.12,Efectivo
+1173,2026-09-17 09:00:00,Thursday,17,0,Gasto,memoria usb 32gb para tareas y trabajos,Servicios/Tecnología,25.45,Plin
+1174,2026-10-29 07:00:00,Thursday,29,0,Gasto,gasto en colectivo chosica a vitarte,Transporte,5.79,Yape
+1175,2026-08-29 19:00:00,Saturday,29,1,Ingreso,devolucion de prestamo amigo companero,Ingreso,23.74,Tarjeta Débito
+1176,2026-09-29 21:00:00,Tuesday,29,0,Gasto,gasto en cuaderno espiral a4 y lapiceros faber castell,Educación/Materiales,15.68,Efectivo
+1177,2026-08-09 17:00:00,Sunday,9,1,Gasto,gasto en recarga entel llamadas e internet,Servicios/Tecnología,11.14,Plin
+1178,2026-09-30 11:00:00,Wednesday,30,0,Gasto,salida a tomar cafe con companeros,Entretenimiento,21.85,Yape
+1179,2026-11-12 18:00:00,Thursday,12,0,Gasto,recarga entel llamadas e internet,Servicios/Tecnología,12.11,Tarjeta Débito
+1180,2026-09-04 15:00:00,Friday,4,0,Gasto,mototaxi upeu porton a cuarto,Transporte,2.55,Tarjeta Débito
+1181,2026-11-20 20:00:00,Friday,20,0,Gasto,pastillas para el dolor de cabeza y antigripal,Salud,5.92,Efectivo
+1182,2026-11-05 16:00:00,Thursday,5,0,Gasto,gasto en partido de futbol alquiler de cancha sintetica,Entretenimiento,11.33,Plin
+1183,2026-10-29 20:00:00,Thursday,29,0,Gasto,botella de agua mineral helada,Gastos Hormiga,2.06,Plin
+1184,2026-08-10 11:00:00,Monday,10,0,Gasto,pago de suscripcion mensual spotify plan universitario,Entretenimiento,13.69,Tarjeta Débito
+1185,2026-11-19 17:00:00,Thursday,19,0,Gasto,recibo cafe pasado de maquina vaso,Gastos Hormiga,2.58,Plin
+1186,2026-10-21 21:00:00,Wednesday,21,0,Gasto,pago de pasaje combi chosicano ida y vuelta,Transporte,5.98,Plin
+1187,2026-10-16 19:00:00,Friday,16,0,Gasto,recibo cuota de agua y luz de la habitacion,Vivienda/Pensión,48.65,Efectivo
+1188,2026-08-03 16:00:00,Monday,3,0,Ingreso,trabajo part time atencion soporte sabado,Ingreso,222.86,Yape
+1189,2026-10-29 22:00:00,Thursday,29,0,Gasto,gasto en cable cargador tipo c para celular,Servicios/Tecnología,16.57,Tarjeta Débito
+1190,2026-10-06 17:00:00,Tuesday,6,0,Gasto,gasto en pago de carnet universitario upeu,Educación/Materiales,28.73,Plin
+1191,2026-10-09 20:00:00,Friday,9,0,Gasto,compra de snack de platano chifle salado,Gastos Hormiga,2.55,Yape
+1192,2026-08-12 10:00:00,Wednesday,12,0,Gasto,gasto en desayuno emoliente con pan con tortilla,Alimentación,2.76,Yape
+1193,2026-10-21 21:00:00,Wednesday,21,0,Gasto,gasto en compras de viveres mercado fruta y verduras,Alimentación,27.42,Tarjeta Débito
+1194,2026-08-15 13:00:00,Saturday,15,1,Ingreso,remesa mensual enviada por los padres,Ingreso,525.31,Tarjeta Débito
+1195,2026-09-22 19:00:00,Tuesday,22,0,Gasto,recibo cuota netflix compartido con amigos,Entretenimiento,12.27,Efectivo
+1196,2026-09-09 20:00:00,Wednesday,9,0,Gasto,empanada y jugo surtido descanso,Alimentación,5.05,Efectivo
+1197,2026-11-16 17:00:00,Monday,16,0,Gasto,recibo galletas casino y chicles,Gastos Hormiga,2.96,Tarjeta Débito
+1198,2026-11-15 08:00:00,Sunday,15,1,Gasto,gasto en galletas casino y chicles,Gastos Hormiga,2.97,Efectivo
+1199,2026-10-06 12:00:00,Tuesday,6,0,Gasto,recibo mototaxi upeu porton a cuarto,Transporte,2.24,Tarjeta Débito
+1200,2026-11-16 15:00:00,Monday,16,0,Gasto,pago de tramite certificado de notas facultad,Educación/Materiales,16.4,Yape

@@ -1,0 +1,34 @@
+{
+    "nlp_categorizador": {
+        "accuracy": 0.9756,
+        "total_clases": 8,
+        "clases": [
+            "Alimentación",
+            "Educación/Materiales",
+            "Entretenimiento",
+            "Gastos Hormiga",
+            "Salud",
+            "Servicios/Tecnología",
+            "Transporte",
+            "Vivienda/Pensión"
+        ]
+    },
+    "regresor_balance": {
+        "r2_score": 0.9836,
+        "mae_pen": 35.13
+    },
+    "detector_anomalias": {
+        "metodo": "Isolation Forest",
+        "contamination": 0.04
+    },
+    "clustering_perfiles": {
+        "k_clusters": 4,
+        "silhouette_score": 0.2494,
+        "perfiles": {
+            "0": "Ahorrador Prudente (Bajo gasto hormiga y superávit constante)",
+            "1": "Estudiante Equilibrado (Presupuesto balanceado y gastos controlados)",
+            "2": "Vulnerable por Gastos Hormiga (Drenaje presupuestario en compras menores)",
+            "3": "En Riesgo Financiero (Déficit recurrente y gastos por encima del ingreso)"
+        }
+    }
+}
