@@ -113,7 +113,7 @@ def verificar_anomalia_gasto(monto_pen: float, categoria: str, es_fin_de_semana:
         
         advertencia = (
             f"¡Alerta de Minería de Datos! Este monto (S/. {monto_pen:.2f}) es atípico para la categoría '{categoria}'. Podría desestabilizar tu presupuesto mensual."
-            if es_anomalo else "Gasto habitual dentro de los patrones históricos de estudiantes de la UPeU."
+            if es_anomalo else "Gasto habitual dentro de los patrones históricos de estudiantes universitarios."
         )
         
         return {
@@ -130,11 +130,24 @@ def predecir_balance_cierre(dia_actual: int, ingresos_totales: float, gastos_acu
     Modelo 3 (Random Forest Regressor):
     Proyecta el balance de fin de mes y estima el riesgo de quiebra o déficit financiero.
     """
+    dia_actual = max(1, min(30, dia_actual))
+    dias_restantes = 30 - dia_actual
+
+    if ingresos_totales == 0 and gastos_acumulados == 0:
+        return {
+            "dia_actual": dia_actual,
+            "dias_restantes": dias_restantes,
+            "ingresos_totales": 0.0,
+            "gastos_acumulados": 0.0,
+            "ritmo_diario_pen": 0.0,
+            "balance_proyectado_fin_mes": 0.0,
+            "estado_riesgo": "EN ESPERA DE MOVIMIENTOS",
+            "mensaje_alerta": "Aún no has registrado transacciones este mes. Registra tus ingresos y gastos para activar la proyección predictiva de Machine Learning."
+        }
+
     models = load_models()
     reg = models.get("predictor_balance")
     
-    dia_actual = max(1, min(30, dia_actual))
-    dias_restantes = 30 - dia_actual
     ritmo_diario = round(gastos_acumulados / dia_actual, 2) if dia_actual > 0 else 0.0
     
     if reg:
@@ -172,6 +185,18 @@ def obtener_perfil_cluster(gasto_mensual: float, pct_hormiga: float, ratio_ahorr
     Modelo 4 (K-Means Clustering):
     Segmenta el comportamiento financiero del estudiante y sugiere planes de acción.
     """
+    if gasto_mensual == 0 and pct_hormiga == 0 and ratio_ahorro == 0:
+        return {
+            "nombre_perfil": "Nuevo Usuario (En Inicio)",
+            "descripcion": "Bienvenido a SmartSpend. Empieza a registrar tus ingresos y gastos para que el algoritmo de Clustering identifique tu patrón financiero.",
+            "cluster_id": 1,
+            "recomendaciones": [
+                "Registra tu primer ingreso (mesada, trabajo, beca o transferencia).",
+                "Anota cada gasto diario que realices para controlar tus finanzas.",
+                "Mantén tus gastos hormiga por debajo del 10% para optimizar tu ahorro."
+            ]
+        }
+
     models = load_models()
     kmeans = models.get("segmentador_kmeans")
     scaler = models.get("scaler_cluster")

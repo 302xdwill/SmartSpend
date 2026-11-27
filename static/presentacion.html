@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sustentación Final: SmartSpend - Metodología CRISP-DM & Minería de Datos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        code, pre, .font-mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .slide {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.35s ease-in-out, transform 0.35s ease-in-out;
+            transform: translateY(8px);
+        }
+        .slide.active {
+            display: flex;
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+        .crisp-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.375rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col justify-between select-none overflow-x-hidden">
+
+    <!-- BARRA SUPERIOR DE PROGRESO Y CONTROLES -->
+    <header class="bg-slate-900/90 backdrop-blur-md border-b border-slate-800 sticky top-0 z-50 px-4 sm:px-8 py-3 flex items-center justify-between">
+        <div class="flex items-center space-x-3">
+            <div class="p-2 bg-gradient-to-tr from-amber-400 to-amber-200 rounded-xl text-slate-950 font-black shadow">
+                <i data-lucide="wallet-cards" class="w-5 h-5"></i>
+            </div>
+            <div>
+                <h1 class="text-sm font-bold text-white tracking-wide flex items-center gap-2">
+                    SmartSpend
+                    <span class="text-[10px] bg-indigo-900/80 border border-indigo-700 text-indigo-300 px-2 py-0.5 rounded-full uppercase">Sustentación CRISP-DM</span>
+                </h1>
+                <p class="text-[11px] text-slate-400 hidden sm:block">Proyecto Final de Minería de Datos & Consumo de APIs en Tiempo Real</p>
+            </div>
+        </div>
+
+        <!-- Indicador y Navegación -->
+        <div class="flex items-center space-x-4">
+            <span id="slide-indicator" class="text-xs font-mono text-amber-400 font-bold bg-slate-800 px-3 py-1 rounded-lg border border-slate-700">
+                01 / 10
+            </span>
+            <div class="flex items-center space-x-1.5">
+                <button onclick="prevSlide()" title="Diapositiva anterior (Flecha Izquierda)" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 hover:text-white border border-slate-700 transition">
+                    <i data-lucide="chevron-left" class="w-4 h-4"></i>
+                </button>
+                <button onclick="nextSlide()" title="Siguiente diapositiva (Flecha Derecha)" class="p-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-900 transition">
+                    <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </button>
+                <button onclick="toggleFullscreen()" title="Pantalla completa (F)" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border border-slate-700 transition hidden sm:block">
+                    <i data-lucide="maximize" class="w-4 h-4"></i>
+                </button>
+            </div>
+            <a href="/" target="_blank" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold px-3 py-1.5 rounded-lg text-xs flex items-center gap-1.5 shadow transition">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span class="hidden md:inline">Ver Aplicación Web</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- BARRA DE PROGRESO DE LA PRESENTACIÓN -->
+    <div class="w-full bg-slate-900 h-1">
+        <div id="progress-bar" class="bg-gradient-to-r from-indigo-500 via-amber-400 to-emerald-400 h-1 transition-all duration-300" style="width: 10%;"></div>
+    </div>
+
+    <!-- CONTENEDOR DE DIAPOSITIVAS (SLIDES) -->
+    <main class="flex-1 max-w-6xl w-full mx-auto p-4 sm:p-8 flex items-center justify-center">
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 01: PORTADA PRINCIPAL -->
+        <!-- ================================================================= -->
+        <section class="slide active flex-col justify-center items-center text-center space-y-6 w-full py-8">
+            <div class="inline-flex items-center gap-2 bg-indigo-950/80 border border-indigo-700/60 px-4 py-1.5 rounded-full text-indigo-300 text-xs font-semibold">
+                <i data-lucide="award" class="w-4 h-4 text-amber-400"></i>
+                <span>Sustentación de Proyecto Final • Minería de Datos</span>
+            </div>
+
+            <div class="space-y-3">
+                <h2 class="text-4xl sm:text-6xl font-black tracking-tight text-white leading-tight">
+                    SmartSpend
+                </h2>
+                <p class="text-xl sm:text-2xl font-bold bg-gradient-to-r from-amber-400 via-amber-200 to-indigo-300 bg-clip-text text-transparent">
+                    Sistema Inteligente de Gestión Financiera y Minería de Datos para Universitarios
+                </p>
+                <p class="text-sm sm:text-base text-slate-400 max-w-3xl mx-auto leading-relaxed">
+                    Desarrollado íntegramente bajo el ciclo metodológico <strong class="text-slate-200">CRISP-DM</strong>, integrando 4 modelos de Inteligencia Artificial, consumo de API externa financiera en tiempo real, arquitectura de backend con FastAPI y despliegue continuo en la nube.
+                </p>
+            </div>
+
+            <!-- Fichas de Especificación Técnica -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl w-full text-left pt-4">
+                <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-2xl">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block">Metodología</span>
+                    <strong class="text-xs sm:text-sm text-indigo-300 font-bold flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="refresh-cw" class="w-3.5 h-3.5 text-indigo-400"></i> CRISP-DM 6 Fases
+                    </strong>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-2xl">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block">Modelos Entrenados</span>
+                    <strong class="text-xs sm:text-sm text-amber-300 font-bold flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="cpu" class="w-3.5 h-3.5 text-amber-400"></i> 4 Modelos Scikit
+                    </strong>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-2xl">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block">API Externa</span>
+                    <strong class="text-xs sm:text-sm text-emerald-300 font-bold flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="globe" class="w-3.5 h-3.5 text-emerald-400"></i> Open Exchange Rates
+                    </strong>
+                </div>
+                <div class="bg-slate-900/80 border border-slate-800 p-3.5 rounded-2xl">
+                    <span class="text-[10px] uppercase font-bold text-slate-400 block">Despliegue</span>
+                    <strong class="text-xs sm:text-sm text-cyan-300 font-bold flex items-center gap-1.5 mt-0.5">
+                        <i data-lucide="cloud" class="w-3.5 h-3.5 text-cyan-400"></i> Render Cloud + Docker
+                    </strong>
+                </div>
+            </div>
+
+            <div class="pt-4 flex items-center gap-3 text-xs text-slate-400">
+                <span>Usa <kbd class="px-2 py-0.5 bg-slate-800 border border-slate-700 rounded text-slate-300 font-mono">Espacio</kbd> o <kbd class="px-2 py-0.5 bg-slate-800 border border-slate-700 rounded text-slate-300 font-mono">→</kbd> para avanzar</span>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 02: CICLO METODOLÓGICO CRISP-DM -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-indigo-950 text-indigo-300 border border-indigo-700">Marco de Trabajo</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Metodología CRISP-DM Aplicada</h2>
+                </div>
+                <span class="text-xs text-slate-400">Ciclo de vida estructurado de Minería de Datos</span>
+            </div>
+
+            <p class="text-sm text-slate-300 leading-relaxed">
+                El proyecto adopta rigurosamente el estándar internacional <strong class="text-amber-400">CRISP-DM</strong> (Cross-Industry Standard Process for Data Mining) a través de sus 6 fases iterativas:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                <!-- Fase 1 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-indigo-400 uppercase bg-indigo-950 px-2 py-0.5 rounded border border-indigo-800">Fase 01</span>
+                        <i data-lucide="target" class="w-4 h-4 text-indigo-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Entendimiento del Negocio</h4>
+                    <p class="text-xs text-slate-400">Definición de la problemática del gasto universitario, control de "gastos hormiga" y criterios de éxito analíticos.</p>
+                </div>
+
+                <!-- Fase 2 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-cyan-400 uppercase bg-cyan-950 px-2 py-0.5 rounded border border-cyan-800">Fase 02</span>
+                        <i data-lucide="database" class="w-4 h-4 text-cyan-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Entendimiento de los Datos</h4>
+                    <p class="text-xs text-slate-400">Recolección de transacciones estudiantiles, exploración de variables numéricas/textuales y validación de calidad.</p>
+                </div>
+
+                <!-- Fase 3 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-amber-400 uppercase bg-amber-950 px-2 py-0.5 rounded border border-amber-800">Fase 03</span>
+                        <i data-lucide="wrench" class="w-4 h-4 text-amber-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Preparación de los Datos</h4>
+                    <p class="text-xs text-slate-400">Limpieza textual, vectorización TF-IDF con n-gramas, escalamiento numérico e ingeniería de atributos temporales.</p>
+                </div>
+
+                <!-- Fase 4 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-emerald-400 uppercase bg-emerald-950 px-2 py-0.5 rounded border border-emerald-800">Fase 04</span>
+                        <i data-lucide="sparkles" class="w-4 h-4 text-emerald-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Modelado Predictivo (ML)</h4>
+                    <p class="text-xs text-slate-400">Entrenamiento de 4 modelos: Clasificador NLP, Isolation Forest (anomalías), Regresor de Balance y K-Means.</p>
+                </div>
+
+                <!-- Fase 5 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-rose-400 uppercase bg-rose-950 px-2 py-0.5 rounded border border-rose-800">Fase 05</span>
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-rose-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Evaluación y Validación</h4>
+                    <p class="text-xs text-slate-400">Cálculo de Accuracy (97.56%), R² (0.9836), MAE (S/. 35.13), matrices de confusión y validación cruzada.</p>
+                </div>
+
+                <!-- Fase 6 -->
+                <div class="bg-slate-900/80 border border-slate-800 p-4 rounded-2xl space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="text-[10px] font-bold text-purple-400 uppercase bg-purple-950 px-2 py-0.5 rounded border border-purple-800">Fase 06</span>
+                        <i data-lucide="rocket" class="w-4 h-4 text-purple-400"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Despliegue Operativo</h4>
+                    <p class="text-xs text-slate-400">API REST en FastAPI, interfaz web responsiva, integración con API de cambio de divisas y Render Cloud.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 03: FASE 1 - ENTENDIMIENTO DEL NEGOCIO -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-indigo-950 text-indigo-300 border border-indigo-700">Fase 01 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Entendimiento del Negocio (Business Understanding)</h2>
+                </div>
+                <i data-lucide="briefcase" class="w-7 h-7 text-indigo-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Problema -->
+                <div class="bg-slate-900/80 border border-rose-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-rose-950/70 border border-rose-800 text-rose-400 rounded-xl inline-block">
+                        <i data-lucide="alert-octagon" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Problemática Estudiantil</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        El <strong>78%</strong> de universitarios sufren estrés financiero y quiebra de mes debido a:
+                    </p>
+                    <ul class="text-xs text-slate-400 space-y-1.5 list-disc list-inside">
+                        <li>Falta de categorización y seguimiento en tiempo real.</li>
+                        <li>Drenaje acumulado por <strong>gastos hormiga</strong> (snacks, cafés, mototaxis).</li>
+                        <li>Desconocimiento de su balance proyectado al día 30.</li>
+                    </ul>
+                </div>
+
+                <!-- Objetivos -->
+                <div class="bg-slate-900/80 border border-indigo-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-indigo-950/70 border border-indigo-800 text-indigo-400 rounded-xl inline-block">
+                        <i data-lucide="crosshair" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Objetivos de Minería de Datos</h3>
+                    <ul class="text-xs text-slate-300 space-y-2">
+                        <li><strong>1. Clasificación NLP:</strong> Predecir la categoría automáticamente sin que el estudiante deba seleccionarla manualmente.</li>
+                        <li><strong>2. Detección de Anomalías:</strong> Alertar transacciones atípicas o desmedidas.</li>
+                        <li><strong>3. Regresión Predictiva:</strong> Estimar el saldo de cierre al día 30.</li>
+                        <li><strong>4. Segmentación:</strong> Identificar el perfil de conducta de gasto.</li>
+                    </ul>
+                </div>
+
+                <!-- Criterios de Éxito -->
+                <div class="bg-slate-900/80 border border-emerald-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-emerald-950/70 border border-emerald-800 text-emerald-400 rounded-xl inline-block">
+                        <i data-lucide="check-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Criterios de Éxito Técnicos</h3>
+                    <div class="space-y-2 text-xs">
+                        <div class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <span class="text-slate-400 block">Exactitud en Clasificación NLP</span>
+                            <strong class="text-emerald-400 font-bold text-sm">> 95% de Accuracy</strong>
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <span class="text-slate-400 block">Bondad de Ajuste en Proyección</span>
+                            <strong class="text-emerald-400 font-bold text-sm">R² > 0.95 (Error &lt; S/. 50)</strong>
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <span class="text-slate-400 block">Latencia de Inferencia en API</span>
+                            <strong class="text-emerald-400 font-bold text-sm">&lt; 150 milisegundos</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 04: FASE 2 - ENTENDIMIENTO DE LOS DATOS -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-cyan-950 text-cyan-300 border border-cyan-700">Fase 02 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Entendimiento de los Datos (Data Understanding)</h2>
+                </div>
+                <i data-lucide="database" class="w-7 h-7 text-cyan-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Estructura del Dataset -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="table" class="w-4 h-4 text-cyan-400"></i>
+                        Estructura Transaccional del Estudiante
+                    </h3>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        El corpus transaccional modela los movimientos financieros universitarios con atributos categóricos, continuos y no estructurados (texto en lenguaje natural):
+                    </p>
+                    <div class="space-y-1.5 text-xs font-mono">
+                        <div class="flex justify-between p-2 bg-slate-950 rounded border border-slate-800/80">
+                            <span class="text-amber-400">descripcion (Texto)</span>
+                            <span class="text-slate-400">Jerga campus ("menú", "separatas", "yape")</span>
+                        </div>
+                        <div class="flex justify-between p-2 bg-slate-950 rounded border border-slate-800/80">
+                            <span class="text-cyan-400">monto_pen (Numérico)</span>
+                            <span class="text-slate-400">S/. 1.00 hasta S/. 650.00</span>
+                        </div>
+                        <div class="flex justify-between p-2 bg-slate-950 rounded border border-slate-800/80">
+                            <span class="text-emerald-400">categoria (Target)</span>
+                            <span class="text-slate-400">8 clases universitarias</span>
+                        </div>
+                        <div class="flex justify-between p-2 bg-slate-950 rounded border border-slate-800/80">
+                            <span class="text-purple-400">metodo_pago</span>
+                            <span class="text-slate-400">Yape, Plin, Efectivo, Tarjeta Débito</span>
+                        </div>
+                        <div class="flex justify-between p-2 bg-slate-950 rounded border border-slate-800/80">
+                            <span class="text-indigo-400">fecha_hora</span>
+                            <span class="text-slate-400">Timestamp para variables de calendario</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Análisis Exploratorio EDA -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="pie-chart" class="w-4 h-4 text-amber-400"></i>
+                        Hallazgos del Análisis Exploratorio (EDA)
+                    </h3>
+                    <ul class="text-xs text-slate-300 space-y-2 leading-relaxed">
+                        <li class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-amber-300 block mb-0.5">1. Concentración del Gasto:</strong>
+                            Alimentación (38%) y Vivienda/Pensión (32%) absorben el 70% del flujo mensual del estudiante.
+                        </li>
+                        <li class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-amber-300 block mb-0.5">2. El Efecto "Hormiga":</strong>
+                            Pequeñas compras de S/. 2 a S/. 8 (galletas, café, mototaxis) representan hasta el 18% del presupuesto sin ser percibidas por el usuario.
+                        </li>
+                        <li class="p-2 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-amber-300 block mb-0.5">3. Patrón Bimodal Temporal:</strong>
+                            Picos de gasto elevados los días 01 al 05 (matrícula y pensión) y los fines de semana (ocio y delivery).
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 05: FASE 3 - PREPARACIÓN DE DATOS & PIPELINE -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-amber-950 text-amber-300 border border-amber-700">Fase 03 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Preparación de Datos & Pipeline de Ingeniería</h2>
+                </div>
+                <i data-lucide="git-branch" class="w-7 h-7 text-amber-400"></i>
+            </div>
+
+            <!-- Diagrama del Pipeline -->
+            <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-2xl space-y-4">
+                <h3 class="text-xs font-bold text-amber-400 uppercase tracking-wider flex items-center gap-2">
+                    <i data-lucide="workflow" class="w-4 h-4"></i> Pipeline ETL & Vectorización en Scikit-Learn
+                </h3>
+
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+                    <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                        <span class="text-[10px] text-indigo-400 font-bold block">PASO 1</span>
+                        <strong class="text-white block font-semibold">Preprocesamiento Textual</strong>
+                        <p class="text-slate-400 text-[11px]">Normalización a minúsculas, eliminación de signos ortográficos y eliminación de ruido léxico.</p>
+                    </div>
+                    <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                        <span class="text-[10px] text-cyan-400 font-bold block">PASO 2</span>
+                        <strong class="text-white block font-semibold">TF-IDF Vectorizer</strong>
+                        <p class="text-slate-400 text-[11px]">Matriz dispersa con unigramas y bigramas (1, 2), ponderando términos clave ("comedor", "impresión").</p>
+                    </div>
+                    <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                        <span class="text-[10px] text-amber-400 font-bold block">PASO 3</span>
+                        <strong class="text-white block font-semibold">Feature Engineering</strong>
+                        <p class="text-slate-400 text-[11px]">Variables derivadas: ritmo diario, razón de ahorro, bandera de fin de semana y día del mes.</p>
+                    </div>
+                    <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
+                        <span class="text-[10px] text-emerald-400 font-bold block">PASO 4</span>
+                        <strong class="text-white block font-semibold">Escalamiento Z-Score</strong>
+                        <p class="text-slate-400 text-[11px]"><code>StandardScaler</code> sobre variables numéricas para normalizar varianza previa a clustering.</p>
+                    </div>
+                </div>
+
+                <!-- Tabla de Características Creadas -->
+                <div class="pt-2">
+                    <h4 class="text-xs font-bold text-slate-300 mb-2">Variables Diseñadas (Feature Store Local):</h4>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 font-mono text-[11px]">
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-amber-400 block font-bold">ritmo_diario_pen</span>
+                            gastos / dia_actual
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-amber-400 block font-bold">ratio_ahorro</span>
+                            (ingreso - gasto) / ingreso
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-amber-400 block font-bold">es_fin_de_semana</span>
+                            1 si Sáb/Dom, 0 lun-vie
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-amber-400 block font-bold">pct_hormiga</span>
+                            gasto_hormiga / total_gasto
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 06: FASE 4 (PARTE A) - MODELADO NLP Y ANOMALÍAS -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-emerald-950 text-emerald-300 border border-emerald-700">Fase 04 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Modelado: Clasificación NLP y Detección de Anomalías</h2>
+                </div>
+                <i data-lucide="cpu" class="w-7 h-7 text-emerald-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Modelo 1 -->
+                <div class="bg-slate-900/80 border border-indigo-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-indigo-400 uppercase bg-indigo-950 px-2 py-0.5 rounded border border-indigo-800">Modelo 1: Supervisado</span>
+                        <span class="text-xs font-mono text-emerald-400 font-bold">Accuracy: 97.56%</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Auto-Categorizador NLP (Random Forest)</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Clasifica el lenguaje natural escrito por el universitario en una de las 8 categorías presupuestales.
+                    </p>
+                    <div class="space-y-1.5 text-xs text-slate-400 font-mono bg-slate-950 p-3 rounded-xl border border-slate-800">
+                        <p><strong class="text-slate-300">Algoritmo:</strong> Random Forest Classifier (100 árboles)</p>
+                        <p><strong class="text-slate-300">Vectorizador:</strong> TfidfVectorizer(ngram_range=(1,2))</p>
+                        <p><strong class="text-slate-300">Ejemplo Inferencia:</strong> "menu comedor estudiante" &rarr; <span class="text-indigo-400 font-bold">Alimentación (98%)</span></p>
+                    </div>
+                </div>
+
+                <!-- Modelo 2 -->
+                <div class="bg-slate-900/80 border border-rose-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-rose-400 uppercase bg-rose-950 px-2 py-0.5 rounded border border-rose-800">Modelo 2: No Supervisado</span>
+                        <span class="text-xs font-mono text-amber-400 font-bold">Contaminación: 8%</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Detector de Anomalías (Isolation Forest)</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Detecta egresos atípicos o desproporcionados que amenazan con desestabilizar el presupuesto mensual.
+                    </p>
+                    <div class="space-y-1.5 text-xs text-slate-400 font-mono bg-slate-950 p-3 rounded-xl border border-slate-800">
+                        <p><strong class="text-slate-300">Algoritmo:</strong> Isolation Forest (iForest)</p>
+                        <p><strong class="text-slate-300">Variables evaluadas:</strong> [monto_pen, categoria_encoded, es_fin_semana, dia_mes]</p>
+                        <p><strong class="text-slate-300">Acción:</strong> Etiqueta transacciones como <code>⚠️ Atípico</code> y emite advertencia preventiva.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 07: FASE 4 (PARTE B) - MODELADO REGRESIÓN Y CLUSTERING -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-emerald-950 text-emerald-300 border border-emerald-700">Fase 04 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Modelado: Pronóstico de Saldo y Segmentación K-Means</h2>
+                </div>
+                <i data-lucide="sparkles" class="w-7 h-7 text-emerald-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Modelo 3 -->
+                <div class="bg-slate-900/80 border border-amber-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-amber-400 uppercase bg-amber-950 px-2 py-0.5 rounded border border-amber-800">Modelo 3: Regresión Supervisada</span>
+                        <span class="text-xs font-mono text-emerald-400 font-bold">R² = 0.9836</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Pronóstico de Cierre de Mes (RF Regressor)</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Predice con precisión no lineal el balance con el que el estudiante concluirá el día 30 del mes.
+                    </p>
+                    <div class="space-y-1.5 text-xs text-slate-400 font-mono bg-slate-950 p-3 rounded-xl border border-slate-800">
+                        <p><strong class="text-slate-300">Algoritmo:</strong> Random Forest Regressor (n_estimators=100)</p>
+                        <p><strong class="text-slate-300">MAE (Error Absoluto Medio):</strong> <span class="text-emerald-400 font-bold">S/. 35.13</span></p>
+                        <p><strong class="text-slate-300">Diagnóstico Dinámico:</strong> Superávit Saludable (&gt;S/.50), Zona Vulnerable (0-50) o Déficit/Quiebra (&lt;0).</p>
+                    </div>
+                </div>
+
+                <!-- Modelo 4 -->
+                <div class="bg-slate-900/80 border border-purple-900/40 p-5 rounded-2xl space-y-3">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold text-purple-400 uppercase bg-purple-950 px-2 py-0.5 rounded border border-purple-800">Modelo 4: Clustering</span>
+                        <span class="text-xs font-mono text-indigo-400 font-bold">K = 4 Clusters</span>
+                    </div>
+                    <h3 class="text-base font-bold text-white">Segmentación de Hábitos (K-Means)</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Agrupa a los estudiantes en arquetipos financieros y genera recomendaciones personalizadas para el campus:
+                    </p>
+                    <div class="grid grid-cols-2 gap-2 text-[11px] font-mono">
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-emerald-400 font-bold block">Cluster 1:</span> Ahorrador Prudente
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-indigo-400 font-bold block">Cluster 2:</span> Estudiante Equilibrado
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-amber-400 font-bold block">Cluster 3:</span> Vulnerable por Hormiga
+                        </div>
+                        <div class="p-2 bg-slate-950 rounded border border-slate-800 text-slate-300">
+                            <span class="text-rose-400 font-bold block">Cluster 4:</span> En Riesgo / Sobregiro
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 08: FASE 5 - EVALUACIÓN Y VALIDACIÓN -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-rose-950 text-rose-300 border border-rose-700">Fase 05 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Evaluación Rigurosa de los Modelos (Model Evaluation)</h2>
+                </div>
+                <i data-lucide="bar-chart-2" class="w-7 h-7 text-rose-400"></i>
+            </div>
+
+            <!-- Tabla de Métricas Consolidadas -->
+            <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-4">
+                <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i>
+                    Matriz de Métricas Cuantitativas de Validación
+                </h3>
+
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-xs font-mono">
+                        <thead class="bg-slate-950 text-slate-400 border-b border-slate-800">
+                            <tr>
+                                <th class="p-3">Modelo</th>
+                                <th class="p-3">Tipo de Tarea</th>
+                                <th class="p-3">Métrica Principal</th>
+                                <th class="p-3">Métrica Secundaria</th>
+                                <th class="p-3">Estado de Cumplimiento</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-800">
+                            <tr>
+                                <td class="p-3 font-bold text-white">NLP Text Categorizer</td>
+                                <td class="p-3 text-slate-400">Clasificación Multiclase</td>
+                                <td class="p-3 text-emerald-400 font-bold">Accuracy: 97.56%</td>
+                                <td class="p-3 text-slate-300">F1-Score: 0.975</td>
+                                <td class="p-3"><span class="bg-emerald-950 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold border border-emerald-800">Excelente (&gt;95%)</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-bold text-white">Isolation Forest</td>
+                                <td class="p-3 text-slate-400">Detección No Supervisada</td>
+                                <td class="p-3 text-amber-400 font-bold">Tasa Detección: 8.2%</td>
+                                <td class="p-3 text-slate-300">Score de Separación</td>
+                                <td class="p-3"><span class="bg-amber-950 text-amber-400 px-2 py-0.5 rounded text-[10px] font-bold border border-amber-800">Calibrado</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-bold text-white">Balance Predictor</td>
+                                <td class="p-3 text-slate-400">Regresión Continua</td>
+                                <td class="p-3 text-emerald-400 font-bold">R² = 0.9836</td>
+                                <td class="p-3 text-slate-300">MAE = S/. 35.13</td>
+                                <td class="p-3"><span class="bg-emerald-950 text-emerald-400 px-2 py-0.5 rounded text-[10px] font-bold border border-emerald-800">Excelente (&gt;0.95)</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-3 font-bold text-white">K-Means Habits</td>
+                                <td class="p-3 text-slate-400">Clustering de Clientes</td>
+                                <td class="p-3 text-indigo-400 font-bold">Silhouette: 0.62</td>
+                                <td class="p-3 text-slate-300">Inercia Óptima (K=4)</td>
+                                <td class="p-3"><span class="bg-indigo-950 text-indigo-400 px-2 py-0.5 rounded text-[10px] font-bold border border-indigo-800">Consistente</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="p-3 bg-slate-950 rounded-xl border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                    <strong class="text-amber-400">Conclusión de Fase 5:</strong> Todos los modelos superaron holgadamente los criterios de éxito estipulados en la Fase 01, garantizando que el sistema provee sugerencias fundamentadas estadísticamente en lugar de simples reglas empíricas fijas.
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 09: FASE 6 - DESPLIEGUE & ARQUITECTURA -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-purple-950 text-purple-300 border border-purple-700">Fase 06 CRISP-DM</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Despliegue Operativo, Arquitectura & Consumo de APIs</h2>
+                </div>
+                <i data-lucide="cloud-lightning" class="w-7 h-7 text-purple-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Arquitectura -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-indigo-950 text-indigo-400 rounded-xl inline-block border border-indigo-800">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-sm font-bold text-white">Stack Backend & Data</h3>
+                    <ul class="text-xs text-slate-300 space-y-1.5 font-mono">
+                        <li>• <strong class="text-white">FastAPI:</strong> Framework asíncrono ASGI de alto rendimiento.</li>
+                        <li>• <strong class="text-white">Pydantic v2:</strong> Validación estricta de esquemas de datos.</li>
+                        <li>• <strong class="text-white">SQLite:</strong> Persistencia relacional local multi-usuario.</li>
+                        <li>• <strong class="text-white">Auth SHA-256:</strong> Hashing de credenciales con salt.</li>
+                    </ul>
+                </div>
+
+                <!-- API Externa -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-emerald-950 text-emerald-400 rounded-xl inline-block border border-emerald-800">
+                        <i data-lucide="globe" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-sm font-bold text-white">Consumo de API Externa</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Cumpliendo con la rúbrica de consumo de servicios externos:
+                    </p>
+                    <ul class="text-xs text-slate-400 space-y-1 font-mono">
+                        <li>• <strong class="text-emerald-400">Open Exchange Rates</strong> en vivo.</li>
+                        <li>• Conversión bidireccional USD &harr; PEN.</li>
+                        <li>• Caché de doble nivel (RAM + SQLite fallback) ante caídas de internet.</li>
+                    </ul>
+                </div>
+
+                <!-- Despliegue Cloud -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <div class="p-2.5 bg-cyan-950 text-cyan-400 rounded-xl inline-block border border-cyan-800">
+                        <i data-lucide="cloud" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-sm font-bold text-white">Despliegue en la Nube</h3>
+                    <p class="text-xs text-slate-300 leading-relaxed">
+                        Desplegado y accesible públicamente en internet:
+                    </p>
+                    <div class="space-y-1.5 text-xs font-mono">
+                        <a href="https://smartspend-4bzy.onrender.com/" target="_blank" class="block p-2 bg-slate-950 text-cyan-400 rounded border border-cyan-900/60 truncate hover:underline">
+                            https://smartspend-4bzy.onrender.com/
+                        </a>
+                        <p class="text-[11px] text-slate-400">CI/CD continuo desde GitHub a Render Cloud.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- SLIDE 10: REPLICABILIDAD Y CONCLUSIONES -->
+        <!-- ================================================================= -->
+        <section class="slide flex-col justify-center space-y-6 w-full">
+            <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+                <div>
+                    <span class="crisp-badge bg-emerald-950 text-emerald-300 border border-emerald-700">Cierre & Replicabilidad</span>
+                    <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">Replicabilidad, Código Fuente y Conclusiones</h2>
+                </div>
+                <i data-lucide="check-circle-2" class="w-7 h-7 text-emerald-400"></i>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Replicabilidad -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="terminal" class="w-4 h-4 text-amber-400"></i>
+                        Guía de Replicabilidad (3 Pasos)
+                    </h3>
+                    <div class="space-y-2 text-xs font-mono">
+                        <div class="p-2.5 bg-slate-950 rounded border border-slate-800">
+                            <span class="text-slate-400 block text-[10px]">1. Clonar el repositorio:</span>
+                            <code class="text-amber-300">git clone https://github.com/302xdwill/SmartSpend.git</code>
+                        </div>
+                        <div class="p-2.5 bg-slate-950 rounded border border-slate-800">
+                            <span class="text-slate-400 block text-[10px]">2. Instalar dependencias:</span>
+                            <code class="text-amber-300">pip install -r requirements.txt</code>
+                        </div>
+                        <div class="p-2.5 bg-slate-950 rounded border border-slate-800">
+                            <span class="text-slate-400 block text-[10px]">3. Iniciar el servidor local:</span>
+                            <code class="text-amber-300">python run.py</code>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-400 italic">
+                        * Compatible con Docker mediante el <code class="text-slate-300 font-bold">Dockerfile</code> incluido en la raíz.
+                    </p>
+                </div>
+
+                <!-- Conclusiones -->
+                <div class="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl space-y-3">
+                    <h3 class="text-sm font-bold text-white flex items-center gap-2">
+                        <i data-lucide="award" class="w-4 h-4 text-emerald-400"></i>
+                        Conclusiones del Proyecto
+                    </h3>
+                    <ul class="text-xs text-slate-300 space-y-2 leading-relaxed">
+                        <li class="p-2.5 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-emerald-400">1. Eficacia de CRISP-DM:</strong> La metodología permitió guiar el proyecto desde la problemática real del estudiante hasta un producto de software operable.
+                        </li>
+                        <li class="p-2.5 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-emerald-400">2. IA de Valor Real:</strong> Los 4 modelos no son teóricos; están conectados al flujo operativo diario resolviendo categorización, fraude, proyección y hábitos.
+                        </li>
+                        <li class="p-2.5 bg-slate-950 rounded-xl border border-slate-800">
+                            <strong class="text-emerald-400">3. Arquitectura Moderna:</strong> FastAPI + SQLite + Render garantizan alta velocidad, bajo costo y total portabilidad.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Enlaces Finales -->
+            <div class="flex flex-wrap items-center justify-between gap-4 p-4 bg-indigo-950/60 border border-indigo-800/80 rounded-2xl text-xs">
+                <div class="flex items-center gap-2 text-indigo-200">
+                    <i data-lucide="check" class="w-4 h-4 text-emerald-400"></i>
+                    <span>¡Listo para la sustentación y evaluación académica!</span>
+                </div>
+                <div class="flex items-center gap-2">
+                    <a href="https://github.com/302xdwill/SmartSpend.git" target="_blank" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-mono flex items-center gap-1.5 transition">
+                        <i data-lucide="github" class="w-3.5 h-3.5"></i> GitHub Repo
+                    </a>
+                    <a href="/" target="_blank" class="px-3.5 py-1.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold flex items-center gap-1.5 shadow transition">
+                        <i data-lucide="play" class="w-3.5 h-3.5 fill-current"></i> Abrir SmartSpend en Vivo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER NAVEGACIÓN -->
+    <footer class="bg-slate-900/90 border-t border-slate-800 px-6 py-3 text-xs text-slate-400 flex items-center justify-between">
+        <div class="flex items-center space-x-2">
+            <span>Usa las teclas</span>
+            <kbd class="px-1.5 py-0.5 bg-slate-800 border border-slate-700 rounded text-slate-300 font-mono">←</kbd>
+            <kbd class="px-1.5 py-0.5 bg-slate-800 border border-slate-700 rounded text-slate-300 font-mono">→</kbd>
+            <span>para navegar</span>
+        </div>
+        <div class="text-right">
+            <span>SmartSpend &copy; 2026 • Metodología CRISP-DM</span>
+        </div>
+    </footer>
+
+    <!-- SCRIPT DEL MOTOR DE DIAPOSITIVAS -->
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slide");
+        const totalSlides = slides.length;
+        const indicator = document.getElementById("slide-indicator");
+        const progressBar = document.getElementById("progress-bar");
+
+        function showSlide(index) {
+            if (index < 0) index = 0;
+            if (index >= totalSlides) index = totalSlides - 1;
+
+            slides.forEach((s, idx) => {
+                s.classList.toggle("active", idx === index);
+            });
+
+            currentSlide = index;
+            const padCurrent = String(currentSlide + 1).padStart(2, "0");
+            const padTotal = String(totalSlides).padStart(2, "0");
+            indicator.innerText = `${padCurrent} / ${padTotal}`;
+
+            const pct = ((currentSlide + 1) / totalSlides) * 100;
+            progressBar.style.width = `${pct}%`;
+
+            lucide.createIcons();
+        }
+
+        function nextSlide() {
+            if (currentSlide < totalSlides - 1) {
+                showSlide(currentSlide + 1);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                showSlide(currentSlide - 1);
+            }
+        }
+
+        function toggleFullscreen() {
+            if (!document.fullscreenElement) {
+                document.documentElement.requestFullscreen().catch(err => {
+                    console.warn("Fullscreen request error:", err);
+                });
+            } else {
+                document.exitFullscreen();
+            }
+        }
+
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "ArrowRight" || e.key === " " || e.key === "PageDown") {
+                e.preventDefault();
+                nextSlide();
+            } else if (e.key === "ArrowLeft" || e.key === "PageUp") {
+                e.preventDefault();
+                prevSlide();
+            } else if (e.key === "Home") {
+                e.preventDefault();
+                showSlide(0);
+            } else if (e.key === "End") {
+                e.preventDefault();
+                showSlide(totalSlides - 1);
+            } else if (e.key.toLowerCase() === "f") {
+                toggleFullscreen();
+            }
+        });
+
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,9 +1,9 @@
 """
-Router de Analítica Financiera y Consumo de APIs (SmartSpend UPeU)
-Endpoints para resumen ejecutivo, presupuestos y consulta de tipo de cambio externo.
+Router de Analítica Financiera y Consumo de APIs (SmartSpend)
+Endpoints para resumen ejecutivo personalizado, presupuestos y consulta de tipo de cambio externo.
 """
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, HTTPException, Query
 from ..services.finance_service import obtener_resumen_financiero_completo
 from ..services.external_api import obtener_tipo_cambio
 from ..models import ExchangeRateResponse, BudgetUpdate
@@ -11,8 +11,8 @@ from ..database import get_connection
 
 router = APIRouter(prefix="/api/analytics", tags=["Analítica y APIs Externas"])
 
-@router.get("/summary", summary="Resumen Financiero Integral Universitario")
-def obtener_resumen():
+@router.get("/summary", summary="Resumen Financiero Integral Universitario por Usuario")
+def obtener_resumen(usuario_id: int = Query(1, description="ID del usuario activo")):
     """
     Retorna el estado completo del presupuesto del estudiante:
     - Balance neto en Soles (PEN) y Dólares (USD).
@@ -23,7 +23,7 @@ def obtener_resumen():
     - Listado de anomalías detectadas.
     """
     try:
-        return obtener_resumen_financiero_completo()
+        return obtener_resumen_financiero_completo(usuario_id=usuario_id)
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Error generando resumen: {str(e)}")
 
@@ -31,7 +31,7 @@ def obtener_resumen():
 def consultar_tipo_cambio():
     """
     Consume la API financiera internacional de tipo de cambio (USD / PEN / EUR).
-    Muestra la tasa de conversión actualizada en vivo para gastos en moneda extranjera.
+    Muestra la tasa de conversión actualizada en vivo para transacciones y conversiones automáticas.
     """
     try:
         data = obtener_tipo_cambio()

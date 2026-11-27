@@ -1,5 +1,5 @@
 """
-Router de Minería de Datos y Machine Learning (SmartSpend UPeU)
+Router de Minería de Datos y Machine Learning (SmartSpend)
 Endpoints que exponen los 4 modelos entrenados bajo la metodología CRISP-DM.
 """
 
@@ -55,6 +55,7 @@ def evaluar_anomalia(payload: AnomalyCheckRequest):
 
 @router.get("/projection", response_model=ProjectionResponse, summary="[Modelo 3] Proyección de Balance Fin de Mes y Riesgo")
 def proyectar_balance(
+    usuario_id: int = Query(1, description="ID del usuario activo"),
     dia: Optional[int] = Query(None, ge=1, le=30, description="Día del mes actual (1-30)")
 ):
     """
@@ -62,7 +63,7 @@ def proyectar_balance(
     al cierre del día 30, alertando sobre déficit financiero anticipado.
     """
     try:
-        resumen = obtener_resumen_financiero_completo()
+        resumen = obtener_resumen_financiero_completo(usuario_id=usuario_id)
         kpis = resumen["kpis"]
         from datetime import datetime
         dia_eval = dia or datetime.now().day
@@ -77,25 +78,27 @@ def proyectar_balance(
         raise HTTPException(status_code=500, detail=f"Error en proyección ML: {str(e)}")
 
 @router.get("/profile", response_model=FinancialProfileResponse, summary="[Modelo 4] Segmentación de Hábitos Financieros (K-Means)")
-def clasificar_perfil_cluster():
+def clasificar_perfil_cluster(
+    usuario_id: int = Query(1, description="ID del usuario activo")
+):
     """
     Aplica clustering no supervisado K-Means para clasificar al estudiante
     en uno de los 4 perfiles arquetípicos y emitir recomendaciones personalizadas.
     """
     try:
-        resumen = obtener_resumen_financiero_completo()
+        resumen = obtener_resumen_financiero_completo(usuario_id=usuario_id)
         kpis = resumen["kpis"]
         
         gasto = kpis["total_gastos_pen"]
         ingreso = kpis["total_ingresos_pen"]
         pct_h = kpis["porcentaje_gastos_hormiga"] / 100.0
-        ratio_ahorro = (ingreso - gasto) / ingreso if ingreso > 0 else -1.0
+        ratio_ahorro = (ingreso - gasto) / ingreso if ingreso > 0 else 0.0
         
         perfil = obtener_perfil_cluster(
             gasto_mensual=gasto,
             pct_hormiga=pct_h,
             ratio_ahorro=ratio_ahorro,
-            variabilidad=15.0
+            variabilidad=15.0 if gasto > 0 else 0.0
         )
         return perfil
     except Exception as e:

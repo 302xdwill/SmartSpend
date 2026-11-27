@@ -1,12 +1,12 @@
 """
-Gestión de Base de Datos SQLite (SmartSpend UPeU)
-Módulo ligero, portable y sin dependencias externas pesadas.
+Gestión de Base de Datos SQLite (SmartSpend)
+Módulo ligero, portable y multi-usuario con autenticación integrada.
 """
 
 import sqlite3
 import os
+import hashlib
 from datetime import datetime, timedelta
-import random
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "finanzas.db")
 
@@ -15,14 +15,33 @@ def get_connection():
     conn.row_factory = sqlite3.Row
     return conn
 
+def hash_password(password: str) -> str:
+    """Hashea la contraseña con SHA-256 y salting para almacenamiento seguro"""
+    salt = "smartspend_salt_2026"
+    return hashlib.sha256((password + salt).encode("utf-8")).hexdigest()
+
 def init_db():
     conn = get_connection()
     cursor = conn.cursor()
     
-    # Tabla de transacciones
+    # 1. Tabla de Usuarios
+    cursor.execute("""
+    CREATE TABLE IF NOT EXISTS usuarios (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        nombres TEXT NOT NULL,
+        apellidos TEXT NOT NULL,
+        correo TEXT UNIQUE NOT NULL,
+        edad INTEGER NOT NULL,
+        password_hash TEXT NOT NULL,
+        creado_en TEXT NOT NULL
+    );
+    """)
+    
+    # 2. Tabla de Transacciones (con usuario_id)
     cursor.execute("""
     CREATE TABLE IF NOT EXISTS transacciones (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
+        usuario_id INTEGER DEFAULT 1,
         fecha TEXT NOT NULL,
         tipo TEXT NOT NULL,
         descripcion TEXT NOT NULL,
@@ -35,7 +54,13 @@ def init_db():
     );
     """)
     
-    # Tabla de presupuestos mensuales por categoría
+    # Migración defensiva: asegurar que exista columna usuario_id si la tabla ya existía
+    cursor.execute("PRAGMA table_info(transacciones);")
+    columnas = [col["name"] for col in cursor.fetchall()]
+    if "usuario_id" not in columnas:
+        cursor.execute("ALTER TABLE transacciones ADD COLUMN usuario_id INTEGER DEFAULT 1;")
+    
+    # 3. Tabla de Presupuestos mensuales por categoría
     cursor.execute("""
     CREATE TABLE IF NOT EXISTS presupuestos_categoria (
         categoria TEXT PRIMARY KEY,
@@ -43,7 +68,7 @@ def init_db():
     );
     """)
     
-    # Tabla de caché de tipo de cambio externo
+    # 4. Tabla de Caché de Tipo de Cambio Externo
     cursor.execute("""
     CREATE TABLE IF NOT EXISTS cache_tipo_cambio (
         moneda TEXT PRIMARY KEY,
@@ -54,7 +79,24 @@ def init_db():
     
     conn.commit()
     
-    # Poblar presupuestos por defecto si está vacía
+    # 5. Crear usuario Demo por defecto si no hay usuarios
+    cursor.execute("SELECT COUNT(*) as count FROM usuarios")
+    if cursor.fetchone()["count"] == 0:
+        now_str = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        cursor.execute("""
+        INSERT INTO usuarios (nombres, apellidos, correo, edad, password_hash, creado_en)
+        VALUES (?, ?, ?, ?, ?, ?)
+        """, (
+            "David",
+            "Ortiz Mamani",
+            "demo@smartspend.com",
+            22,
+            hash_password("demo123"),
+            now_str
+        ))
+        conn.commit()
+    
+    # 6. Presupuestos por defecto
     cursor.execute("SELECT COUNT(*) as count FROM presupuestos_categoria")
     if cursor.fetchone()["count"] == 0:
         presupuestos_default = [
@@ -73,59 +115,12 @@ def init_db():
         )
         conn.commit()
         
-    # Poblar datos semilla de demostración si transacciones está vacía
-    cursor.execute("SELECT COUNT(*) as count FROM transacciones")
-    if cursor.fetchone()["count"] == 0:
-        seed_data = [
-            # Ingresos
-            (datetime.now() - timedelta(days=24), "Ingreso", "Remesa mensual de mis padres para pension y comida", "Ingreso", 950.0, "Yape"),
-            (datetime.now() - timedelta(days=15), "Ingreso", "Pago de ayudantía de laboratorio de cómputo UPeU", "Ingreso", 200.0, "Tarjeta Débito"),
-            (datetime.now() - timedelta(days=8), "Ingreso", "Propina de fin de semana abuelita", "Ingreso", 50.0, "Efectivo"),
-            
-            # Gastos Vivienda y Educación
-            (datetime.now() - timedelta(days=23), "Gasto", "Pago cuota mensual de habitacion alquiler frente upeu", "Vivienda/Pensión", 320.0, "Yape"),
-            (datetime.now() - timedelta(days=20), "Gasto", "Separata y fotocopias curso Minería de Datos", "Educación/Materiales", 14.5, "Efectivo"),
-            (datetime.now() - timedelta(days=16), "Gasto", "Cuaderno espiral a4 y resaltadores para parciales", "Educación/Materiales", 16.0, "Efectivo"),
-            (datetime.now() - timedelta(days=12), "Gasto", "Anillado e impresion de proyecto final de sistemas", "Educación/Materiales", 22.0, "Yape"),
-            
-            # Gastos Alimentación
-            (datetime.now() - timedelta(days=22), "Gasto", "Almuerzo menú comedor universitario UPeU", "Alimentación", 10.0, "Plin"),
-            (datetime.now() - timedelta(days=21), "Gasto", "Desayuno pan con palta y avena cafeteria upeu", "Alimentación", 4.5, "Efectivo"),
-            (datetime.now() - timedelta(days=19), "Gasto", "Almuerzo menu vegetariano restaurante campus", "Alimentación", 11.0, "Yape"),
-            (datetime.now() - timedelta(days=17), "Gasto", "Compras de viveres y frutas mercado de Chosica", "Alimentación", 45.0, "Plin"),
-            (datetime.now() - timedelta(days=14), "Gasto", "Cena chifa aeropuerto con amigos de grupo", "Alimentación", 16.0, "Yape"),
-            (datetime.now() - timedelta(days=10), "Gasto", "Almuerzo menu economico entrada y segundo", "Alimentación", 9.5, "Efectivo"),
-            (datetime.now() - timedelta(days=5), "Gasto", "Almuerzo comedor upeu menu completo", "Alimentación", 10.0, "Plin"),
-            (datetime.now() - timedelta(days=2), "Gasto", "Cena hamburguesa artesanal descanso", "Alimentación", 15.0, "Yape"),
-            
-            # Gastos Transporte
-            (datetime.now() - timedelta(days=22), "Gasto", "Pasaje combi chosicano ida y vuelta", "Transporte", 6.0, "Efectivo"),
-            (datetime.now() - timedelta(days=18), "Gasto", "Recarga tarjeta tren electrico linea 1", "Transporte", 15.0, "Efectivo"),
-            (datetime.now() - timedelta(days=13), "Gasto", "Mototaxi porton upeu a cuarto con lluvia", "Transporte", 3.0, "Efectivo"),
-            (datetime.now() - timedelta(days=7), "Gasto", "Pasaje corredor rojo javier prado", "Transporte", 7.0, "Efectivo"),
-            
-            # Gastos Hormiga
-            (datetime.now() - timedelta(days=21), "Gasto", "Gaseosa inka kola chica y galleta casino", "Gastos Hormiga", 3.5, "Efectivo"),
-            (datetime.now() - timedelta(days=15), "Gasto", "Cafe de maquina upeu vaso descanso", "Gastos Hormiga", 2.0, "Efectivo"),
-            (datetime.now() - timedelta(days=9), "Gasto", "Bolsa de piqueos snax y chicles", "Gastos Hormiga", 3.5, "Efectivo"),
-            (datetime.now() - timedelta(days=3), "Gasto", "Botella de agua mineral helada quiosco", "Gastos Hormiga", 2.0, "Efectivo"),
-            
-            # Servicios y Salud
-            (datetime.now() - timedelta(days=18), "Gasto", "Recarga claro paquete ilimitado 30 dias", "Servicios/Tecnología", 20.0, "Yape"),
-            (datetime.now() - timedelta(days=11), "Gasto", "Paracetamol y pastillas antigripales botica", "Salud", 8.5, "Efectivo"),
-            (datetime.now() - timedelta(days=6), "Gasto", "Suscripcion mensual spotify plan universitario", "Entretenimiento", 11.9, "Tarjeta Débito")
-        ]
-        
-        for dt, tip, desc, cat, m_pen, met in seed_data:
-            m_usd = round(m_pen / 3.75, 2)
-            cursor.execute("""
-            INSERT INTO transacciones (fecha, tipo, descripcion, categoria, monto_pen, monto_usd, metodo_pago, es_anomalia, creado_en)
-            VALUES (?, ?, ?, ?, ?, ?, ?, 0, ?)
-            """, (dt.strftime("%Y-%m-%d %H:%M:%S"), tip, desc, cat, m_pen, m_usd, met, datetime.now().strftime("%Y-%m-%d %H:%M:%S")))
-        conn.commit()
-        
+    # 7. Asignar transacciones de prueba existentes al usuario demo (id=1)
+    cursor.execute("UPDATE transacciones SET usuario_id = 1 WHERE usuario_id IS NULL OR usuario_id = 0")
+    conn.commit()
+    
     conn.close()
 
 if __name__ == "__main__":
     init_db()
-    print("Base de datos SQLite inicializada exitosamente.")
+    print("Base de datos SQLite multi-usuario inicializada correctamente.")

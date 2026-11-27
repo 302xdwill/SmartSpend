@@ -107,3 +107,12 @@ def convertir_pen_a_usd(monto_pen: float) -> float:
     if tasa <= 0:
         tasa = TASA_FALLBACK_PEN
     return round(monto_pen / tasa, 2)
+
+def convertir_usd_a_pen(monto_usd: float) -> float:
+    """Convierte un monto en Dólares Estadounidenses (USD) a Soles (PEN)"""
+    tc = obtener_tipo_cambio()
+    tasa = tc.get("tasa_pen", TASA_FALLBACK_PEN)
+    if tasa <= 0:
+        tasa = TASA_FALLBACK_PEN
+    return round(monto_usd * tasa, 2)
+

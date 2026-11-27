@@ -1,11 +1,13 @@
 """
-Servicio de Lógica de Negocio Financiero (SmartSpend UPeU)
-Cálculos de balance, desglose por categorías, gastos hormiga y coordinación con ML.
+Servicio de Lógica de Negocio Financiero (SmartSpend)
+Cálculos de balance multi-usuario, multi-moneda (PEN/USD), desglose por categorías,
+control de gastos hormiga y coordinación con modelos de Machine Learning.
 """
 
 from datetime import datetime
+from typing import Optional
 from ..database import get_connection
-from .external_api import convertir_pen_a_usd
+from .external_api import convertir_pen_a_usd, convertir_usd_a_pen
 from .ml_service import (
     auto_categorizar_gasto,
     verificar_anomalia_gasto,
@@ -13,14 +15,25 @@ from .ml_service import (
     obtener_perfil_cluster
 )
 
-def registrar_transaccion(data: dict) -> dict:
-    """Registra una transacción aplicando enriquecimiento por Machine Learning"""
+def registrar_transaccion(data: dict, usuario_id: int = 1) -> dict:
+    """Registra una transacción aplicando enriquecimiento por Machine Learning y conversión de moneda"""
     conn = get_connection()
     cursor = conn.cursor()
     
+    uid = data.get("usuario_id") or usuario_id
     tipo = data.get("tipo", "Gasto")
     descripcion = data.get("descripcion", "").strip()
-    monto_pen = float(data.get("monto_pen", 0.0))
+    moneda = data.get("moneda", "PEN").upper()
+    
+    # Manejo dinámico de moneda (Soles / Dólares)
+    monto_raw = float(data.get("monto") if data.get("monto") is not None else data.get("monto_pen", 0.0))
+    if moneda == "USD":
+        monto_usd = round(monto_raw, 2)
+        monto_pen = convertir_usd_a_pen(monto_usd)
+    else:
+        monto_pen = round(monto_raw, 2)
+        monto_usd = convertir_pen_a_usd(monto_pen)
+        
     categoria = data.get("categoria")
     metodo = data.get("metodo_pago", "Yape")
     fecha_str = data.get("fecha") or datetime.now().strftime("%Y-%m-%d %H:%M:%S")
@@ -32,10 +45,7 @@ def registrar_transaccion(data: dict) -> dict:
     elif tipo == "Ingreso":
         categoria = "Ingreso"
         
-    # 2. Convertir monto a USD consumiendo la API de tipo de cambio
-    monto_usd = convertir_pen_a_usd(monto_pen)
-    
-    # 3. Detectar anomalía financiera mediante Machine Learning (Isolation Forest)
+    # 2. Detectar anomalía financiera mediante Machine Learning (Isolation Forest)
     try:
         dt = datetime.strptime(fecha_str[:10], "%Y-%m-%d")
         es_fin_de_semana = 1 if dt.weekday() >= 5 else 0
@@ -53,9 +63,9 @@ def registrar_transaccion(data: dict) -> dict:
     creado_en = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     
     cursor.execute("""
-    INSERT INTO transacciones (fecha, tipo, descripcion, categoria, monto_pen, monto_usd, metodo_pago, es_anomalia, creado_en)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
-    """, (fecha_str, tipo, descripcion, categoria, monto_pen, monto_usd, metodo, es_anomalia, creado_en))
+    INSERT INTO transacciones (usuario_id, fecha, tipo, descripcion, categoria, monto_pen, monto_usd, metodo_pago, es_anomalia, creado_en)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, (uid, fecha_str, tipo, descripcion, categoria, monto_pen, monto_usd, metodo, es_anomalia, creado_en))
     
     nuevo_id = cursor.lastrowid
     conn.commit()
@@ -63,6 +73,7 @@ def registrar_transaccion(data: dict) -> dict:
     
     return {
         "id": nuevo_id,
+        "usuario_id": uid,
         "fecha": fecha_str,
         "tipo": tipo,
         "descripcion": descripcion,
@@ -74,13 +85,13 @@ def registrar_transaccion(data: dict) -> dict:
         "creado_en": creado_en
     }
 
-def listar_transacciones(limit: int = 50, tipo: str = None, categoria: str = None) -> list:
-    """Retorna el listado de transacciones recientes con filtros opcionales"""
+def listar_transacciones(usuario_id: int = 1, limit: int = 50, tipo: str = None, categoria: str = None) -> list:
+    """Retorna el listado de transacciones recientes filtrado por usuario con opciones adicionales"""
     conn = get_connection()
     cursor = conn.cursor()
     
-    query = "SELECT * FROM transacciones WHERE 1=1"
-    params = []
+    query = "SELECT * FROM transacciones WHERE usuario_id = ?"
+    params = [usuario_id]
     
     if tipo:
         query += " AND tipo = ?"
@@ -98,21 +109,29 @@ def listar_transacciones(limit: int = 50, tipo: str = None, categoria: str = Non
     
     return [dict(r) for r in rows]
 
-def eliminar_transaccion(transaccion_id: int) -> bool:
-    """Elimina una transacción por su ID"""
+def eliminar_transaccion(transaccion_id: int, usuario_id: Optional[int] = None) -> bool:
+    """Elimina una transacción por su ID (garantizando aislamiento de usuario si se especifica)"""
     conn = get_connection()
     cursor = conn.cursor()
-    cursor.execute("DELETE FROM transacciones WHERE id = ?", (transaccion_id,))
+    if usuario_id is not None:
+        cursor.execute("DELETE FROM transacciones WHERE id = ? AND usuario_id = ?", (transaccion_id, usuario_id))
+    else:
+        cursor.execute("DELETE FROM transacciones WHERE id = ?", (transaccion_id,))
     afectados = cursor.rowcount
     conn.commit()
     conn.close()
     return afectados > 0
 
-def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
-    """Actualiza una transacción existente recalculando USD y anomalías por ML"""
+def actualizar_transaccion(transaccion_id: int, data: dict, usuario_id: Optional[int] = None) -> Optional[dict]:
+    """Actualiza una transacción existente recalculando conversión de moneda y anomalías por ML"""
     conn = get_connection()
     cursor = conn.cursor()
-    cursor.execute("SELECT * FROM transacciones WHERE id = ?", (transaccion_id,))
+    
+    if usuario_id is not None:
+        cursor.execute("SELECT * FROM transacciones WHERE id = ? AND usuario_id = ?", (transaccion_id, usuario_id))
+    else:
+        cursor.execute("SELECT * FROM transacciones WHERE id = ?", (transaccion_id,))
+        
     row = cursor.fetchone()
     if not row:
         conn.close()
@@ -121,7 +140,6 @@ def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
     actual = dict(row)
     tipo = data.get("tipo") or actual["tipo"]
     descripcion = (data.get("descripcion") or actual["descripcion"]).strip()
-    monto_pen = float(data.get("monto_pen") if data.get("monto_pen") is not None else actual["monto_pen"])
     categoria = data.get("categoria") or actual["categoria"]
     metodo = data.get("metodo_pago") or actual["metodo_pago"]
     fecha_str = data.get("fecha") or actual["fecha"]
@@ -129,7 +147,20 @@ def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
     if tipo == "Ingreso":
         categoria = "Ingreso"
         
-    monto_usd = convertir_pen_a_usd(monto_pen)
+    # Recálculo de monto y moneda
+    moneda = data.get("moneda")
+    if moneda == "USD" and data.get("monto") is not None:
+        monto_usd = round(float(data["monto"]), 2)
+        monto_pen = convertir_usd_a_pen(monto_usd)
+    elif data.get("monto") is not None:
+        monto_pen = round(float(data["monto"]), 2)
+        monto_usd = convertir_pen_a_usd(monto_pen)
+    elif data.get("monto_pen") is not None:
+        monto_pen = round(float(data["monto_pen"]), 2)
+        monto_usd = convertir_pen_a_usd(monto_pen)
+    else:
+        monto_pen = actual["monto_pen"]
+        monto_usd = actual["monto_usd"]
     
     try:
         dt = datetime.strptime(fecha_str[:10], "%Y-%m-%d")
@@ -156,6 +187,7 @@ def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
     
     return {
         "id": transaccion_id,
+        "usuario_id": actual["usuario_id"],
         "fecha": fecha_str,
         "tipo": tipo,
         "descripcion": descripcion,
@@ -167,16 +199,22 @@ def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
         "creado_en": actual["creado_en"]
     }
 
-def obtener_resumen_financiero_completo() -> dict:
+def obtener_resumen_financiero_completo(usuario_id: int = 1) -> dict:
     """
     Calcula el balance actual, presupuesto, gastos hormiga,
-    proyección a fin de mes por ML y perfil de cluster.
+    proyección a fin de mes por ML y perfil de cluster para un usuario específico.
     """
     conn = get_connection()
     cursor = conn.cursor()
     
-    # 1. Totales de ingresos y gastos
-    cursor.execute("SELECT tipo, SUM(monto_pen) as total_pen, SUM(monto_usd) as total_usd, COUNT(*) as cantidad FROM transacciones GROUP BY tipo")
+    # 1. Totales de ingresos y gastos del usuario
+    cursor.execute("""
+    SELECT tipo, SUM(monto_pen) as total_pen, SUM(monto_usd) as total_usd, COUNT(*) as cantidad 
+    FROM transacciones 
+    WHERE usuario_id = ? 
+    GROUP BY tipo
+    """, (usuario_id,))
+    
     totales_tipo = {r["tipo"]: {"pen": r["total_pen"] or 0.0, "usd": r["total_usd"] or 0.0, "cant": r["cantidad"]} for r in cursor.fetchall()}
     
     ingresos_pen = totales_tipo.get("Ingreso", {}).get("pen", 0.0)
@@ -192,10 +230,10 @@ def obtener_resumen_financiero_completo() -> dict:
            COALESCE(p.monto_limite_pen, 100.0) as presupuesto_limite
     FROM transacciones t
     LEFT JOIN presupuestos_categoria p ON t.categoria = p.categoria
-    WHERE t.tipo = 'Gasto'
+    WHERE t.usuario_id = ? AND t.tipo = 'Gasto'
     GROUP BY t.categoria
     ORDER BY total_gastado DESC
-    """)
+    """, (usuario_id,))
     cat_rows = cursor.fetchall()
     
     categorias_resumen = []
@@ -232,11 +270,11 @@ def obtener_resumen_financiero_completo() -> dict:
         gasto_mensual=gastos_pen,
         pct_hormiga=pct_hormiga,
         ratio_ahorro=ratio_ahorro,
-        variabilidad=15.0
+        variabilidad=15.0 if gastos_pen > 0 else 0.0
     )
     
-    # 5. Obtener transacciones anómalas recientes
-    cursor.execute("SELECT * FROM transacciones WHERE es_anomalia = 1 ORDER BY fecha DESC LIMIT 5")
+    # 5. Obtener transacciones anómalas recientes del usuario
+    cursor.execute("SELECT * FROM transacciones WHERE usuario_id = ? AND es_anomalia = 1 ORDER BY fecha DESC LIMIT 5", (usuario_id,))
     anomalias_recientes = [dict(r) for r in cursor.fetchall()]
     
     conn.close()
