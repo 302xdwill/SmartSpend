@@ -5,11 +5,12 @@ Endpoints REST para el registro, consulta y eliminación de ingresos/gastos.
 
 from fastapi import APIRouter, HTTPException, Query
 from typing import List, Optional
-from ..models import TransactionCreate, TransactionResponse
+from ..models import TransactionCreate, TransactionUpdate, TransactionResponse
 from ..services.finance_service import (
     registrar_transaccion,
     listar_transacciones,
-    eliminar_transaccion
+    eliminar_transaccion,
+    actualizar_transaccion
 )
 
 router = APIRouter(prefix="/api/transactions", tags=["Transacciones"])
@@ -36,6 +37,18 @@ def obtener_transacciones(
 ):
     """Retorna el historial de movimientos financieros con filtros opcionales."""
     return listar_transacciones(limit=limit, tipo=tipo, categoria=categoria)
+
+@router.put("/{transaccion_id}", response_model=TransactionResponse, summary="Actualizar/Editar una transacción existente")
+def modificar_transaccion(transaccion_id: int, payload: TransactionUpdate):
+    """
+    Actualiza los datos de un gasto o ingreso.
+    Recalcula automáticamente la equivalencia en USD según el tipo de cambio en vivo
+    y re-evalúa la detección de anomalías por Machine Learning (Isolation Forest).
+    """
+    res = actualizar_transaccion(transaccion_id, payload.model_dump(exclude_unset=True))
+    if not res:
+        raise HTTPException(status_code=404, detail="Transacción no encontrada.")
+    return res
 
 @router.delete("/{transaccion_id}", summary="Eliminar una transacción por ID")
 def borrar_transaccion(transaccion_id: int):

@@ -108,6 +108,65 @@ def eliminar_transaccion(transaccion_id: int) -> bool:
     conn.close()
     return afectados > 0
 
+def actualizar_transaccion(transaccion_id: int, data: dict) -> dict:
+    """Actualiza una transacción existente recalculando USD y anomalías por ML"""
+    conn = get_connection()
+    cursor = conn.cursor()
+    cursor.execute("SELECT * FROM transacciones WHERE id = ?", (transaccion_id,))
+    row = cursor.fetchone()
+    if not row:
+        conn.close()
+        return None
+        
+    actual = dict(row)
+    tipo = data.get("tipo") or actual["tipo"]
+    descripcion = (data.get("descripcion") or actual["descripcion"]).strip()
+    monto_pen = float(data.get("monto_pen") if data.get("monto_pen") is not None else actual["monto_pen"])
+    categoria = data.get("categoria") or actual["categoria"]
+    metodo = data.get("metodo_pago") or actual["metodo_pago"]
+    fecha_str = data.get("fecha") or actual["fecha"]
+    
+    if tipo == "Ingreso":
+        categoria = "Ingreso"
+        
+    monto_usd = convertir_pen_a_usd(monto_pen)
+    
+    try:
+        dt = datetime.strptime(fecha_str[:10], "%Y-%m-%d")
+        es_fin_de_semana = 1 if dt.weekday() >= 5 else 0
+        dia_mes = dt.day
+    except Exception:
+        es_fin_de_semana = 0
+        dia_mes = 15
+        
+    if tipo == "Gasto":
+        anom_res = verificar_anomalia_gasto(monto_pen, categoria, es_fin_de_semana, dia_mes)
+        es_anomalia = 1 if anom_res["es_anomalia"] else 0
+    else:
+        es_anomalia = 0
+        
+    cursor.execute("""
+    UPDATE transacciones
+    SET tipo = ?, descripcion = ?, categoria = ?, monto_pen = ?, monto_usd = ?, metodo_pago = ?, fecha = ?, es_anomalia = ?
+    WHERE id = ?
+    """, (tipo, descripcion, categoria, monto_pen, monto_usd, metodo, fecha_str, es_anomalia, transaccion_id))
+    
+    conn.commit()
+    conn.close()
+    
+    return {
+        "id": transaccion_id,
+        "fecha": fecha_str,
+        "tipo": tipo,
+        "descripcion": descripcion,
+        "categoria": categoria,
+        "monto_pen": monto_pen,
+        "monto_usd": monto_usd,
+        "metodo_pago": metodo,
+        "es_anomalia": es_anomalia,
+        "creado_en": actual["creado_en"]
+    }
+
 def obtener_resumen_financiero_completo() -> dict:
     """
     Calcula el balance actual, presupuesto, gastos hormiga,

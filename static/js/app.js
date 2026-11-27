@@ -8,6 +8,7 @@ let chartPresupuesto = null;
 let debounceTimer = null;
 let currentTipoCambio = 3.75;
 let sugerenciaActualIA = null;
+let transaccionesMemoria = [];
 
 document.addEventListener("DOMContentLoaded", () => {
     toggleTipoMovimiento();
@@ -162,6 +163,7 @@ async function cargarTransacciones() {
         const res = await fetch(url);
         if (res.ok) {
             const transacciones = await res.json();
+            transaccionesMemoria = transacciones;
             const tbody = document.getElementById("tabla-transacciones-body");
             tbody.innerHTML = "";
 
@@ -196,8 +198,11 @@ async function cargarTransacciones() {
                         <td class="py-2.5 px-3 text-right text-slate-400 whitespace-nowrap font-mono">
                             $ ${t.monto_usd.toFixed(2)}
                         </td>
-                        <td class="py-2.5 px-3 text-center">
-                            <button onclick="eliminarTransaccion(${t.id})" class="text-slate-400 hover:text-rose-600 transition" title="Eliminar movimiento">
+                        <td class="py-2.5 px-3 text-center whitespace-nowrap space-x-1">
+                            <button onclick="abrirModalEditar(${t.id})" class="p-1 text-slate-400 hover:text-indigo-600 transition rounded hover:bg-slate-100" title="Editar movimiento">
+                                <i data-lucide="edit-3" class="w-3.5 h-3.5 inline"></i>
+                            </button>
+                            <button onclick="eliminarTransaccion(${t.id})" class="p-1 text-slate-400 hover:text-rose-600 transition rounded hover:bg-slate-100" title="Eliminar movimiento">
                                 <i data-lucide="trash-2" class="w-3.5 h-3.5 inline"></i>
                             </button>
                         </td>
@@ -223,6 +228,83 @@ async function eliminarTransaccion(id) {
         }
     } catch (err) {
         console.error("Error al eliminar:", err);
+    }
+}
+
+// -----------------------------------------------------------------------------
+// 5.1 MODAL DE EDICIÓN DE TRANSACCIÓN
+// -----------------------------------------------------------------------------
+function abrirModalEditar(id) {
+    const t = transaccionesMemoria.find(item => item.id === id);
+    if (!t) return;
+
+    document.getElementById("edit-id").value = t.id;
+    document.getElementById("edit-tipo").value = t.tipo;
+    document.getElementById("edit-desc").value = t.descripcion;
+    document.getElementById("edit-monto").value = t.monto_pen;
+    document.getElementById("edit-metodo").value = t.metodo_pago;
+    if (t.tipo === "Gasto") {
+        document.getElementById("edit-categoria").value = t.categoria;
+    }
+
+    toggleTipoEdicion();
+    document.getElementById("modal-editar").classList.remove("hidden");
+    lucide.createIcons();
+}
+
+function cerrarModalEditar() {
+    document.getElementById("modal-editar").classList.add("hidden");
+}
+
+function toggleTipoEdicion() {
+    const tipo = document.getElementById("edit-tipo").value;
+    const catContainer = document.getElementById("edit-categoria-container");
+    if (tipo === "Ingreso") {
+        catContainer.style.display = "none";
+    } else {
+        catContainer.style.display = "block";
+    }
+}
+
+async function guardarEdicionTransaccion(event) {
+    event.preventDefault();
+
+    const id = document.getElementById("edit-id").value;
+    const tipo = document.getElementById("edit-tipo").value;
+    const descripcion = document.getElementById("edit-desc").value.trim();
+    const monto_pen = parseFloat(document.getElementById("edit-monto").value);
+    const metodo_pago = document.getElementById("edit-metodo").value;
+    const categoria = tipo === "Gasto" ? document.getElementById("edit-categoria").value : "Ingreso";
+
+    const payload = {
+        tipo,
+        descripcion,
+        monto_pen,
+        categoria,
+        metodo_pago
+    };
+
+    try {
+        const res = await fetch(`/api/transactions/${id}`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(payload)
+        });
+
+        if (res.ok) {
+            const data = await res.json();
+            if (data.es_anomalia === 1) {
+                alert(`⚠️ ¡Alerta de Minería de Datos (Isolation Forest)!\nEl monto actualizado (S/. ${monto_pen.toFixed(2)}) fue detectado como un gasto inusual o atípico.`);
+            }
+            cerrarModalEditar();
+            cargarResumen();
+            cargarTransacciones();
+        } else {
+            alert("Error al actualizar la transacción.");
+        }
+    } catch (err) {
+        console.error("Error al actualizar transacción:", err);
+        alert("Ocurrió un error al contactar al servidor.");
     }
 }
 

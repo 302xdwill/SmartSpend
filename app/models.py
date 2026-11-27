@@ -13,6 +13,14 @@ class TransactionCreate(BaseModel):
     metodo_pago: str = Field(default="Yape", example="Yape")
     fecha: Optional[str] = Field(default=None, example="2026-11-24 13:30:00")
 
+class TransactionUpdate(BaseModel):
+    descripcion: Optional[str] = Field(default=None, min_length=2, example="Almuerzo menu comedor upeu")
+    monto_pen: Optional[float] = Field(default=None, gt=0, example=12.50)
+    tipo: Optional[str] = Field(default=None, pattern="^(Gasto|Ingreso)$", example="Gasto")
+    categoria: Optional[str] = Field(default=None, example="Alimentación")
+    metodo_pago: Optional[str] = Field(default=None, example="Yape")
+    fecha: Optional[str] = Field(default=None, example="2026-11-24 13:30:00")
+
 class TransactionResponse(BaseModel):
     id: int
     fecha: str
